@@ -1,21 +1,46 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Nunito } from "next/font/google";
 import "./globals.css";
+import Footer from "./components/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const nunito = Nunito({
+  variable: "--font-nunito",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "WAQT - Prayer Times & Islamic App",
+  title: "WAQT - Prayer Times & Islamic Guidance App",
   description:
-    "WAQT - Your trusted companion for accurate prayer times and Islamic guidance. Coming soon.",
+    "Master your prayer times with Waqt. Precise prayer times, Qibla direction, digital Tasbih, full Quran, and more. Available on iOS & Android soon.",
+  keywords: [
+    "prayer times",
+    "salah",
+    "namaz",
+    "qibla",
+    "islamic app",
+    "muslim app",
+    "quran",
+    "adhan",
+    "tasbih",
+    "dhikr",
+    "hijri calendar",
+  ],
+  authors: [{ name: "Haccoo", url: "https://haccoo.dev" }],
+  openGraph: {
+    title: "WAQT - Prayer Times & Islamic Guidance",
+    description:
+      "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance.",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "WAQT - Prayer Times & Islamic Guidance",
+    description:
+      "Master your prayer times with Waqt. Coming soon on iOS & Android.",
+  },
 };
 
 export default function RootLayout({
@@ -25,10 +50,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${nunito.variable} antialiased`}>
         {children}
+        <Footer />
       </body>
     </html>
   );
