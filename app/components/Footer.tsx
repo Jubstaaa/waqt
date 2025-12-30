@@ -4,12 +4,17 @@ import { useState, useTransition } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { FaEnvelope, FaTwitter, FaInstagram, FaFacebook } from "react-icons/fa";
+import { useTranslations } from "next-intl";
 import { subscribeUser } from "@/app/actions";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const [isPending, startTransition] = useTransition();
-  const [message, setMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
+  const [message, setMessage] = useState<{
+    type: "success" | "error";
+    text: string;
+  } | null>(null);
+  const t = useTranslations("footer");
 
   const handleSubmit = async (formData: FormData) => {
     setMessage(null);
@@ -18,12 +23,17 @@ export default function Footer() {
       const result = await subscribeUser(formData);
 
       if (result.success) {
-        setMessage({ type: "success", text: "Successfully subscribed! 🎉" });
+        setMessage({ type: "success", text: t("newsletter.successMessage") });
         // Reset form
-        const form = document.getElementById("subscribe-form") as HTMLFormElement;
+        const form = document.getElementById(
+          "subscribe-form"
+        ) as HTMLFormElement;
         form?.reset();
       } else {
-        setMessage({ type: "error", text: result.error || "Something went wrong" });
+        setMessage({
+          type: "error",
+          text: result.error || t("newsletter.errorMessage"),
+        });
       }
 
       // Clear message after 5 seconds
@@ -50,9 +60,7 @@ export default function Footer() {
               <div className="text-3xl font-black text-white">WAQT</div>
             </div>
             <p className="text-neutral-400 leading-relaxed mb-6 max-w-md">
-              Your trusted companion for accurate prayer times, Qibla direction,
-              and Islamic guidance. Free, beautiful, and designed for modern
-              Muslims.
+              {t("description")}
             </p>
             {/* Social Links */}
             <div className="flex gap-4">
@@ -89,14 +97,16 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-6">Quick Links</h3>
+            <h3 className="text-white font-bold text-lg mb-6">
+              {t("quickLinks.title")}
+            </h3>
             <ul className="space-y-3">
               <li>
                 <Link
                   href="/privacy"
                   className="text-neutral-400 hover:text-waqt-primary transition-colors"
                 >
-                  Privacy Policy
+                  {t("quickLinks.privacy")}
                 </Link>
               </li>
               <li>
@@ -104,7 +114,7 @@ export default function Footer() {
                   href="/terms"
                   className="text-neutral-400 hover:text-waqt-primary transition-colors"
                 >
-                  Terms & Conditions
+                  {t("quickLinks.terms")}
                 </Link>
               </li>
             </ul>
@@ -112,9 +122,11 @@ export default function Footer() {
 
           {/* Newsletter */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-6">Stay Updated</h3>
+            <h3 className="text-white font-bold text-lg mb-6">
+              {t("newsletter.title")}
+            </h3>
             <p className="text-neutral-400 mb-4">
-              Get notified when WAQT launches on your platform
+              {t("newsletter.description")}
             </p>
             <form
               id="subscribe-form"
@@ -124,7 +136,7 @@ export default function Footer() {
               <input
                 type="email"
                 name="email"
-                placeholder="your@email.com"
+                placeholder={t("newsletter.placeholder")}
                 required
                 disabled={isPending}
                 className="px-4 py-3 bg-neutral-800 border border-neutral-700 text-white rounded-xl focus:outline-none focus:border-waqt-primary transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
@@ -134,7 +146,9 @@ export default function Footer() {
                 disabled={isPending}
                 className="px-6 py-3 bg-waqt-primary hover:bg-waqt-green-accent text-white font-bold rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                {isPending ? "Subscribing..." : "Notify Me"}
+                {isPending
+                  ? t("newsletter.subscribing")
+                  : t("newsletter.submit")}
               </button>
 
               {/* Message */}
@@ -157,7 +171,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-neutral-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-neutral-400 text-sm">
-              © {currentYear} WAQT. Made with ❤️ by{" "}
+              {t("copyright", { year: currentYear })}{" "}
               <Link
                 href="https://haccoo.dev"
                 target="_blank"

@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Gebedstijden & Islamitische Gids App",
+    "description": "Beheer je gebedstijden met Waqt. Nauwkeurige gebedstijden, Qibla-richting, digitale Tasbih, volledige Koran en meer. Binnenkort beschikbaar op iOS & Android.",
+    "keywords": [
+      "gebedstijden",
+      "salah",
+      "namaz",
+      "qibla",
+      "islamitische app",
+      "moslim app",
+      "koran",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "hijri kalender"
+    ],
+    "openGraph": {
+      "title": "WAQT - Gebedstijden & Islamitische Gids",
+      "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding.",
+      "type": "website",
+      "locale": "nl_NL"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Gebedstijden & Islamitische Gids",
+      "description": "Beheer je gebedstijden met Waqt. Binnenkort op iOS & Android."
+    }
+  },
+  "hero": {
+    "badge": "Je Betrouwbare Gebedsmetgezel",
+    "title": {
+      "part1": "Mis Nooit",
+      "highlight": "Meer",
+      "part2": "een Gebed"
+    },
+    "description": "Nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding in één mooie, gratis app.",
+    "imageAlt": "WAQT Gebedstijden App",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Talen"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Methoden"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis"
+      }
+    }
+  },
+  "features": {
+    "title": "Alles Wat Je Nodig Hebt",
+    "description": "Een uitgebreide islamitische metgezel ontworpen voor moderne moslims",
+    "items": {
+      "prayerTimes": {
+        "title": "Gebedstijden & Kalender",
+        "description": "Krijg nauwkeurige gebedstijden met afteltimers en een uitgebreide kalenderweergave. Volg zowel Gregoriaanse als Hidjri-datums met geïntegreerde gebedsschema's.",
+        "highlights": [
+          "Realtime aftellen",
+          "13 berekeningsmethoden",
+          "Dubbele kalenderweergave",
+          "Locatiegebaseerde tijden"
+        ]
+      },
+      "qibla": {
+        "title": "Qibla Finder & Meer",
+        "description": "Vind onmiddellijk de richting naar Mekka met ons geavanceerde kompas. Toegang tot gebedstijden, gemiste gebeden tracker en alle functies op één plek.",
+        "highlights": [
+          "Realtime kompas",
+          "Afstand tot Mekka",
+          "Gebedstijden dashboard",
+          "Gemiste gebeden tracker"
+        ]
+      },
+      "quran": {
+        "title": "Volledige Koran",
+        "description": "Lees de Heilige Koran met mooie typografie, vertalingen en versmarkeringen. Navigeer eenvoudig door Juz en Soera's.",
+        "highlights": [
+          "Volledige Korantekst",
+          "Versmarkeringen",
+          "Juz-navigatie",
+          "Mooi ontwerp"
+        ]
+      },
+      "tracker": {
+        "title": "Gebedstracker",
+        "description": "Volg je gemiste gebeden (Qada) met een intuïtieve interface. Houd Fajr, Dhuhr, Asr, Maghrib, Isha en Witr gebeden bij.",
+        "highlights": [
+          "Alle gebedstypen",
+          "Eenvoudig verhogen/verlagen",
+          "Visuele tracking",
+          "Blijf consistent"
+        ]
+      },
+      "share": {
+        "title": "Deel & Inspireer",
+        "description": "Maak mooie islamitische verhalen en posts met Koranverzen. Deel je geloof met aanpasbare achtergronden en ontwerpen.",
+        "highlights": [
+          "Verhaal maker",
+          "Koranverzen",
+          "Mooie achtergronden",
+          "Eenvoudig delen"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "En Er Is",
+    "titleHighlight": "Meer",
+    "description": "Een uitgebreide islamitische metgezel vol functies om je spirituele reis te ondersteunen",
+    "items": {
+      "quran": {
+        "title": "Volledige Koran",
+        "description": "Lees met vertaling, bladwijzer en meerdere thema's"
+      },
+      "calendar": {
+        "title": "Hidjri Kalender",
+        "description": "Volg islamitische datums en speciale gebeurtenissen"
+      },
+      "mosques": {
+        "title": "Nabijgelegen Moskeeën",
+        "description": "Vind moskeeën en halal plaatsen om je heen"
+      },
+      "notifications": {
+        "title": "Slimme Meldingen",
+        "description": "5 verschillende Adhan-geluiden met aangepaste waarschuwingen"
+      },
+      "tracker": {
+        "title": "Gebedstracker",
+        "description": "Volg gemiste gebeden (Qada) en blijf consistent"
+      },
+      "ramadan": {
+        "title": "Ramadan Modus",
+        "description": "Speciale functies voor de gezegende maand"
+      }
+    }
+  },
+  "cta": {
+    "title": "Klaar om je Reis te Beginnen?",
+    "description": "Sluit je aan bij duizenden moslims die WAQT vertrouwen voor hun dagelijkse gebeden en spirituele groei. Binnenkort beschikbaar op iOS en Android.",
+    "comingSoon": "Binnenkort Beschikbaar",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Ondersteunde Talen"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis te Gebruiken"
+      },
+      "offline": {
+        "value": "Offline",
+        "label": "Werkt Overal"
+      },
+      "noAds": {
+        "value": "Geen Advertenties",
+        "label": "Schone Ervaring"
+      }
+    }
+  },
+  "footer": {
+    "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding. Gratis, mooi en ontworpen voor moderne moslims.",
+    "quickLinks": {
+      "title": "Snelle Links",
+      "privacy": "Privacybeleid",
+      "terms": "Voorwaarden"
+    },
+    "newsletter": {
+      "title": "Blijf Op de Hoogte",
+      "description": "Krijg een melding wanneer WAQT wordt gelanceerd op je platform",
+      "placeholder": "your@email.com",
+      "submit": "Laat Me Weten",
+      "subscribing": "Abonneren...",
+      "successMessage": "Succesvol geabonneerd! 🎉",
+      "errorMessage": "Er is iets misgegaan"
+    },
+    "copyright": "© {year} WAQT. Gemaakt met ❤️ door"
+  },
+  "actions": {
+    "emailRequired": "E-mail is verplicht",
+    "somethingWrong": "Er is iets misgegaan",
+    "connectionError": "Er is een verbindingsfout opgetreden"
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "backToHome": "Terug naar Home",
+    "metadata": {
+      "title": "Privacybeleid - WAQT",
+      "description": "Lees het Privacybeleid voor de WAQT-app. Leer hoe we uw persoonlijke informatie en locatiegegevens verzamelen, gebruiken en beschermen."
+    }
+  },
+  "terms": {
+    "title": "Voorwaarden",
+    "backToHome": "Terug naar Home",
+    "metadata": {
+      "title": "Voorwaarden - WAQT",
+      "description": "Lees de Voorwaarden voor de WAQT-app. Leer over intellectueel eigendom, servicewijzigingen, gegevensbeveiliging en gebruikersverantwoordelijkheden."
+    }
+  }
+}

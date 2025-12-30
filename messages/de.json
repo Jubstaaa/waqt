@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Gebetszeiten & Islamische Anleitung App",
+    "description": "Verwalten Sie Ihre Gebetszeiten mit Waqt. Präzise Gebetszeiten, Qibla-Richtung, digitaler Tasbih, vollständiger Quran und mehr. Bald verfügbar auf iOS und Android.",
+    "keywords": [
+      "Gebetszeiten",
+      "Salah",
+      "Namaz",
+      "Qibla",
+      "islamische App",
+      "muslimische App",
+      "Quran",
+      "Adhan",
+      "Tasbih",
+      "Dhikr",
+      "Hidschri-Kalender"
+    ],
+    "openGraph": {
+      "title": "WAQT - Gebetszeiten & Islamische Anleitung",
+      "description": "Ihr vertrauenswürdiger Begleiter für genaue Gebetszeiten, Qibla-Richtung und islamische Anleitung.",
+      "type": "website",
+      "locale": "de_DE"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Gebetszeiten & Islamische Anleitung",
+      "description": "Verwalten Sie Ihre Gebetszeiten mit Waqt. Bald auf iOS und Android."
+    }
+  },
+  "hero": {
+    "badge": "Ihr Vertrauenswürdiger Gebetsbegleiter",
+    "title": {
+      "part1": "Verpassen Sie",
+      "highlight": "Nie Wieder",
+      "part2": "ein Gebet"
+    },
+    "description": "Genaue Gebetszeiten, Qibla-Richtung und islamische Anleitung in einer schönen, kostenlosen App.",
+    "imageAlt": "WAQT Gebetszeiten App",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Sprachen"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Methoden"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Kostenlos"
+      }
+    }
+  },
+  "features": {
+    "title": "Alles Was Sie Brauchen",
+    "description": "Ein umfassender islamischer Begleiter für moderne Muslime",
+    "items": {
+      "prayerTimes": {
+        "title": "Gebetszeiten & Kalender",
+        "description": "Erhalten Sie präzise Gebetszeiten mit Countdown-Timern und einer umfassenden Kalenderansicht. Verfolgen Sie sowohl gregorianische als auch Hidschri-Daten mit integrierten Gebetsplänen.",
+        "highlights": [
+          "Echtzeit-Countdown",
+          "13 Berechnungsmethoden",
+          "Doppelte Kalenderansicht",
+          "Standortbasierte Zeiten"
+        ]
+      },
+      "qibla": {
+        "title": "Qibla-Finder & Mehr",
+        "description": "Finden Sie sofort die Richtung nach Mekka mit unserem fortschrittlichen Kompass. Greifen Sie auf Gebetszeiten, Nachverfolgung verpasster Gebete und alle Funktionen an einem Ort zu.",
+        "highlights": [
+          "Echtzeit-Kompass",
+          "Entfernung nach Mekka",
+          "Gebetszeiten-Dashboard",
+          "Nachverfolgung verpasster Gebete"
+        ]
+      },
+      "quran": {
+        "title": "Vollständiger Quran",
+        "description": "Lesen Sie den Heiligen Quran mit schöner Typografie, Übersetzungen und Versmarkierungen. Navigieren Sie einfach durch Juz und Suren.",
+        "highlights": [
+          "Vollständiger Quran-Text",
+          "Versmarkierungen",
+          "Juz-Navigation",
+          "Schönes Design"
+        ]
+      },
+      "tracker": {
+        "title": "Gebets-Tracker",
+        "description": "Verfolgen Sie Ihre verpassten Gebete (Qada) mit einer intuitiven Benutzeroberfläche. Behalten Sie Fajr, Dhuhr, Asr, Maghrib, Isha und Witr Gebete im Auge.",
+        "highlights": [
+          "Alle Gebetstypen",
+          "Einfaches Erhöhen/Verringern",
+          "Visuelle Nachverfolgung",
+          "Bleiben Sie konsistent"
+        ]
+      },
+      "share": {
+        "title": "Teilen und Inspirieren",
+        "description": "Erstellen Sie schöne islamische Geschichten und Beiträge mit Quran-Versen. Teilen Sie Ihren Glauben mit anpassbaren Hintergründen und Designs.",
+        "highlights": [
+          "Geschichten-Ersteller",
+          "Quran-Verse",
+          "Schöne Hintergründe",
+          "Einfaches Teilen"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Und Es Gibt",
+    "titleHighlight": "Mehr",
+    "description": "Ein umfassender islamischer Begleiter voller Funktionen zur Unterstützung Ihrer spirituellen Reise",
+    "items": {
+      "quran": {
+        "title": "Vollständiger Quran",
+        "description": "Lesen Sie mit Übersetzung, Lesezeichen und mehreren Themen"
+      },
+      "calendar": {
+        "title": "Hidschri-Kalender",
+        "description": "Verfolgen Sie islamische Daten und besondere Ereignisse"
+      },
+      "mosques": {
+        "title": "Nahegelegene Moscheen",
+        "description": "Finden Sie Moscheen und halal Orte in Ihrer Nähe"
+      },
+      "notifications": {
+        "title": "Intelligente Benachrichtigungen",
+        "description": "5 verschiedene Adhan-Töne mit benutzerdefinierten Warnungen"
+      },
+      "tracker": {
+        "title": "Gebets-Tracker",
+        "description": "Verfolgen Sie verpasste Gebete (Qada) und bleiben Sie konsistent"
+      },
+      "ramadan": {
+        "title": "Ramadan-Modus",
+        "description": "Besondere Funktionen für den gesegneten Monat"
+      }
+    }
+  },
+  "cta": {
+    "title": "Bereit, Ihre Reise zu Beginnen?",
+    "description": "Schließen Sie sich Tausenden von Muslimen an, die WAQT für ihre täglichen Gebete und spirituelles Wachstum vertrauen. Bald verfügbar auf iOS und Android.",
+    "comingSoon": "Demnächst",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Unterstützte Sprachen"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Kostenlos zu Verwenden"
+      },
+      "offline": {
+        "value": "Offline",
+        "label": "Funktioniert Überall"
+      },
+      "noAds": {
+        "value": "Keine Werbung",
+        "label": "Saubere Erfahrung"
+      }
+    }
+  },
+  "footer": {
+    "description": "Ihr vertrauenswürdiger Begleiter für genaue Gebetszeiten, Qibla-Richtung und islamische Anleitung. Kostenlos, schön und für moderne Muslime gestaltet.",
+    "quickLinks": {
+      "title": "Schnelllinks",
+      "privacy": "Datenschutzrichtlinie",
+      "terms": "Allgemeine Geschäftsbedingungen"
+    },
+    "newsletter": {
+      "title": "Auf dem Laufenden Bleiben",
+      "description": "Erhalten Sie eine Benachrichtigung, wenn WAQT auf Ihrer Plattform veröffentlicht wird",
+      "placeholder": "ihre@email.com",
+      "submit": "Mich Benachrichtigen",
+      "subscribing": "Abonnieren...",
+      "successMessage": "Erfolgreich abonniert! 🎉",
+      "errorMessage": "Etwas ist schief gelaufen"
+    },
+    "copyright": "© {year} WAQT. Mit ❤️ gemacht von"
+  },
+  "actions": {
+    "emailRequired": "E-Mail ist erforderlich",
+    "somethingWrong": "Etwas ist schief gelaufen",
+    "connectionError": "Ein Verbindungsfehler ist aufgetreten"
+  },
+  "privacy": {
+    "title": "Datenschutzrichtlinie",
+    "backToHome": "Zurück zur Startseite",
+    "metadata": {
+      "title": "Datenschutzrichtlinie - WAQT",
+      "description": "Lesen Sie die Datenschutzrichtlinie der WAQT-App. Erfahren Sie, wie wir Ihre persönlichen Informationen und Standortdaten sammeln, verwenden und schützen."
+    }
+  },
+  "terms": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "backToHome": "Zurück zur Startseite",
+    "metadata": {
+      "title": "Allgemeine Geschäftsbedingungen - WAQT",
+      "description": "Lesen Sie die Allgemeinen Geschäftsbedingungen der WAQT-App. Erfahren Sie mehr über geistiges Eigentum, Dienständerungen, Datensicherheit und Benutzerverantwortlichkeiten."
+    }
+  }
+}

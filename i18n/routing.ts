@@ -1,0 +1,37 @@
+import { defineRouting } from "next-intl/routing";
+
+export const routing = defineRouting({
+  // A list of all locales that are supported
+  locales: [
+    "ar", // Arabic (SA)
+    "az", // Azerbaijani (AZ)
+    "bn", // Bengali (BD)
+    "bs", // Bosnian (BA)
+    "en", // English (US)
+    "zh", // Chinese (CN)
+    "fr", // French (FR)
+    "de", // German (DE)
+    "es", // Spanish (ES)
+    "fa", // Persian (IR)
+    "hi", // Hindi (IN)
+    "id", // Indonesian (ID)
+    "ku", // Kurdish
+    "ml", // Malayalam (IN)
+    "ms", // Malay (MY)
+    "nl", // Dutch (NL)
+    "pt", // Portuguese (PT)
+    "ru", // Russian (RU)
+    "sq", // Albanian (AL)
+    "sw", // Swahili (KE)
+    "ta", // Tamil (IN)
+    "tr", // Turkish (TR) - default
+    "ur", // Urdu (PK)
+    "uz", // Uzbek (UZ)
+  ],
+
+  // Used when no locale matches
+  defaultLocale: "en",
+
+  // Don't prefix default locale in URL (e.g., /about instead of /tr/about)
+  localePrefix: "as-needed",
+});

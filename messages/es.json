@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Aplicación de Horarios de Oración y Guía Islámica",
+    "description": "Domina tus horarios de oración con Waqt. Horarios de oración precisos, dirección de la Qibla, Tasbih digital, Corán completo y más. Próximamente en iOS y Android.",
+    "keywords": [
+      "horarios de oración",
+      "salah",
+      "namaz",
+      "qibla",
+      "aplicación islámica",
+      "aplicación musulmana",
+      "corán",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "calendario hijri"
+    ],
+    "openGraph": {
+      "title": "WAQT - Horarios de Oración y Guía Islámica",
+      "description": "Tu compañero de confianza para horarios de oración precisos, dirección de la Qibla y guía islámica.",
+      "type": "website",
+      "locale": "es_ES"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Horarios de Oración y Guía Islámica",
+      "description": "Domina tus horarios de oración con Waqt. Próximamente en iOS y Android."
+    }
+  },
+  "hero": {
+    "badge": "Tu Compañero de Oración de Confianza",
+    "title": {
+      "part1": "Nunca Te",
+      "highlight": "Pierdas",
+      "part2": "una Oración"
+    },
+    "description": "Horarios de oración precisos, dirección de la Qibla y guía islámica en una hermosa aplicación gratuita.",
+    "imageAlt": "Aplicación WAQT de Horarios de Oración",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Idiomas"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Métodos"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis"
+      }
+    }
+  },
+  "features": {
+    "title": "Todo Lo Que Necesitas",
+    "description": "Un compañero islámico integral diseñado para musulmanes modernos",
+    "items": {
+      "prayerTimes": {
+        "title": "Horarios de Oración y Calendario",
+        "description": "Obtén horarios de oración precisos con temporizadores de cuenta regresiva y una vista de calendario completa. Rastrea fechas gregorianas e hijri con horarios de oración integrados.",
+        "highlights": [
+          "Cuenta regresiva en tiempo real",
+          "13 métodos de cálculo",
+          "Vista de calendario dual",
+          "Horarios basados en ubicación"
+        ]
+      },
+      "qibla": {
+        "title": "Buscador de Qibla y Más",
+        "description": "Encuentra instantáneamente la dirección a La Meca con nuestra brújula avanzada. Accede a horarios de oración, rastreador de oraciones perdidas y todas las funciones en un solo lugar.",
+        "highlights": [
+          "Brújula en tiempo real",
+          "Distancia a La Meca",
+          "Panel de horarios de oración",
+          "Rastreador de oraciones perdidas"
+        ]
+      },
+      "quran": {
+        "title": "Corán Completo",
+        "description": "Lee el Sagrado Corán con hermosa tipografía, traducciones y marcadores de versos. Navega fácilmente a través de Juz y Suras.",
+        "highlights": [
+          "Texto completo del Corán",
+          "Marcadores de versos",
+          "Navegación por Juz",
+          "Hermoso diseño"
+        ]
+      },
+      "tracker": {
+        "title": "Rastreador de Oraciones",
+        "description": "Rastrea tus oraciones perdidas (Qada) con una interfaz intuitiva. Mantén un registro de las oraciones Fajr, Dhuhr, Asr, Maghrib, Isha y Witr.",
+        "highlights": [
+          "Todos los tipos de oración",
+          "Incremento/decremento fácil",
+          "Seguimiento visual",
+          "Mantén la consistencia"
+        ]
+      },
+      "share": {
+        "title": "Comparte e Inspira",
+        "description": "Crea hermosas historias y publicaciones islámicas con versos coránicos. Comparte tu fe con fondos y diseños personalizables.",
+        "highlights": [
+          "Creador de historias",
+          "Versos coránicos",
+          "Hermosos fondos",
+          "Compartir fácil"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Y Hay",
+    "titleHighlight": "Más",
+    "description": "Un compañero islámico integral lleno de funciones para apoyar tu viaje espiritual",
+    "items": {
+      "quran": {
+        "title": "Corán Completo",
+        "description": "Lee con traducción, marcadores y múltiples temas"
+      },
+      "calendar": {
+        "title": "Calendario Hijri",
+        "description": "Rastrea fechas islámicas y eventos especiales"
+      },
+      "mosques": {
+        "title": "Mezquitas Cercanas",
+        "description": "Encuentra mezquitas y lugares halal a tu alrededor"
+      },
+      "notifications": {
+        "title": "Notificaciones Inteligentes",
+        "description": "5 sonidos de Adhan diferentes con alertas personalizadas"
+      },
+      "tracker": {
+        "title": "Rastreador de Oraciones",
+        "description": "Rastrea oraciones perdidas (Qada) y mantén la consistencia"
+      },
+      "ramadan": {
+        "title": "Modo Ramadán",
+        "description": "Funciones especiales para el mes bendito"
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Listo para Comenzar tu Viaje?",
+    "description": "Únete a miles de musulmanes que confían en WAQT para sus oraciones diarias y crecimiento espiritual. Próximamente en iOS y Android.",
+    "comingSoon": "Próximamente",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Idiomas Soportados"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis para Usar"
+      },
+      "offline": {
+        "value": "Sin Conexión",
+        "label": "Funciona en Cualquier Lugar"
+      },
+      "noAds": {
+        "value": "Sin Anuncios",
+        "label": "Experiencia Limpia"
+      }
+    }
+  },
+  "footer": {
+    "description": "Tu compañero de confianza para horarios de oración precisos, dirección de la Qibla y guía islámica. Gratis, hermoso y diseñado para musulmanes modernos.",
+    "quickLinks": {
+      "title": "Enlaces Rápidos",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos y Condiciones"
+    },
+    "newsletter": {
+      "title": "Mantente Actualizado",
+      "description": "Recibe una notificación cuando WAQT se lance en tu plataforma",
+      "placeholder": "tu@email.com",
+      "submit": "Notifícame",
+      "subscribing": "Suscribiendo...",
+      "successMessage": "¡Suscrito exitosamente! 🎉",
+      "errorMessage": "Algo salió mal"
+    },
+    "copyright": "© {year} WAQT. Hecho con ❤️ por"
+  },
+  "actions": {
+    "emailRequired": "El correo electrónico es requerido",
+    "somethingWrong": "Algo salió mal",
+    "connectionError": "Ocurrió un error de conexión"
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "backToHome": "Volver al Inicio",
+    "metadata": {
+      "title": "Política de Privacidad - WAQT",
+      "description": "Lee la Política de Privacidad de la aplicación WAQT. Aprende cómo recopilamos, usamos y protegemos tu información personal y datos de ubicación."
+    }
+  },
+  "terms": {
+    "title": "Términos y Condiciones",
+    "backToHome": "Volver al Inicio",
+    "metadata": {
+      "title": "Términos y Condiciones - WAQT",
+      "description": "Lee los Términos y Condiciones de la aplicación WAQT. Aprende sobre propiedad intelectual, modificaciones de servicio, seguridad de datos y responsabilidades del usuario."
+    }
+  }
+}

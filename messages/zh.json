@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "WAQT - 礼拜时间和伊斯兰指导应用",
+    "description": "使用 Waqt 管理您的礼拜时间。精确的礼拜时间、朝向方向、数字念珠、完整古兰经等。即将在 iOS 和 Android 上推出。",
+    "keywords": [
+      "礼拜时间",
+      "礼拜",
+      "拜功",
+      "朝向",
+      "伊斯兰应用",
+      "穆斯林应用",
+      "古兰经",
+      "宣礼",
+      "念珠",
+      "记主",
+      "回历"
+    ],
+    "openGraph": {
+      "title": "WAQT - 礼拜时间和伊斯兰指导",
+      "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。",
+      "type": "website",
+      "locale": "zh_CN"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - 礼拜时间和伊斯兰指导",
+      "description": "使用 Waqt 管理您的礼拜时间。即将在 iOS 和 Android 上推出。"
+    }
+  },
+  "hero": {
+    "badge": "您值得信赖的礼拜伙伴",
+    "title": {
+      "part1": "再也不会",
+      "highlight": "错过",
+      "part2": "礼拜"
+    },
+    "description": "精确的礼拜时间、朝向方向和伊斯兰指导，全部在一个美观、免费的应用中。",
+    "imageAlt": "WAQT 礼拜时间应用",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "语言"
+      },
+      "methods": {
+        "value": "13",
+        "label": "方法"
+      },
+      "free": {
+        "value": "100%",
+        "label": "免费"
+      }
+    }
+  },
+  "features": {
+    "title": "您需要的一切",
+    "description": "为现代穆斯林设计的全面伊斯兰伙伴",
+    "items": {
+      "prayerTimes": {
+        "title": "礼拜时间和日历",
+        "description": "通过倒计时器和全面的日历视图获得精确的礼拜时间。通过集成的礼拜时间表跟踪公历和回历日期。",
+        "highlights": [
+          "实时倒计时",
+          "13 种计算方法",
+          "双日历视图",
+          "基于位置的时间"
+        ]
+      },
+      "qibla": {
+        "title": "朝向查找器和更多",
+        "description": "使用我们先进的指南针立即找到麦加的方向。在一个地方访问礼拜时间、错过的礼拜跟踪器和所有功能。",
+        "highlights": [
+          "实时指南针",
+          "到麦加的距离",
+          "礼拜时间仪表板",
+          "错过的礼拜跟踪器"
+        ]
+      },
+      "quran": {
+        "title": "完整古兰经",
+        "description": "以精美的排版、翻译和经文标记阅读神圣的古兰经。轻松浏览卷和章节。",
+        "highlights": ["完整古兰经文本", "经文标记", "卷导航", "精美设计"]
+      },
+      "tracker": {
+        "title": "礼拜跟踪器",
+        "description": "通过直观的界面跟踪您错过的礼拜（还补）。跟踪晨礼、晌礼、晡礼、昏礼、宵礼和奇数拜。",
+        "highlights": ["所有礼拜类型", "轻松增减", "可视化跟踪", "保持一致性"]
+      },
+      "share": {
+        "title": "分享和启发",
+        "description": "使用古兰经经文创建精美的伊斯兰故事和帖子。通过可自定义的背景和设计分享您的信仰。",
+        "highlights": ["故事创建器", "古兰经经文", "精美背景", "轻松分享"]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "还有",
+    "titleHighlight": "更多",
+    "description": "一个功能丰富的全面伊斯兰伙伴，支持您的精神之旅",
+    "items": {
+      "quran": {
+        "title": "完整古兰经",
+        "description": "使用翻译、书签和多个主题阅读"
+      },
+      "calendar": {
+        "title": "回历",
+        "description": "跟踪伊斯兰日期和特殊事件"
+      },
+      "mosques": {
+        "title": "附近清真寺",
+        "description": "查找您周围的清真寺和清真场所"
+      },
+      "notifications": {
+        "title": "智能通知",
+        "description": "5 种不同的宣礼声音，带自定义提醒"
+      },
+      "tracker": {
+        "title": "礼拜跟踪器",
+        "description": "跟踪错过的礼拜（还补）并保持一致性"
+      },
+      "ramadan": {
+        "title": "斋月模式",
+        "description": "为神圣月份提供的特殊功能"
+      }
+    }
+  },
+  "cta": {
+    "title": "准备好开始您的旅程了吗？",
+    "description": "加入数千名信任 WAQT 进行日常礼拜和精神成长的穆斯林。即将在 iOS 和 Android 上推出。",
+    "comingSoon": "即将推出",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "支持的语言"
+      },
+      "free": {
+        "value": "100%",
+        "label": "免费使用"
+      },
+      "offline": {
+        "value": "离线",
+        "label": "随处可用"
+      },
+      "noAds": {
+        "value": "无广告",
+        "label": "纯净体验"
+      }
+    }
+  },
+  "footer": {
+    "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。免费、美观，专为现代穆斯林设计。",
+    "quickLinks": {
+      "title": "快速链接",
+      "privacy": "隐私政策",
+      "terms": "条款和条件"
+    },
+    "newsletter": {
+      "title": "保持更新",
+      "description": "当 WAQT 在您的平台上推出时收到通知",
+      "placeholder": "your@email.com",
+      "submit": "通知我",
+      "subscribing": "订阅中...",
+      "successMessage": "成功订阅！🎉",
+      "errorMessage": "出了点问题"
+    },
+    "copyright": "© {year} WAQT. 由 ❤️ 制作"
+  },
+  "actions": {
+    "emailRequired": "需要电子邮件",
+    "somethingWrong": "出了点问题",
+    "connectionError": "发生连接错误"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "backToHome": "返回首页",
+    "metadata": {
+      "title": "隐私政策 - WAQT",
+      "description": "阅读 WAQT 应用的隐私政策。了解我们如何收集、使用和保护您的个人信息和位置数据。"
+    }
+  },
+  "terms": {
+    "title": "条款和条件",
+    "backToHome": "返回首页",
+    "metadata": {
+      "title": "条款和条件 - WAQT",
+      "description": "阅读 WAQT 应用的条款和条件。了解知识产权、服务修改、数据安全和用户责任。"
+    }
+  }
+}

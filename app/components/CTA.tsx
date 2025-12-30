@@ -3,20 +3,22 @@
 import { useRef } from "react";
 import Image from "next/image";
 import { motion, useInView } from "framer-motion";
+import { useTranslations } from "next-intl";
 import AnimatedBackground from "./ui/AnimatedBackground";
 import DownloadButtons from "./ui/DownloadButtons";
 import StatsGrid from "./ui/StatsGrid";
 
-const stats = [
-  { value: "24", label: "Languages Supported" },
-  { value: "100%", label: "Free to Use" },
-  { value: "Offline", label: "Works Anywhere" },
-  { value: "No Ads", label: "Clean Experience" },
-];
-
 export default function CTA() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const t = useTranslations("cta");
+
+  const stats = [
+    { value: t("stats.languages.value"), label: t("stats.languages.label") },
+    { value: t("stats.free.value"), label: t("stats.free.label") },
+    { value: t("stats.offline.value"), label: t("stats.offline.label") },
+    { value: t("stats.noAds.value"), label: t("stats.noAds.label") },
+  ];
 
   return (
     <section
@@ -56,7 +58,7 @@ export default function CTA() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            Ready to Start Your Journey?
+            {t("title")}
           </motion.h2>
 
           {/* Description */}
@@ -66,8 +68,7 @@ export default function CTA() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            Join thousands of Muslims who trust WAQT for their daily prayers and
-            spiritual growth. Available soon on iOS and Android.
+            {t("description")}
           </motion.p>
 
           {/* Download Buttons */}
@@ -95,7 +96,7 @@ export default function CTA() {
               className="px-8 py-3 bg-white/20 backdrop-blur-md text-white rounded-full text-lg font-semibold border border-white/30"
               whileHover={{ scale: 1.05, backgroundColor: "rgba(255,255,255,0.3)" }}
             >
-              Coming Soon
+              {t("comingSoon")}
             </motion.span>
           </motion.div>
 

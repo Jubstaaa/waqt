@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Namoz Vaqtlari va Islomiy Yo'riqnoma Ilovasi",
+    "description": "Waqt bilan namoz vaqtlaringizni boshqaring. Aniq namoz vaqtlari, Qibla yo'nalishi, raqamli Tasbih, to'liq Qur'on va boshqalar. Tez orada iOS va Android'da.",
+    "keywords": [
+      "namoz vaqtlari",
+      "salah",
+      "namaz",
+      "qibla",
+      "islomiy ilova",
+      "musulmon ilovasi",
+      "qur'on",
+      "azon",
+      "tasbih",
+      "zikr",
+      "hijriy taqvim"
+    ],
+    "openGraph": {
+      "title": "WAQT - Namoz Vaqtlari va Islomiy Yo'riqnoma",
+      "description": "Aniq namoz vaqtlari, Qibla yo'nalishi va islomiy yo'riqnoma uchun ishonchli hamrohingiz.",
+      "type": "website",
+      "locale": "uz_UZ"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Namoz Vaqtlari va Islomiy Yo'riqnoma",
+      "description": "Waqt bilan namoz vaqtlaringizni boshqaring. Tez orada iOS va Android'da."
+    }
+  },
+  "hero": {
+    "badge": "Sizning Ishonchli Namoz Hamrohingiz",
+    "title": {
+      "part1": "Hech Qachon",
+      "highlight": "Namozni",
+      "part2": "Qoldirmang"
+    },
+    "description": "Aniq namoz vaqtlari, Qibla yo'nalishi va islomiy yo'riqnoma bitta chiroyli, bepul ilovada.",
+    "imageAlt": "WAQT Namoz Vaqtlari Ilovasi",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Tillar"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Usullar"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Bepul"
+      }
+    }
+  },
+  "features": {
+    "title": "Sizga Kerakli Hammasi",
+    "description": "Zamonaviy musulmonlar uchun mo'ljallangan keng qamrovli islomiy hamroh",
+    "items": {
+      "prayerTimes": {
+        "title": "Namoz Vaqtlari va Taqvim",
+        "description": "Teskari hisoblagichlar va keng qamrovli taqvim ko'rinishi bilan aniq namoz vaqtlarini oling. Integratsiyalashgan namoz jadvali bilan Grigorian va Hijriy sanalarni kuzating.",
+        "highlights": [
+          "Real vaqt teskari hisoblash",
+          "13 hisoblash usullari",
+          "Ikki tomonlama taqvim ko'rinishi",
+          "Joylashuvga asoslangan vaqtlar"
+        ]
+      },
+      "qibla": {
+        "title": "Qibla Topuvchi va Boshqalar",
+        "description": "Bizning ilg'or kompasimiz bilan Makka yo'nalishini darhol toping. Namoz vaqtlari, o'tkazib yuborilgan namozlar kuzatuvchisi va barcha funksiyalarga bitta joyda kirish.",
+        "highlights": [
+          "Real vaqt kompasi",
+          "Makka masofasi",
+          "Namoz vaqtlari boshqaruv paneli",
+          "O'tkazib yuborilgan namozlar kuzatuvchisi"
+        ]
+      },
+      "quran": {
+        "title": "To'liq Qur'on",
+        "description": "Chiroyli tipografiya, tarjimalar va oyat belgilari bilan Muqaddas Qur'onni o'qing. Juz va Suralar orqali osonlik bilan harakat qiling.",
+        "highlights": [
+          "To'liq Qur'on matni",
+          "Oyat belgilari",
+          "Juz navigatsiyasi",
+          "Chiroyli dizayn"
+        ]
+      },
+      "tracker": {
+        "title": "Namoz Kuzatuvchisi",
+        "description": "Intuitiv interfeys bilan o'tkazib yuborilgan namozlaringizni (Qazo) kuzating. Fajr, Zuhr, Asr, Mag'rib, Isho va Vitr namozlarini kuzating.",
+        "highlights": [
+          "Barcha namoz turlari",
+          "Oson oshirish/kamaytirish",
+          "Vizual kuzatish",
+          "Izchil bo'ling"
+        ]
+      },
+      "share": {
+        "title": "Ulashish va Ilhomlantirish",
+        "description": "Qur'oniy oyatlar bilan chiroyli islomiy hikoyalar va postlar yarating. Sozlanishi mumkin bo'lgan fonlar va dizaynlar bilan e'tiqodingizni ulashing.",
+        "highlights": [
+          "Hikoya yaratuvchisi",
+          "Qur'oniy oyatlar",
+          "Chiroyli fonlar",
+          "Oson ulashish"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Va Yana",
+    "titleHighlight": "Ko'proq",
+    "description": "Ruhiy safaringizni qo'llab-quvvatlash uchun funksiyalar bilan to'ldirilgan keng qamrovli islomiy hamroh",
+    "items": {
+      "quran": {
+        "title": "To'liq Qur'on",
+        "description": "Tarjima, xatcho'p va bir nechta mavzular bilan o'qing"
+      },
+      "calendar": {
+        "title": "Hijriy Taqvim",
+        "description": "Islomiy sanalar va maxsus voqealar kuzating"
+      },
+      "mosques": {
+        "title": "Yaqin Masjidlar",
+        "description": "Atrofdagi masjidlar va halol joylarni toping"
+      },
+      "notifications": {
+        "title": "Aqlli Bildirishnomalar",
+        "description": "Maxsus ogohlantirishlar bilan 5 xil Azon tovushlari"
+      },
+      "tracker": {
+        "title": "Namoz Kuzatuvchisi",
+        "description": "O'tkazib yuborilgan namozlarni (Qazo) kuzating va izchil bo'ling"
+      },
+      "ramadan": {
+        "title": "Ramazon Rejimi",
+        "description": "Muborak oy uchun maxsus funksiyalar"
+      }
+    }
+  },
+  "cta": {
+    "title": "Safaringizni Boshlashga Tayyormisiz?",
+    "description": "Kunlik namozlari va ruhiy o'sishi uchun WAQT'ga ishonadigan minglab musulmonlarga qo'shiling. Tez orada iOS va Android'da.",
+    "comingSoon": "Tez Orada",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Qo'llab-quvvatlanadigan Tillar"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Bepul Foydalanish"
+      },
+      "offline": {
+        "value": "Oflayn",
+        "label": "Har Qanday Joyda Ishlaydi"
+      },
+      "noAds": {
+        "value": "Reklama Yo'q",
+        "label": "Toza Tajriba"
+      }
+    }
+  },
+  "footer": {
+    "description": "Aniq namoz vaqtlari, Qibla yo'nalishi va islomiy yo'riqnoma uchun ishonchli hamrohingiz. Bepul, chiroyli va zamonaviy musulmonlar uchun mo'ljallangan.",
+    "quickLinks": {
+      "title": "Tezkor Havolalar",
+      "privacy": "Maxfiylik Siyosati",
+      "terms": "Shartlar va Qoidalar"
+    },
+    "newsletter": {
+      "title": "Yangilanishlarda Qoling",
+      "description": "WAQT platformangizda ishga tushganda xabar oling",
+      "placeholder": "your@email.com",
+      "submit": "Menga Xabar Bering",
+      "subscribing": "Obuna bo'lish...",
+      "successMessage": "Muvaffaqiyatli obuna bo'ldingiz! 🎉",
+      "errorMessage": "Nimadir noto'g'ri ketdi"
+    },
+    "copyright": "© {year} WAQT. ❤️ bilan yaratilgan"
+  },
+  "actions": {
+    "emailRequired": "Email talab qilinadi",
+    "somethingWrong": "Nimadir noto'g'ri ketdi",
+    "connectionError": "Ulanish xatosi yuz berdi"
+  },
+  "privacy": {
+    "title": "Maxfiylik Siyosati",
+    "backToHome": "Bosh Sahifaga Qaytish",
+    "metadata": {
+      "title": "Maxfiylik Siyosati - WAQT",
+      "description": "WAQT ilovasi uchun Maxfiylik Siyosatini o'qing. Shaxsiy ma'lumotlaringiz va joylashuv ma'lumotlarini qanday to'playmiz, ishlatamiz va himoya qilamizni biling."
+    }
+  },
+  "terms": {
+    "title": "Shartlar va Qoidalar",
+    "backToHome": "Bosh Sahifaga Qaytish",
+    "metadata": {
+      "title": "Shartlar va Qoidalar - WAQT",
+      "description": "WAQT ilovasi uchun Shartlar va Qoidalarni o'qing. Intellektual mulk, xizmat o'zgarishlari, ma'lumotlar xavfsizligi va foydalanuvchi mas'uliyatlari haqida biling."
+    }
+  }
+}

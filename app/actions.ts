@@ -1,10 +1,14 @@
 "use server";
 
+import { getLocale, getTranslations } from "next-intl/server";
+
 export async function subscribeUser(formData: FormData) {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "actions" });
   const email = formData.get("email");
 
   if (!email || typeof email !== "string") {
-    return { error: "Email is required" };
+    return { error: t("emailRequired") };
   }
 
   try {
@@ -24,10 +28,10 @@ export async function subscribeUser(formData: FormData) {
       return { success: true };
     } else {
       const errorData = await response.json();
-      return { error: errorData.message || "Something went wrong" };
+      return { error: errorData.message || t("somethingWrong") };
     }
   } catch (error) {
     console.error("Subscription error:", error);
-    return { error: "Connection error occurred" };
+    return { error: t("connectionError") };
   }
 }

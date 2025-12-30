@@ -1,16 +1,25 @@
 import type { Metadata } from "next";
-import LegalPageHeader from "../components/LegalPageHeader";
+import { getTranslations, getLocale } from "next-intl/server";
+import LegalPageHeader from "../../components/LegalPageHeader";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions - WAQT",
-  description:
-    "Read the Terms & Conditions for WAQT app. Learn about intellectual property, service modifications, data security, and user responsibilities.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "terms.metadata" });
 
-export default function TermsPage() {
+  return {
+    title: t("title"),
+    description: t("description"),
+  };
+}
+
+export default async function TermsPage() {
+  const locale = await getLocale();
+
+  const t = await getTranslations({ locale, namespace: "terms" });
+
   return (
     <div className="min-h-screen bg-background">
-      <LegalPageHeader title="Terms & Conditions" />
+      <LegalPageHeader title={t("title")} namespace="terms" />
 
       <div className="container mx-auto px-6 py-16">
         <div className="max-w-4xl mx-auto">

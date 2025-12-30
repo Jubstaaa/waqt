@@ -1,16 +1,25 @@
 import type { Metadata } from "next";
-import LegalPageHeader from "../components/LegalPageHeader";
+import { getTranslations, getLocale } from "next-intl/server";
+import LegalPageHeader from "../../components/LegalPageHeader";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy - WAQT",
-  description:
-    "Read the Privacy Policy for WAQT app. Learn how we collect, use, and protect your personal information and location data.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "privacy.metadata" });
 
-export default function PrivacyPage() {
+  return {
+    title: t("title"),
+    description: t("description"),
+  };
+}
+
+export default async function PrivacyPage() {
+  const locale = await getLocale();
+
+  const t = await getTranslations({ locale, namespace: "privacy" });
+
   return (
     <div className="min-h-screen bg-background">
-      <LegalPageHeader title="Privacy Policy" />
+      <LegalPageHeader title={t("title")} namespace="privacy" />
 
       <div className="container mx-auto px-6 py-16">
         <div className="max-w-4xl mx-auto">

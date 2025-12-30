@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Aplikasi Waktu Sholat & Panduan Islami",
+    "description": "Kelola waktu sholat Anda dengan Waqt. Waktu sholat yang tepat, arah Qibla, Tasbih digital, Al-Quran lengkap, dan lebih banyak lagi. Segera hadir di iOS & Android.",
+    "keywords": [
+      "waktu sholat",
+      "salah",
+      "namaz",
+      "qibla",
+      "aplikasi islami",
+      "aplikasi muslim",
+      "quran",
+      "adhan",
+      "tasbih",
+      "dzikir",
+      "kalender hijriah"
+    ],
+    "openGraph": {
+      "title": "WAQT - Waktu Sholat & Panduan Islami",
+      "description": "Teman terpercaya Anda untuk waktu sholat yang akurat, arah Qibla, dan panduan Islami.",
+      "type": "website",
+      "locale": "id_ID"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Waktu Sholat & Panduan Islami",
+      "description": "Kelola waktu sholat Anda dengan Waqt. Segera hadir di iOS & Android."
+    }
+  },
+  "hero": {
+    "badge": "Teman Sholat Terpercaya Anda",
+    "title": {
+      "part1": "Jangan Sampai",
+      "highlight": "Terlewat",
+      "part2": "Sholat Lagi"
+    },
+    "description": "Waktu sholat yang akurat, arah Qibla, dan panduan Islami dalam satu aplikasi yang indah dan gratis.",
+    "imageAlt": "Aplikasi Waktu Sholat WAQT",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Bahasa"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Metode"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis"
+      }
+    }
+  },
+  "features": {
+    "title": "Semua Yang Anda Butuhkan",
+    "description": "Teman Islami komprehensif yang dirancang untuk Muslim modern",
+    "items": {
+      "prayerTimes": {
+        "title": "Waktu Sholat & Kalender",
+        "description": "Dapatkan waktu sholat yang tepat dengan timer hitung mundur dan tampilan kalender komprehensif. Lacak tanggal Masehi dan Hijriah dengan jadwal sholat terintegrasi.",
+        "highlights": [
+          "Hitung mundur waktu nyata",
+          "13 metode perhitungan",
+          "Tampilan kalender ganda",
+          "Waktu berbasis lokasi"
+        ]
+      },
+      "qibla": {
+        "title": "Pencari Qibla & Lebih Banyak",
+        "description": "Temukan arah ke Mekah secara instan dengan kompas canggih kami. Akses waktu sholat, pelacak sholat yang terlewat, dan semua fitur di satu tempat.",
+        "highlights": [
+          "Kompas waktu nyata",
+          "Jarak ke Mekah",
+          "Dasbor waktu sholat",
+          "Pelacak sholat yang terlewat"
+        ]
+      },
+      "quran": {
+        "title": "Al-Quran Lengkap",
+        "description": "Baca Al-Quran Suci dengan tipografi yang indah, terjemahan, dan penanda ayat. Navigasi dengan mudah melalui Juz dan Surah.",
+        "highlights": [
+          "Teks Al-Quran lengkap",
+          "Penanda ayat",
+          "Navigasi Juz",
+          "Desain yang indah"
+        ]
+      },
+      "tracker": {
+        "title": "Pelacak Sholat",
+        "description": "Lacak sholat yang terlewat (Qada) Anda dengan antarmuka yang intuitif. Pantau sholat Fajr, Dhuhr, Asr, Maghrib, Isha, dan Witr.",
+        "highlights": [
+          "Semua jenis sholat",
+          "Peningkatan/penurunan mudah",
+          "Pelacakan visual",
+          "Tetap konsisten"
+        ]
+      },
+      "share": {
+        "title": "Bagikan & Inspirasi",
+        "description": "Buat cerita dan postingan Islami yang indah dengan ayat-ayat Al-Quran. Bagikan iman Anda dengan latar belakang dan desain yang dapat disesuaikan.",
+        "highlights": [
+          "Pembuat cerita",
+          "Ayat-ayat Al-Quran",
+          "Latar belakang yang indah",
+          "Berbagi mudah"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Dan Masih",
+    "titleHighlight": "Ada Lagi",
+    "description": "Teman Islami komprehensif yang penuh fitur untuk mendukung perjalanan spiritual Anda",
+    "items": {
+      "quran": {
+        "title": "Al-Quran Lengkap",
+        "description": "Baca dengan terjemahan, bookmark, dan beberapa tema"
+      },
+      "calendar": {
+        "title": "Kalender Hijriah",
+        "description": "Lacak tanggal Islami dan acara khusus"
+      },
+      "mosques": {
+        "title": "Masjid Terdekat",
+        "description": "Temukan masjid dan tempat halal di sekitar Anda"
+      },
+      "notifications": {
+        "title": "Notifikasi Cerdas",
+        "description": "5 suara Adhan berbeda dengan peringatan khusus"
+      },
+      "tracker": {
+        "title": "Pelacak Sholat",
+        "description": "Lacak sholat yang terlewat (Qada) dan tetap konsisten"
+      },
+      "ramadan": {
+        "title": "Mode Ramadhan",
+        "description": "Fitur khusus untuk bulan yang diberkati"
+      }
+    }
+  },
+  "cta": {
+    "title": "Siap Memulai Perjalanan Anda?",
+    "description": "Bergabunglah dengan ribuan Muslim yang mempercayai WAQT untuk sholat harian dan pertumbuhan spiritual mereka. Segera hadir di iOS dan Android.",
+    "comingSoon": "Segera Hadir",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Bahasa yang Didukung"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Gratis Digunakan"
+      },
+      "offline": {
+        "value": "Offline",
+        "label": "Bekerja Di Mana Saja"
+      },
+      "noAds": {
+        "value": "Tanpa Iklan",
+        "label": "Pengalaman Bersih"
+      }
+    }
+  },
+  "footer": {
+    "description": "Teman terpercaya Anda untuk waktu sholat yang akurat, arah Qibla, dan panduan Islami. Gratis, indah, dan dirancang untuk Muslim modern.",
+    "quickLinks": {
+      "title": "Tautan Cepat",
+      "privacy": "Kebijakan Privasi",
+      "terms": "Syarat & Ketentuan"
+    },
+    "newsletter": {
+      "title": "Tetap Terbarui",
+      "description": "Dapatkan notifikasi ketika WAQT diluncurkan di platform Anda",
+      "placeholder": "your@email.com",
+      "submit": "Beri Tahu Saya",
+      "subscribing": "Berlangganan...",
+      "successMessage": "Berhasil berlangganan! 🎉",
+      "errorMessage": "Terjadi kesalahan"
+    },
+    "copyright": "© {year} WAQT. Dibuat dengan ❤️ oleh"
+  },
+  "actions": {
+    "emailRequired": "Email diperlukan",
+    "somethingWrong": "Terjadi kesalahan",
+    "connectionError": "Terjadi kesalahan koneksi"
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "backToHome": "Kembali ke Beranda",
+    "metadata": {
+      "title": "Kebijakan Privasi - WAQT",
+      "description": "Baca Kebijakan Privasi untuk aplikasi WAQT. Pelajari bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi pribadi dan data lokasi Anda."
+    }
+  },
+  "terms": {
+    "title": "Syarat & Ketentuan",
+    "backToHome": "Kembali ke Beranda",
+    "metadata": {
+      "title": "Syarat & Ketentuan - WAQT",
+      "description": "Baca Syarat & Ketentuan untuk aplikasi WAQT. Pelajari tentang kekayaan intelektual, modifikasi layanan, keamanan data, dan tanggung jawab pengguna."
+    }
+  }
+}

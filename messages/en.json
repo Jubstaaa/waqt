@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Prayer Times & Islamic Guidance App",
+    "description": "Master your prayer times with Waqt. Precise prayer times, Qibla direction, digital Tasbih, full Quran, and more. Available on iOS & Android soon.",
+    "keywords": [
+      "prayer times",
+      "salah",
+      "namaz",
+      "qibla",
+      "islamic app",
+      "muslim app",
+      "quran",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "hijri calendar"
+    ],
+    "openGraph": {
+      "title": "WAQT - Prayer Times & Islamic Guidance",
+      "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance.",
+      "type": "website",
+      "locale": "en_US"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Prayer Times & Islamic Guidance",
+      "description": "Master your prayer times with Waqt. Coming soon on iOS & Android."
+    }
+  },
+  "hero": {
+    "badge": "Your Trusted Prayer Companion",
+    "title": {
+      "part1": "Never Miss a",
+      "highlight": "Prayer",
+      "part2": "Again"
+    },
+    "description": "Accurate prayer times, Qibla direction, and Islamic guidance all in one beautiful, free app.",
+    "imageAlt": "WAQT Prayer Times App",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Languages"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Methods"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Free"
+      }
+    }
+  },
+  "features": {
+    "title": "Everything You Need",
+    "description": "A comprehensive Islamic companion designed for modern Muslims",
+    "items": {
+      "prayerTimes": {
+        "title": "Prayer Times & Calendar",
+        "description": "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
+        "highlights": [
+          "Real-time countdown",
+          "13 calculation methods",
+          "Dual calendar view",
+          "Location-based times"
+        ]
+      },
+      "qibla": {
+        "title": "Qibla Finder & More",
+        "description": "Find the direction to Mecca instantly with our advanced compass. Access prayer times, missed prayers tracker, and all features in one place.",
+        "highlights": [
+          "Real-time compass",
+          "Distance to Mecca",
+          "Prayer times dashboard",
+          "Missed prayers tracker"
+        ]
+      },
+      "quran": {
+        "title": "Complete Quran",
+        "description": "Read the Holy Quran with beautiful typography, translations, and verse markers. Navigate easily through Juz and Surahs.",
+        "highlights": [
+          "Full Quran text",
+          "Verse markers",
+          "Juz navigation",
+          "Beautiful design"
+        ]
+      },
+      "tracker": {
+        "title": "Prayer Tracker",
+        "description": "Track your missed prayers (Qada) with an intuitive interface. Keep track of Fajr, Dhuhr, Asr, Maghrib, Isha, and Witr prayers.",
+        "highlights": [
+          "All prayer types",
+          "Easy increment/decrement",
+          "Visual tracking",
+          "Stay consistent"
+        ]
+      },
+      "share": {
+        "title": "Share & Inspire",
+        "description": "Create beautiful Islamic stories and posts with Quranic verses. Share your faith with customizable backgrounds and designs.",
+        "highlights": [
+          "Story creator",
+          "Quranic verses",
+          "Beautiful backgrounds",
+          "Easy sharing"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "And There's",
+    "titleHighlight": "More",
+    "description": "A comprehensive Islamic companion packed with features to support your spiritual journey",
+    "items": {
+      "quran": {
+        "title": "Complete Quran",
+        "description": "Read with translation, bookmark, and multiple themes"
+      },
+      "calendar": {
+        "title": "Hijri Calendar",
+        "description": "Track Islamic dates and special events"
+      },
+      "mosques": {
+        "title": "Nearby Mosques",
+        "description": "Find mosques and halal places around you"
+      },
+      "notifications": {
+        "title": "Smart Notifications",
+        "description": "5 different Adhan sounds with custom alerts"
+      },
+      "tracker": {
+        "title": "Prayer Tracker",
+        "description": "Track missed prayers (Qada) and stay consistent"
+      },
+      "ramadan": {
+        "title": "Ramadan Mode",
+        "description": "Special features for the blessed month"
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Start Your Journey?",
+    "description": "Join thousands of Muslims who trust WAQT for their daily prayers and spiritual growth. Available soon on iOS and Android.",
+    "comingSoon": "Coming Soon",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Languages Supported"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Free to Use"
+      },
+      "offline": {
+        "value": "Offline",
+        "label": "Works Anywhere"
+      },
+      "noAds": {
+        "value": "No Ads",
+        "label": "Clean Experience"
+      }
+    }
+  },
+  "footer": {
+    "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance. Free, beautiful, and designed for modern Muslims.",
+    "quickLinks": {
+      "title": "Quick Links",
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Get notified when WAQT launches on your platform",
+      "placeholder": "your@email.com",
+      "submit": "Notify Me",
+      "subscribing": "Subscribing...",
+      "successMessage": "Successfully subscribed! 🎉",
+      "errorMessage": "Something went wrong"
+    },
+    "copyright": "© {year} WAQT. Made with ❤️ by"
+  },
+  "actions": {
+    "emailRequired": "Email is required",
+    "somethingWrong": "Something went wrong",
+    "connectionError": "Connection error occurred"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "backToHome": "Back to Home",
+    "metadata": {
+      "title": "Privacy Policy - WAQT",
+      "description": "Read the Privacy Policy for WAQT app. Learn how we collect, use, and protect your personal information and location data."
+    }
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "backToHome": "Back to Home",
+    "metadata": {
+      "title": "Terms & Conditions - WAQT",
+      "description": "Read the Terms & Conditions for WAQT app. Learn about intellectual property, service modifications, data security, and user responsibilities."
+    }
+  }
+}

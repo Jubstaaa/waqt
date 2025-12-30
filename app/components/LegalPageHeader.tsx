@@ -1,13 +1,20 @@
-import * as React from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
-import { FaArrowLeft } from 'react-icons/fa';
+import Link from "next/link";
+import Image from "next/image";
+import { FaArrowLeft } from "react-icons/fa";
+import { getLocale, getTranslations } from "next-intl/server";
 
 interface LegalPageHeaderProps {
   title: string;
+  namespace: "privacy" | "terms";
 }
 
-export default function LegalPageHeader({ title }: LegalPageHeaderProps) {
+export default async function LegalPageHeader({
+  title,
+  namespace,
+}: LegalPageHeaderProps) {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace });
+
   return (
     <div className="bg-background py-16">
       <div className="container mx-auto px-6">
@@ -17,7 +24,7 @@ export default function LegalPageHeader({ title }: LegalPageHeaderProps) {
             className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-8 group"
           >
             <FaArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>Back to Home</span>
+            <span>{t("backToHome")}</span>
           </Link>
           <div className="flex items-center gap-4 mb-4">
             <div className="w-20 h-20 bg-surface rounded-3xl flex items-center justify-center p-3 shadow-xl">
@@ -38,4 +45,3 @@ export default function LegalPageHeader({ title }: LegalPageHeaderProps) {
     </div>
   );
 }
-

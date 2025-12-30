@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Namaz Vaxtları və İslami Təlimat Tətbiqi",
+    "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Dəqiq namaz vaxtları, Qiblə istiqaməti, rəqəmsal Təsbeh, tam Quran və daha çox. Tezliklə iOS və Android-də.",
+    "keywords": [
+      "namaz vaxtları",
+      "salah",
+      "namaz",
+      "qiblə",
+      "islami tətbiq",
+      "müsəlman tətbiqi",
+      "quran",
+      "əzan",
+      "təsbeh",
+      "zikr",
+      "hicri təqvim"
+    ],
+    "openGraph": {
+      "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
+      "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız.",
+      "type": "website",
+      "locale": "az_AZ"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
+      "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Tezliklə iOS və Android-də."
+    }
+  },
+  "hero": {
+    "badge": "Etibarlı Namaz Yoldaşınız",
+    "title": {
+      "part1": "Bir Daha",
+      "highlight": "Namaz",
+      "part2": "Qaçırmayın"
+    },
+    "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat, hamısı gözəl və pulsuz bir tətbiqdə.",
+    "imageAlt": "WAQT Namaz Vaxtları Tətbiqi",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Dil"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Metod"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Pulsuz"
+      }
+    }
+  },
+  "features": {
+    "title": "Ehtiyacınız Olan Hər Şey",
+    "description": "Müasir müsəlmanlar üçün hazırlanmış hərtərəfli İslami yoldaş",
+    "items": {
+      "prayerTimes": {
+        "title": "Namaz Vaxtları və Təqvim",
+        "description": "Geri sayım sayğacları və hərtərəfli təqvim görünüşü ilə dəqiq namaz vaxtlarını əldə edin. Qriqorian və Hicri tarixləri inteqrasiya edilmiş namaz cədvəlləri ilə izləyin.",
+        "highlights": [
+          "Real vaxt geri sayım",
+          "13 hesablama metodu",
+          "İkili təqvim görünüşü",
+          "Yerə əsaslanan vaxtlar"
+        ]
+      },
+      "qibla": {
+        "title": "Qiblə Tapıcı və Daha Çox",
+        "description": "Gelişmiş kompasımızla Məkkə istiqamətini dərhal tapın. Namaz vaxtları, qaçırılmış namazlar izləyicisi və bütün funksiyalara bir yerdən çatın.",
+        "highlights": [
+          "Real vaxt kompas",
+          "Məkkəyə məsafə",
+          "Namaz vaxtları paneli",
+          "Qaçırılmış namazlar izləyicisi"
+        ]
+      },
+      "quran": {
+        "title": "Tam Quran",
+        "description": "Gözəl tipografiya, tərcümələr və ayə işarələri ilə Müqəddəs Quranı oxuyun. Cüz və Surələr arasında asanlıqla naviqasiya edin.",
+        "highlights": [
+          "Tam Quran mətni",
+          "Ayə işarələri",
+          "Cüz naviqasiyası",
+          "Gözəl dizayn"
+        ]
+      },
+      "tracker": {
+        "title": "Namaz İzləyicisi",
+        "description": "Qaçırılmış namazlarınızı (Qaza) intuitiv interfeys ilə izləyin. Səhər, Zöhr, Əsr, Məğrib, İşa və Vitir namazlarını izləyin.",
+        "highlights": [
+          "Bütün namaz növləri",
+          "Asan artırma/azaltma",
+          "Vizual izləmə",
+          "Tutarlı qalın"
+        ]
+      },
+      "share": {
+        "title": "Paylaş və İlham Ver",
+        "description": "Quran ayələri ilə gözəl İslami hekayələr və yazılar yaradın. İnanınızı fərdiləşdirilə bilən fonlar və dizaynlarla paylaşın.",
+        "highlights": [
+          "Hekayə yaradıcısı",
+          "Quran ayələri",
+          "Gözəl fonlar",
+          "Asan paylaşım"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Və Daha",
+    "titleHighlight": "Çoxu",
+    "description": "Manevi səyahətinizi dəstəkləmək üçün funksiyalarla dolu hərtərəfli İslami yoldaş",
+    "items": {
+      "quran": {
+        "title": "Tam Quran",
+        "description": "Tərcümə, yer işarəsi və çoxlu temalar ilə oxuyun"
+      },
+      "calendar": {
+        "title": "Hicri Təqvim",
+        "description": "İslami tarixləri və xüsusi hadisələri izləyin"
+      },
+      "mosques": {
+        "title": "Yaxın Məscidlər",
+        "description": "Ətrafınızdakı məscidləri və halal yerləri tapın"
+      },
+      "notifications": {
+        "title": "Ağıllı Bildirişlər",
+        "description": "Fərdi xəbərdarlıqlarla 5 fərqli Əzan səsi"
+      },
+      "tracker": {
+        "title": "Namaz İzləyicisi",
+        "description": "Qaçırılmış namazları izləyin və tutarlı qalın"
+      },
+      "ramadan": {
+        "title": "Ramazan Rejimi",
+        "description": "Mübarək ay üçün xüsusi funksiyalar"
+      }
+    }
+  },
+  "cta": {
+    "title": "Səyahətinizə Başlamağa Hazırsınız?",
+    "description": "Günlük namazları və mənəvi inkişafı üçün WAQT-a etibar edən minlərlə müsəlmana qoşulun. Tezliklə iOS və Android-də.",
+    "comingSoon": "Tezliklə",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Dəstəklənən Dillər"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Pulsuz İstifadə"
+      },
+      "offline": {
+        "value": "Oflayn",
+        "label": "Hər Yerdə İşləyir"
+      },
+      "noAds": {
+        "value": "Reklam Yoxdur",
+        "label": "Təmiz Təcrübə"
+      }
+    }
+  },
+  "footer": {
+    "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız. Pulsuz, gözəl və müasir müsəlmanlar üçün hazırlanmışdır.",
+    "quickLinks": {
+      "title": "Sürətli Keçidlər",
+      "privacy": "Məxfilik Siyasəti",
+      "terms": "Şərtlər və Qaydalar"
+    },
+    "newsletter": {
+      "title": "Güncel Qalın",
+      "description": "WAQT platformunuzda buraxıldıqda bildiriş alın",
+      "placeholder": "sizin@email.com",
+      "submit": "Mənə Xəbər Ver",
+      "subscribing": "Abunə olunur...",
+      "successMessage": "Uğurla abunə olundu! 🎉",
+      "errorMessage": "Nəsə səhv getdi"
+    },
+    "copyright": "© {year} WAQT. ❤️ ilə hazırlanıb"
+  },
+  "actions": {
+    "emailRequired": "E-poçt tələb olunur",
+    "somethingWrong": "Nəsə səhv getdi",
+    "connectionError": "Bağlantı xətası baş verdi"
+  },
+  "privacy": {
+    "title": "Məxfilik Siyasəti",
+    "backToHome": "Ana Səhifəyə Qayıt",
+    "metadata": {
+      "title": "Məxfilik Siyasəti - WAQT",
+      "description": "WAQT tətbiqinin Məxfilik Siyasətini oxuyun. Şəxsi məlumatlarınızı və yer məlumatlarınızı necə topladığımızı, istifadə etdiyimizi və qoruduğumuzu öyrənin."
+    }
+  },
+  "terms": {
+    "title": "Şərtlər və Qaydalar",
+    "backToHome": "Ana Səhifəyə Qayıt",
+    "metadata": {
+      "title": "Şərtlər və Qaydalar - WAQT",
+      "description": "WAQT tətbiqinin Şərtlər və Qaydalarını oxuyun. İntellektual mülkiyyət, xidmət dəyişiklikləri, məlumat təhlükəsizliyi və istifadəçi məsuliyyətləri haqqında məlumat əldə edin."
+    }
+  }
+}

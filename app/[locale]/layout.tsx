@@ -1,0 +1,80 @@
+import { NextIntlClientProvider } from "next-intl";
+import {
+  getMessages,
+  setRequestLocale,
+  getTranslations,
+} from "next-intl/server";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
+import Footer from "../components/Footer";
+import { Nunito } from "next/font/google";
+import type { Metadata } from "next";
+import "../globals.css";
+
+const nunito = Nunito({
+  variable: "--font-nunito",
+  subsets: ["latin"],
+  weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
+  display: "swap",
+});
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+type Props = {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "metadata" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    keywords: t.raw("keywords") as string[],
+    authors: [{ name: "Haccoo", url: "https://haccoo.dev" }],
+    openGraph: {
+      title: t("openGraph.title"),
+      description: t("openGraph.description"),
+      type: t("openGraph.type") as "website",
+      locale: t("openGraph.locale"),
+    },
+    twitter: {
+      card: t("twitter.card") as "summary_large_image",
+      title: t("twitter.title"),
+      description: t("twitter.description"),
+    },
+  };
+}
+
+export default async function LocaleLayout({ children, params }: Props) {
+  // Ensure that the incoming `locale` is valid
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+
+  // Enable static rendering
+  setRequestLocale(locale);
+
+  const messages = await getMessages();
+
+  // RTL languages
+  const rtlLocales = ["ar", "fa", "ur", "ku"];
+  const dir = rtlLocales.includes(locale) ? "rtl" : "ltr";
+
+  return (
+    <html lang={locale} dir={dir}>
+      <body className={`${nunito.variable} antialiased`}>
+        <NextIntlClientProvider messages={messages}>
+          {children}
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

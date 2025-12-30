@@ -2,21 +2,36 @@
 
 import { motion } from "framer-motion";
 import { FaStar } from "react-icons/fa";
+import { useTranslations, useLocale } from "next-intl";
+import { getLocalizedImagePath } from "@/lib/utils";
 import AnimatedBackground from "./ui/AnimatedBackground";
 import DownloadButtons from "./ui/DownloadButtons";
 import AppScreenshot from "./ui/AppScreenshot";
 import StatsGrid from "./ui/StatsGrid";
-
-const stats = [
-  { value: "24", label: "Languages" },
-  { value: "13", label: "Methods" },
-  { value: "100%", label: "Free" },
-];
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Hero() {
+  const t = useTranslations("hero");
+  const locale = useLocale();
+
+  const stats = [
+    { value: t("stats.languages.value"), label: t("stats.languages.label") },
+    { value: t("stats.methods.value"), label: t("stats.methods.label") },
+    { value: t("stats.free.value"), label: t("stats.free.label") },
+  ];
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
       <AnimatedBackground variant="primary" />
+
+      {/* Language Switcher - Fixed Position */}
+      <motion.div
+        className="absolute top-6 right-6 z-50"
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.8 }}
+      >
+        <LanguageSwitcher />
+      </motion.div>
 
       {/* Content */}
       <div className="container mx-auto px-6 py-20 relative z-10">
@@ -37,7 +52,7 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
                 <FaStar className="w-4 h-4" />
-                <span>Your Trusted Prayer Companion</span>
+                <span>{t("badge")}</span>
               </motion.div>
 
               {/* Main Headline */}
@@ -47,9 +62,12 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.3 }}
               >
-                Never Miss a <span className="text-waqt-primary">Prayer</span>
+                {t("title.part1")}{" "}
+                <span className="text-waqt-primary">
+                  {t("title.highlight")}
+                </span>
                 <br />
-                Again
+                {t("title.part2")}
               </motion.h1>
 
               {/* Subheadline */}
@@ -59,8 +77,7 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
-                Accurate prayer times, Qibla direction, and Islamic guidance all
-                in one beautiful, free app.
+                {t("description")}
               </motion.p>
 
               {/* CTA Buttons */}
@@ -95,8 +112,8 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
             >
               <AppScreenshot
-                src="/images/1.png"
-                alt="WAQT Prayer Times App"
+                src={getLocalizedImagePath(locale, "1.png")}
+                alt={t("imageAlt")}
                 glowColor="bg-waqt-primary/20"
                 priority
               />

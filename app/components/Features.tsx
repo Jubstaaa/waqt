@@ -11,6 +11,8 @@ import {
   FaShareAlt,
 } from "react-icons/fa";
 import { IconType } from "react-icons";
+import { useTranslations, useLocale } from "next-intl";
+import { getLocalizedImagePath } from "@/lib/utils";
 import SectionHeader from "./ui/SectionHeader";
 import IconBadge from "./ui/IconBadge";
 import AppScreenshot from "./ui/AppScreenshot";
@@ -24,84 +26,6 @@ interface Feature {
   color: string;
   highlights: string[];
 }
-
-const features: Feature[] = [
-  {
-    id: 1,
-    title: "Prayer Times & Calendar",
-    description:
-      "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
-    image: "/images/1.png",
-    icon: FaClock,
-    color: "from-gradient-emerald-from to-gradient-emerald-to",
-    highlights: [
-      "Real-time countdown",
-      "13 calculation methods",
-      "Dual calendar view",
-      "Location-based times",
-    ],
-  },
-  {
-    id: 2,
-    title: "Qibla Finder & More",
-    description:
-      "Find the direction to Mecca instantly with our advanced compass. Access prayer times, missed prayers tracker, and all features in one place.",
-    image: "/images/2.png",
-    icon: FaCompass,
-    color: "from-gradient-blue-from to-gradient-blue-to",
-    highlights: [
-      "Real-time compass",
-      "Distance to Mecca",
-      "Prayer times dashboard",
-      "Missed prayers tracker",
-    ],
-  },
-  {
-    id: 3,
-    title: "Complete Quran",
-    description:
-      "Read the Holy Quran with beautiful typography, translations, and verse markers. Navigate easily through Juz and Surahs.",
-    image: "/images/3.png",
-    icon: FaBook,
-    color: "from-gradient-purple-from to-gradient-purple-to",
-    highlights: [
-      "Full Quran text",
-      "Verse markers",
-      "Juz navigation",
-      "Beautiful design",
-    ],
-  },
-  {
-    id: 4,
-    title: "Prayer Tracker",
-    description:
-      "Track your missed prayers (Qada) with an intuitive interface. Keep track of Fajr, Dhuhr, Asr, Maghrib, Isha, and Witr prayers.",
-    image: "/images/4.png",
-    icon: FaChartBar,
-    color: "from-gradient-orange-from to-gradient-orange-to",
-    highlights: [
-      "All prayer types",
-      "Easy increment/decrement",
-      "Visual tracking",
-      "Stay consistent",
-    ],
-  },
-  {
-    id: 5,
-    title: "Share & Inspire",
-    description:
-      "Create beautiful Islamic stories and posts with Quranic verses. Share your faith with customizable backgrounds and designs.",
-    image: "/images/5.png",
-    icon: FaShareAlt,
-    color: "from-gradient-indigo-from to-gradient-indigo-to",
-    highlights: [
-      "Story creator",
-      "Quranic verses",
-      "Beautiful backgrounds",
-      "Easy sharing",
-    ],
-  },
-];
 
 interface FeatureCardProps {
   feature: Feature;
@@ -132,7 +56,11 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
         }
         transition={{ duration: 0.6, delay: index * 0.2 + 0.2 }}
       >
-        <IconBadge icon={feature.icon} gradientColor={feature.color} size="medium" />
+        <IconBadge
+          icon={feature.icon}
+          gradientColor={feature.color}
+          size="medium"
+        />
 
         <h3 className="text-4xl md:text-5xl font-black text-foreground">
           {feature.title}
@@ -184,12 +112,87 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
 export default function Features() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const t = useTranslations("features");
+  const locale = useLocale();
+
+  const features: Feature[] = [
+    {
+      id: 1,
+      title: t("items.prayerTimes.title"),
+      description: t("items.prayerTimes.description"),
+      image: getLocalizedImagePath(locale, "1.png"),
+      icon: FaClock,
+      color: "from-gradient-emerald-from to-gradient-emerald-to",
+      highlights: [
+        t("items.prayerTimes.highlights.0"),
+        t("items.prayerTimes.highlights.1"),
+        t("items.prayerTimes.highlights.2"),
+        t("items.prayerTimes.highlights.3"),
+      ],
+    },
+    {
+      id: 2,
+      title: t("items.qibla.title"),
+      description: t("items.qibla.description"),
+      image: getLocalizedImagePath(locale, "2.png"),
+      icon: FaCompass,
+      color: "from-gradient-blue-from to-gradient-blue-to",
+      highlights: [
+        t("items.qibla.highlights.0"),
+        t("items.qibla.highlights.1"),
+        t("items.qibla.highlights.2"),
+        t("items.qibla.highlights.3"),
+      ],
+    },
+    {
+      id: 3,
+      title: t("items.quran.title"),
+      description: t("items.quran.description"),
+      image: getLocalizedImagePath(locale, "3.png"),
+      icon: FaBook,
+      color: "from-gradient-purple-from to-gradient-purple-to",
+      highlights: [
+        t("items.quran.highlights.0"),
+        t("items.quran.highlights.1"),
+        t("items.quran.highlights.2"),
+        t("items.quran.highlights.3"),
+      ],
+    },
+    {
+      id: 4,
+      title: t("items.tracker.title"),
+      description: t("items.tracker.description"),
+      image: getLocalizedImagePath(locale, "4.png"),
+      icon: FaChartBar,
+      color: "from-gradient-orange-from to-gradient-orange-to",
+      highlights: [
+        t("items.tracker.highlights.0"),
+        t("items.tracker.highlights.1"),
+        t("items.tracker.highlights.2"),
+        t("items.tracker.highlights.3"),
+      ],
+    },
+    {
+      id: 5,
+      title: t("items.share.title"),
+      description: t("items.share.description"),
+      image: getLocalizedImagePath(locale, "5.png"),
+      icon: FaShareAlt,
+      color: "from-gradient-indigo-from to-gradient-indigo-to",
+      highlights: [
+        t("items.share.highlights.0"),
+        t("items.share.highlights.1"),
+        t("items.share.highlights.2"),
+        t("items.share.highlights.3"),
+      ],
+    },
+  ];
 
   return (
     <section ref={ref} className="relative py-32 bg-background">
       <SectionHeader
-        title="Everything You Need"
-        description="A comprehensive Islamic companion designed for modern Muslims"
+        title={t("title")}
+        description={t("description")}
         isInView={isInView}
       />
 

@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "WAQT - Aplikacion i Kohës së Namazit dhe Udhëzuesi Islamik",
+    "description": "Menaxhoni kohën e namazit tuaj me Waqt. Koha të sakta të namazit, drejtimi i Qiblës, Tasbih dixhital, Kurani i plotë dhe më shumë. Së shpejti në iOS & Android.",
+    "keywords": [
+      "koha e namazit",
+      "salah",
+      "namaz",
+      "qibla",
+      "aplikacion islamik",
+      "aplikacion mysliman",
+      "kurani",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "kalendari hijri"
+    ],
+    "openGraph": {
+      "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
+      "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik.",
+      "type": "website",
+      "locale": "sq_AL"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
+      "description": "Menaxhoni kohën e namazit tuaj me Waqt. Së shpejti në iOS & Android."
+    }
+  },
+  "hero": {
+    "badge": "Shokëtu i Besueshëm i Namazit",
+    "title": {
+      "part1": "Kurrë Mos",
+      "highlight": "Humbni",
+      "part2": "Namaz"
+    },
+    "description": "Koha e saktë e namazit, drejtimi i Qiblës dhe udhëzimi islamik në një aplikacion të bukur dhe falas.",
+    "imageAlt": "Aplikacioni WAQT i Kohës së Namazit",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Gjuhë"
+      },
+      "methods": {
+        "value": "13",
+        "label": "Metoda"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Falas"
+      }
+    }
+  },
+  "features": {
+    "title": "Gjithçka Që Ju Duhet",
+    "description": "Një shok islamik gjithëpërfshirës i projektuar për myslimanët modernë",
+    "items": {
+      "prayerTimes": {
+        "title": "Koha e Namazit dhe Kalendari",
+        "description": "Merrni kohë të sakta të namazit me numërues të kohës së mbetur dhe një pamje të plotë kalendari. Ndiqni datat gregoriane dhe hijri me oraret e integruara të namazit.",
+        "highlights": [
+          "Numërim i kohës së mbetur në kohë reale",
+          "13 metoda llogaritjeje",
+          "Pamje kalendari e dyfishtë",
+          "Kohë bazuar në vendndodhje"
+        ]
+      },
+      "qibla": {
+        "title": "Gjetësi i Qiblës dhe Më Shumë",
+        "description": "Gjeni menjëherë drejtimin drejt Mekës me busullën tonë të avancuar. Aksesoni kohën e namazit, gjurmuesin e namazeve të humbura dhe të gjitha veçoritë në një vend.",
+        "highlights": [
+          "Busull në kohë reale",
+          "Distanca deri në Mekë",
+          "Paneli i kohës së namazit",
+          "Gjurmuesi i namazeve të humbura"
+        ]
+      },
+      "quran": {
+        "title": "Kurani i Plotë",
+        "description": "Lexoni Kur'anin e Shenjtë me tipografi të bukur, përkthime dhe shënues vargjesh. Lëvizni lehtësisht përmes Xhuz dhe Sureve.",
+        "highlights": [
+          "Teksti i plotë i Kuranit",
+          "Shënues vargjesh",
+          "Lëvizje përmes Xhuz",
+          "Dizajn i bukur"
+        ]
+      },
+      "tracker": {
+        "title": "Gjurmuesi i Namazit",
+        "description": "Ndiqni namazet tuaja të humbura (Qada) me një ndërfaqe intuitive. Ndiqni namazet Fajr, Dhuhr, Asr, Maghrib, Isha dhe Witr.",
+        "highlights": [
+          "Të gjitha llojet e namazit",
+          "Rritje/ulje e lehtë",
+          "Ndiqje vizuale",
+          "Qëndroni konsistent"
+        ]
+      },
+      "share": {
+        "title": "Ndani dhe Frymëzoni",
+        "description": "Krijoni histori dhe postime të bukura islame me vargje kur'anore. Ndani besimin tuaj me sfond dhe dizajne të personalizueshme.",
+        "highlights": [
+          "Krijues historish",
+          "Vargje kur'anore",
+          "Sfond të bukur",
+          "Ndarje e lehtë"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Dhe Ka",
+    "titleHighlight": "Më Shumë",
+    "description": "Një shok islamik gjithëpërfshirës i mbushur me veçori për të mbështetur udhëtimin tuaj shpirtëror",
+    "items": {
+      "quran": {
+        "title": "Kurani i Plotë",
+        "description": "Lexoni me përkthim, faqerojtës dhe tema të shumta"
+      },
+      "calendar": {
+        "title": "Kalendari Hijri",
+        "description": "Ndiqni datat islame dhe ngjarjet speciale"
+      },
+      "mosques": {
+        "title": "Xhamitë e Afërta",
+        "description": "Gjeni xhamitë dhe vendet halal rreth jush"
+      },
+      "notifications": {
+        "title": "Njoftime të Mençura",
+        "description": "5 tinguj të ndryshëm të Adhan me njoftime të personalizuara"
+      },
+      "tracker": {
+        "title": "Gjurmuesi i Namazit",
+        "description": "Ndiqni namazet e humbura (Qada) dhe qëndroni konsistent"
+      },
+      "ramadan": {
+        "title": "Mënyra e Ramazanit",
+        "description": "Veçori speciale për muajin e bekuar"
+      }
+    }
+  },
+  "cta": {
+    "title": "Gati për të Filluar Udhëtimin Tuaj?",
+    "description": "Bashkohuni me mijëra myslimanë që u besojnë WAQT për namazet e tyre ditore dhe rritjen shpirtërore. Së shpejti në iOS dhe Android.",
+    "comingSoon": "Së Shpejti",
+    "stats": {
+      "languages": {
+        "value": "24",
+        "label": "Gjuhë të Mbështetura"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Falas për Përdorim"
+      },
+      "offline": {
+        "value": "Jashtë Linje",
+        "label": "Funksionon Kudo"
+      },
+      "noAds": {
+        "value": "Pa Reklama",
+        "label": "Përvojë e Pastër"
+      }
+    }
+  },
+  "footer": {
+    "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik. Falas, i bukur dhe i projektuar për myslimanët modernë.",
+    "quickLinks": {
+      "title": "Lidhje të Shpejta",
+      "privacy": "Politika e Privatësisë",
+      "terms": "Kushtet dhe Termat"
+    },
+    "newsletter": {
+      "title": "Qëndroni të Përditësuar",
+      "description": "Merrni një njoftim kur WAQT niset në platformën tuaj",
+      "placeholder": "your@email.com",
+      "submit": "Më Njoftoni",
+      "subscribing": "Duke u abonuar...",
+      "successMessage": "U abonua me sukses! 🎉",
+      "errorMessage": "Diçka shkoi keq"
+    },
+    "copyright": "© {year} WAQT. Bërë me ❤️ nga"
+  },
+  "actions": {
+    "emailRequired": "Emaili kërkohet",
+    "somethingWrong": "Diçka shkoi keq",
+    "connectionError": "Ndodhi një gabim lidhjeje"
+  },
+  "privacy": {
+    "title": "Politika e Privatësisë",
+    "backToHome": "Kthehu në Shtëpi",
+    "metadata": {
+      "title": "Politika e Privatësisë - WAQT",
+      "description": "Lexoni Politikën e Privatësisë për aplikacionin WAQT. Mësoni se si mbledhim, përdorim dhe mbrojmë informacionin tuaj personal dhe të dhënat e vendndodhjes."
+    }
+  },
+  "terms": {
+    "title": "Kushtet dhe Termat",
+    "backToHome": "Kthehu në Shtëpi",
+    "metadata": {
+      "title": "Kushtet dhe Termat - WAQT",
+      "description": "Lexoni Kushtet dhe Termat për aplikacionin WAQT. Mësoni për pronësinë intelektuale, modifikimet e shërbimit, sigurinë e të dhënave dhe përgjegjësitë e përdoruesit."
+    }
+  }
+}

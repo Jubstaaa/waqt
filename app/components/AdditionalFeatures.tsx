@@ -11,6 +11,7 @@ import {
   FaMoon,
 } from "react-icons/fa";
 import { IconType } from "react-icons";
+import { useTranslations } from "next-intl";
 import SectionHeader from "./ui/SectionHeader";
 import IconBadge from "./ui/IconBadge";
 
@@ -21,48 +22,49 @@ interface AdditionalFeature {
   color: string;
 }
 
-const additionalFeatures: AdditionalFeature[] = [
-  {
-    icon: FaBook,
-    title: "Complete Quran",
-    description: "Read with translation, bookmark, and multiple themes",
-    color: "from-gradient-green-from to-gradient-green-to",
-  },
-  {
-    icon: FaCalendarAlt,
-    title: "Hijri Calendar",
-    description: "Track Islamic dates and special events",
-    color: "from-gradient-yellow-from to-gradient-yellow-to",
-  },
-  {
-    icon: FaMapMarkerAlt,
-    title: "Nearby Mosques",
-    description: "Find mosques and halal places around you",
-    color: "from-gradient-teal-from to-gradient-teal-to",
-  },
-  {
-    icon: FaBell,
-    title: "Smart Notifications",
-    description: "5 different Adhan sounds with custom alerts",
-    color: "from-gradient-orange-from to-gradient-orange-to",
-  },
-  {
-    icon: FaChartBar,
-    title: "Prayer Tracker",
-    description: "Track missed prayers (Qada) and stay consistent",
-    color: "from-gradient-blue-from to-gradient-blue-to",
-  },
-  {
-    icon: FaMoon,
-    title: "Ramadan Mode",
-    description: "Special features for the blessed month",
-    color: "from-gradient-purple-from to-gradient-purple-to",
-  },
-];
-
 export default function AdditionalFeatures() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const t = useTranslations("additionalFeatures");
+
+  const additionalFeatures: AdditionalFeature[] = [
+    {
+      icon: FaBook,
+      title: t("items.quran.title"),
+      description: t("items.quran.description"),
+      color: "from-gradient-green-from to-gradient-green-to",
+    },
+    {
+      icon: FaCalendarAlt,
+      title: t("items.calendar.title"),
+      description: t("items.calendar.description"),
+      color: "from-gradient-yellow-from to-gradient-yellow-to",
+    },
+    {
+      icon: FaMapMarkerAlt,
+      title: t("items.mosques.title"),
+      description: t("items.mosques.description"),
+      color: "from-gradient-teal-from to-gradient-teal-to",
+    },
+    {
+      icon: FaBell,
+      title: t("items.notifications.title"),
+      description: t("items.notifications.description"),
+      color: "from-gradient-orange-from to-gradient-orange-to",
+    },
+    {
+      icon: FaChartBar,
+      title: t("items.tracker.title"),
+      description: t("items.tracker.description"),
+      color: "from-gradient-blue-from to-gradient-blue-to",
+    },
+    {
+      icon: FaMoon,
+      title: t("items.ramadan.title"),
+      description: t("items.ramadan.description"),
+      color: "from-gradient-purple-from to-gradient-purple-to",
+    },
+  ];
 
   return (
     <section ref={ref} className="relative py-32 bg-background">
@@ -70,10 +72,10 @@ export default function AdditionalFeatures() {
         <SectionHeader
           title={
             <>
-              And There&apos;s <span className="text-waqt-primary">More</span>
+              {t("titlePart1")} <span className="text-waqt-primary">{t("titleHighlight")}</span>
             </>
           }
-          description="A comprehensive Islamic companion packed with features to support your spiritual journey"
+          description={t("description")}
           isInView={isInView}
         />
 
