@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Baixar na"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Disponível no"
+    }
+  },
   "cta": {
     "title": "Pronto para Começar Sua Jornada?",
     "description": "Junte-se a milhares de muçulmanos que confiam no WAQT para suas orações diárias e crescimento espiritual. Em breve no iOS e Android.",

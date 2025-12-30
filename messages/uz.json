@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Yuklab oling"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Oling"
+    }
+  },
   "cta": {
     "title": "Safaringizni Boshlashga Tayyormisiz?",
     "description": "Kunlik namozlari va ruhiy o'sishi uchun WAQT'ga ishonadigan minglab musulmonlarga qo'shiling. Tez orada iOS va Android'da.",

@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Загрузить в"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Доступно в"
+    }
+  },
   "cta": {
     "title": "Готовы Начать Свое Путешествие?",
     "description": "Присоединяйтесь к тысячам мусульман, которые доверяют WAQT для своих ежедневных намазов и духовного роста. Скоро на iOS и Android.",

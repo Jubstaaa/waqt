@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "داگراندن لە"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "وەری بگرە لە"
+    }
+  },
   "cta": {
     "title": "ئامادەیی بۆ دەستپێکردنی گەشتەکەت؟",
     "description": "بەشداری بکە لەگەڵ هەزاران موسڵمان کە دڵنیان بە WAQT بۆ نوێژی ڕۆژانە و گەشەی ئەخلاقی. بەزووی لە iOS و Android.",

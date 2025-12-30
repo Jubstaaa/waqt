@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { SiAppstore, SiGoogleplay } from "react-icons/si";
+import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
 interface DownloadButtonsProps {
@@ -17,6 +18,8 @@ export default function DownloadButtons({
   layout = "simple",
   className,
 }: DownloadButtonsProps) {
+  const t = useTranslations("downloadButtons");
+
   const baseStyles =
     "group relative inline-flex items-center justify-center gap-3 font-bold rounded-[30px] shadow-xl transition-all duration-300";
 
@@ -36,13 +39,13 @@ export default function DownloadButtons({
   const buttons = [
     {
       icon: SiAppstore,
-      label: "App Store",
-      subLabel: "Download on the",
+      label: t("appStore.label"),
+      subLabel: t("appStore.subLabel"),
     },
     {
       icon: SiGoogleplay,
-      label: "Google Play",
-      subLabel: "Get it on",
+      label: t("googlePlay.label"),
+      subLabel: t("googlePlay.subLabel"),
     },
   ];
 
@@ -64,7 +67,12 @@ export default function DownloadButtons({
           {layout === "detailed" ? (
             <div className="text-left">
               <div className="text-xs text-neutral-600">{button.subLabel}</div>
-              <div className={cn(size === "large" ? "text-lg" : "text-base", "font-black")}>
+              <div
+                className={cn(
+                  size === "large" ? "text-lg" : "text-base",
+                  "font-black"
+                )}
+              >
                 {button.label}
               </div>
             </div>

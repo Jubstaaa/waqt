@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Preuzmi sa"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Preuzmi sa"
+    }
+  },
   "cta": {
     "title": "Spremni da Započnete Svoje Putovanje?",
     "description": "Pridružite se hiljadama muslimana koji vjeruju WAQT-u za svoje dnevne namaze i duhovni rast. Uskoro dostupno na iOS i Android.",

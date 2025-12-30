@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Download on the"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Get it on"
+    }
+  },
   "cta": {
     "title": "Ready to Start Your Journey?",
     "description": "Join thousands of Muslims who trust WAQT for their daily prayers and spiritual growth. Available soon on iOS and Android.",

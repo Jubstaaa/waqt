@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Unduh di"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Dapatkan di"
+    }
+  },
   "cta": {
     "title": "Siap Memulai Perjalanan Anda?",
     "description": "Bergabunglah dengan ribuan Muslim yang mempercayai WAQT untuk sholat harian dan pertumbuhan spiritual mereka. Segera hadir di iOS dan Android.",

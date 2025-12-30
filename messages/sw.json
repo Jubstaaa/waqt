@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Pakua kwenye"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Pata kwenye"
+    }
+  },
   "cta": {
     "title": "Tayari Kuanza Safari Yako?",
     "description": "Jiunge na maelfu ya Waislamu ambao wanamwamini WAQT kwa swala zao za kila siku na ukuaji wa kiroho. Hivi karibuni kwenye iOS na Android.",

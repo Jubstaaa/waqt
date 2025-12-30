@@ -137,6 +137,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "حمّل من"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "احصل عليه من"
+    }
+  },
   "cta": {
     "title": "هل أنت مستعد لبدء رحلتك؟",
     "description": "انضم إلى آلاف المسلمين الذين يثقون بـ WAQT لصلواتهم اليومية ونموهم الروحي. متاح قريباً على iOS و Android.",
@@ -200,4 +210,3 @@
     }
   }
 }
-

@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Yüklə"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Al"
+    }
+  },
   "cta": {
     "title": "Səyahətinizə Başlamağa Hazırsınız?",
     "description": "Günlük namazları və mənəvi inkişafı üçün WAQT-a etibar edən minlərlə müsəlmana qoşulun. Tezliklə iOS və Android-də.",

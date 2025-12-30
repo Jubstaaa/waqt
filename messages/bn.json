@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "ডাউনলোড করুন"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "এটি পান"
+    }
+  },
   "cta": {
     "title": "আপনার যাত্রা শুরু করতে প্রস্তুত?",
     "description": "হাজার হাজার মুসলমানের সাথে যোগ দিন যারা তাদের দৈনন্দিন নামাজ এবং আধ্যাত্মিক বৃদ্ধির জন্য WAQT-এর উপর নির্ভর করে। শীঘ্রই iOS এবং Android এ।",

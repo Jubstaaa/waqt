@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "App Store'dan İndir"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Google Play'den Al"
+    }
+  },
   "cta": {
     "title": "Yolculuğunuza Başlamaya Hazır mısınız?",
     "description": "Günlük namazları ve manevi gelişimi için WAQT'a güvenen binlerce Müslüman'a katılın. Yakında iOS ve Android'de.",

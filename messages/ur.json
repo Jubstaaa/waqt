@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "ڈاؤن لوڈ کریں"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "اسے حاصل کریں"
+    }
+  },
   "cta": {
     "title": "اپنا سفر شروع کرنے کے لیے تیار ہیں؟",
     "description": "ہزاروں مسلمانوں میں شامل ہوں جو اپنی روزانہ نمازوں اور روحانی ترقی کے لیے WAQT پر بھروسہ کرتے ہیں۔ جلد iOS اور Android پر۔",

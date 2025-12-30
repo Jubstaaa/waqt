@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Download in de"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Beschikbaar in"
+    }
+  },
   "cta": {
     "title": "Klaar om je Reis te Beginnen?",
     "description": "Sluit je aan bij duizenden moslims die WAQT vertrouwen voor hun dagelijkse gebeden en spirituele groei. Binnenkort beschikbaar op iOS en Android.",

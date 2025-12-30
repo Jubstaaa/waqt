@@ -78,17 +78,32 @@
       "quran": {
         "title": "完整古兰经",
         "description": "以精美的排版、翻译和经文标记阅读神圣的古兰经。轻松浏览卷和章节。",
-        "highlights": ["完整古兰经文本", "经文标记", "卷导航", "精美设计"]
+        "highlights": [
+          "完整古兰经文本",
+          "经文标记",
+          "卷导航",
+          "精美设计"
+        ]
       },
       "tracker": {
         "title": "礼拜跟踪器",
         "description": "通过直观的界面跟踪您错过的礼拜（还补）。跟踪晨礼、晌礼、晡礼、昏礼、宵礼和奇数拜。",
-        "highlights": ["所有礼拜类型", "轻松增减", "可视化跟踪", "保持一致性"]
+        "highlights": [
+          "所有礼拜类型",
+          "轻松增减",
+          "可视化跟踪",
+          "保持一致性"
+        ]
       },
       "share": {
         "title": "分享和启发",
         "description": "使用古兰经经文创建精美的伊斯兰故事和帖子。通过可自定义的背景和设计分享您的信仰。",
-        "highlights": ["故事创建器", "古兰经经文", "精美背景", "轻松分享"]
+        "highlights": [
+          "故事创建器",
+          "古兰经经文",
+          "精美背景",
+          "轻松分享"
+        ]
       }
     }
   },
@@ -121,6 +136,16 @@
         "title": "斋月模式",
         "description": "为神圣月份提供的特殊功能"
       }
+    }
+  },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "在 App Store 上下载"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "在 Google Play 上获取"
     }
   },
   "cta": {

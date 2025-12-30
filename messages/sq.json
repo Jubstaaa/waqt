@@ -138,6 +138,16 @@
       }
     }
   },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Shkarko në"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Merr në"
+    }
+  },
   "cta": {
     "title": "Gati për të Filluar Udhëtimin Tuaj?",
     "description": "Bashkohuni me mijëra myslimanë që u besojnë WAQT për namazet e tyre ditore dhe rritjen shpirtërore. Së shpejti në iOS dhe Android.",
