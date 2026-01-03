@@ -18,14 +18,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  // Privacy and Terms - only default locale (no language prefix)
-  const legalPages = ["/privacy", "/terms"];
-  legalPages.forEach((route) => {
-    sitemapEntries.push({
-      url: `${baseUrl}${route}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
+  // Privacy, Terms, and Support - all locales
+  const legalPages = ["/privacy", "/terms", "/support"];
+  routing.locales.forEach((locale) => {
+    legalPages.forEach((route) => {
+      const path =
+        locale === routing.defaultLocale ? route : `/${locale}${route}`;
+      sitemapEntries.push({
+        url: `${baseUrl}${path}`,
+        lastModified: new Date(),
+        changeFrequency: "monthly",
+        priority: 0.8,
+      });
     });
   });
 
