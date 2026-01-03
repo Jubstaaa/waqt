@@ -42,7 +42,7 @@
         "label": "Idiomas"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Métodos"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Obtenha horários de oração precisos com temporizadores de contagem regressiva e uma visualização completa do calendário. Acompanhe datas gregorianas e hijri com horários de oração integrados.",
         "highlights": [
           "Contagem regressiva em tempo real",
-          "13 métodos de cálculo",
+          "21 métodos de cálculo",
           "Visualização de calendário dupla",
           "Horários baseados em localização"
         ]
@@ -175,6 +175,7 @@
     "description": "Seu companheiro confiável para horários de oração precisos, direção da Qibla e orientação islâmica. Gratuito, bonito e projetado para muçulmanos modernos.",
     "quickLinks": {
       "title": "Links Rápidos",
+      "support": "Suporte",
       "privacy": "Política de Privacidade",
       "terms": "Termos e Condições"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "O email é obrigatório",
+    "nameRequired": "O nome é obrigatório",
+    "messageRequired": "A mensagem é obrigatória",
     "somethingWrong": "Algo deu errado",
     "connectionError": "Ocorreu um erro de conexão"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Termos e Condições - WAQT",
       "description": "Leia os Termos e Condições do aplicativo WAQT. Saiba mais sobre propriedade intelectual, modificações de serviço, segurança de dados e responsabilidades do usuário."
+    }
+  },
+  "support": {
+    "title": "Suporte",
+    "backToHome": "Voltar para Início",
+    "metadata": {
+      "title": "Suporte - WAQT",
+      "description": "Perguntas frequentes e suporte para o aplicativo WAQT. Entre em contato conosco para qualquer dúvida."
+    },
+    "faq": {
+      "title": "Perguntas Frequentes",
+      "description": "Encontre respostas para as perguntas mais comuns sobre WAQT.",
+      "items": {
+        "0": {
+          "question": "Por que os horários de oração são diferentes da minha mesquita local?",
+          "answer": "Os horários dependem do método de cálculo e das configurações jurídicas (Madhab). Você pode alterá-los no menu 'Configurações' para corresponder à sua mesquita local."
+        },
+        "1": {
+          "question": "Como ativar ou desativar as notificações do Adhan?",
+          "answer": "Vá para a seção 'Notificações'. Você pode personalizar os alertas para cada oração, escolhendo entre o Adhan completo, um som simples ou modo silencioso."
+        },
+        "2": {
+          "question": "Por que o aplicativo precisa da minha localização?",
+          "answer": "Sua localização precisa é necessária para calcular horários de oração exatos com base na posição do sol e para determinar a direção correta da Qibla para sua área."
+        },
+        "3": {
+          "question": "A bússola da Qibla parece imprecisa. O que devo fazer?",
+          "answer": "Por favor, verifique se o GPS está ligado e se não há interferências magnéticas perto do dispositivo. Calibre a bússola movendo seu celular em forma de um '8'."
+        },
+        "4": {
+          "question": "Posso ajustar a data Hijri manualmente?",
+          "answer": "Sim. Como o calendário Hijri depende da observação da lua, pode haver uma diferença de 1-2 dias. Você pode ajustar a data manualmente no menu 'Configurações'."
+        },
+        "5": {
+          "question": "O aplicativo funciona offline?",
+          "answer": "Sim. Assim que você abrir o app e o calendário mensal for baixado, você poderá ver os horários de oração sem conexão com a internet."
+        },
+        "6": {
+          "question": "Como posso alterar o idioma do aplicativo?",
+          "answer": "O aplicativo detecta o idioma do sistema automaticamente. No entanto, você pode selecionar seu idioma preferido manualmente no menu 'Configurações > Geral'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Entre em Contato",
+      "description": "Não hesite em nos contatar para qualquer dúvida, sugestão ou feedback. Ficaremos felizes em ajudá-lo.",
+      "form": {
+        "name": {
+          "label": "Nome",
+          "placeholder": "Seu nome"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "seu@email.com"
+        },
+        "subject": {
+          "label": "Assunto",
+          "placeholder": "Assunto da sua mensagem (opcional)"
+        },
+        "message": {
+          "label": "Mensagem",
+          "placeholder": "Escreva sua mensagem aqui..."
+        },
+        "submit": "Enviar",
+        "submitting": "Enviando..."
+      },
+      "successMessage": "Sua mensagem foi enviada com sucesso! Entraremos em contato o mais breve possível. 🎉",
+      "errorMessage": "Algo deu errado. Por favor, tente novamente."
     }
   }
 }

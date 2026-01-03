@@ -42,7 +42,7 @@
         "label": "Talen"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Methoden"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Krijg nauwkeurige gebedstijden met afteltimers en een uitgebreide kalenderweergave. Volg zowel Gregoriaanse als Hidjri-datums met geïntegreerde gebedsschema's.",
         "highlights": [
           "Realtime aftellen",
-          "13 berekeningsmethoden",
+          "21 berekeningsmethoden",
           "Dubbele kalenderweergave",
           "Locatiegebaseerde tijden"
         ]
@@ -175,6 +175,7 @@
     "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding. Gratis, mooi en ontworpen voor moderne moslims.",
     "quickLinks": {
       "title": "Snelle Links",
+      "support": "Ondersteuning",
       "privacy": "Privacybeleid",
       "terms": "Voorwaarden"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "E-mail is verplicht",
+    "nameRequired": "Naam is verplicht",
+    "messageRequired": "Bericht is verplicht",
     "somethingWrong": "Er is iets misgegaan",
     "connectionError": "Er is een verbindingsfout opgetreden"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Voorwaarden - WAQT",
       "description": "Lees de Voorwaarden voor de WAQT-app. Leer over intellectueel eigendom, servicewijzigingen, gegevensbeveiliging en gebruikersverantwoordelijkheden."
+    }
+  },
+  "support": {
+    "title": "Ondersteuning",
+    "backToHome": "Terug naar Home",
+    "metadata": {
+      "title": "Ondersteuning - WAQT",
+      "description": "Veelgestelde vragen en ondersteuning voor de WAQT-app. Neem contact met ons op voor vragen."
+    },
+    "faq": {
+      "title": "Veelgestelde Vragen",
+      "description": "Vind antwoorden op de meest gestelde vragen over WAQT.",
+      "items": {
+        "0": {
+          "question": "Waarom verschillen de gebedstijden van mijn lokale moskee?",
+          "answer": "De gebedstijden hangen af van de berekeningsmethode en juridische instellingen (Madhab). Je kunt deze wijzigen in het menu 'Instellingen' om overeen te komen met je lokale moskee."
+        },
+        "1": {
+          "question": "Hoe kan ik Adhan-meldingen in- of uitschakelen?",
+          "answer": "Ga naar de sectie 'Meldingen'. Je kunt de waarschuwingen voor elk gebed aanpassen: volledige Adhan, een simpele piep of stille modus."
+        },
+        "2": {
+          "question": "Waarom heeft de app mijn locatie nodig?",
+          "answer": "Je exacte locatie is vereist om nauwkeurige gebedstijden te berekenen op basis van de zonnestand en om de juiste Qibla-richting voor jouw gebied te bepalen."
+        },
+        "3": {
+          "question": "Het Qibla-kompas lijkt onnauwkeurig. Wat moet ik doen?",
+          "answer": "Zorg ervoor dat je GPS aan staat en dat er geen magnetische storingen in de buurt zijn. Kalibreer het kompas door je telefoon in een '8'-vorm te bewegen."
+        },
+        "4": {
+          "question": "Kan ik de Hijri-datum handmatig aanpassen?",
+          "answer": "Ja. Omdat de Hijri-kalender afhankelijk is van maanwaarneming, kan er een verschil van 1-2 dagen zijn. Je kunt de datum handmatig aanpassen in het menu 'Instellingen'."
+        },
+        "5": {
+          "question": "Werkt de app ook offline?",
+          "answer": "Ja. Zodra je de app opent en het maandelijkse schema is gedownload, kun je de gebedstijden bekijken zonder internetverbinding."
+        },
+        "6": {
+          "question": "Hoe kan ik de taal van de app wijzigen?",
+          "answer": "De app detecteert automatisch je systeemtaal. Je kunt echter handmatig je voorkeurstaal selecteren in het menu 'Instellingen > Algemeen'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Neem Contact Op",
+      "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag.",
+      "form": {
+        "name": {
+          "label": "Naam",
+          "placeholder": "Uw naam"
+        },
+        "email": {
+          "label": "E-mail",
+          "placeholder": "uw@email.com"
+        },
+        "subject": {
+          "label": "Onderwerp",
+          "placeholder": "Onderwerp van uw bericht (optioneel)"
+        },
+        "message": {
+          "label": "Bericht",
+          "placeholder": "Schrijf uw bericht hier..."
+        },
+        "submit": "Verzenden",
+        "submitting": "Verzenden..."
+      },
+      "successMessage": "Uw bericht is succesvol verzonden! We nemen zo spoedig mogelijk contact met u op. 🎉",
+      "errorMessage": "Er is iets misgegaan. Probeer het opnieuw."
     }
   }
 }

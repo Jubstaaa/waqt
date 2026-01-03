@@ -42,7 +42,7 @@
         "label": "Lugha"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Mbinu"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Pata nyakati sahihi za swala na vihesabu vya muda uliobaki na muonekano kamili wa kalenda. Fuatilia tarehe za Gregorian na Hijri na ratiba za swala zilizounganishwa.",
         "highlights": [
           "Kuhesabu muda uliobaki kwa wakati halisi",
-          "Mbinu 13 za kuhesabu",
+          "Mbinu 21 za kuhesabu",
           "Muonekano wa kalenda mbili",
           "Nyakati kulingana na eneo"
         ]
@@ -175,6 +175,7 @@
     "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu. Bure, nzuri, na iliyoundwa kwa Waislamu wa kisasa.",
     "quickLinks": {
       "title": "Viungo vya Haraka",
+      "support": "Msaada",
       "privacy": "Sera ya Faragha",
       "terms": "Masharti na Hali"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Barua pepe inahitajika",
+    "nameRequired": "Jina linahitajika",
+    "messageRequired": "Ujumbe unahitajika",
     "somethingWrong": "Kitu kimeshindikana",
     "connectionError": "Hitilafu ya muunganisho imetokea"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Masharti na Hali - WAQT",
       "description": "Soma Masharti na Hali ya programu ya WAQT. Jifunze kuhusu milki ya akili, mabadiliko ya huduma, usalama wa data, na wajibu wa mtumiaji."
+    }
+  },
+  "support": {
+    "title": "Msaada",
+    "backToHome": "Rudi Nyumbani",
+    "metadata": {
+      "title": "Msaada - WAQT",
+      "description": "Maswali yanayoulizwa mara kwa mara na msaada kwa programu ya WAQT. Wasiliana nasi kwa maswali yoyote."
+    },
+    "faq": {
+      "title": "Maswali Yanayoulizwa Mara kwa Mara",
+      "description": "Pata majibu kwa maswali yanayoulizwa mara kwa mara kuhusu WAQT.",
+      "items": {
+        "0": {
+          "question": "Kwa nini nyakati za swala ni tofauti na msikiti wa eneo langu?",
+          "answer": "Nyakati za swala zinategemea mbinu ya hesabu na mipangilio ya kifiqhi (Madhehebu). Unaweza kubadilisha haya kwenye menyu ya 'Mipangilio' ili kulingana na utaratibu wa msikiti wako."
+        },
+        "1": {
+          "question": "Je, ninawashaje au kuzima arifa za Adhana?",
+          "answer": "Nenda kwenye sehemu ya 'Arifa'. Unaweza kubadilisha tahadhari kwa kila swala, ukichagua kati ya Adhana kamili, mlio rahisi, au hali ya kimya."
+        },
+        "2": {
+          "question": "Kwa nini programu inahitaji eneo (location) langu?",
+          "answer": "Eneo lako sahihi linahitajika ili kuhesabu nyakati sahihi za swala kulingana na nafasi ya jua na kubaini uelekeo sahihi wa Kibla kwa eneo lako."
+        },
+        "3": {
+          "question": "Dira ya Kibla inaonekana kutokuwa sahihi. Nifanye nini?",
+          "answer": "Tafadhali hakikisha GPS imewashwa na hakuna mwingiliano wa sumaku karibu na kifaa chako. Rekebisha dira kwa kuzungusha simu yako kwa umbo la nambari '8'."
+        },
+        "4": {
+          "question": "Je, ninaweza kurekebisha tarehe ya Hijri mwenyewe?",
+          "answer": "Ndiyo. Kwa kuwa kalenda ya Hijri inategemea kuandama kwa mwezi, kunaweza kuwa na tofauti ya siku 1-2. Unaweza kurekebisha tarehe hiyo mwenyewe kwenye menyu ya 'Mipangilio'."
+        },
+        "5": {
+          "question": "Je, programu inafanya kazi bila mtandao?",
+          "answer": "Ndiyo. Ukishafungua programu na ratiba ya mwezi ikipakuliwa, unaweza kuona nyakati za swala bila kuunganishwa kwenye intaneti."
+        },
+        "6": {
+          "question": "Je, ninaweza kubadilisha lugha ya programu?",
+          "answer": "Programu hutambua lugha ya mfumo wako kiotomatiki. Hata hivyo, unaweza kuchagua lugha unayopendelea mwenyewe kwenye menyu ya 'Mipangilio > Jumla'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Wasiliana Nasi",
+      "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia.",
+      "form": {
+        "name": {
+          "label": "Jina",
+          "placeholder": "Jina lako"
+        },
+        "email": {
+          "label": "Barua pepe",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Somo",
+          "placeholder": "Somo la ujumbe wako (si lazima)"
+        },
+        "message": {
+          "label": "Ujumbe",
+          "placeholder": "Andika ujumbe wako hapa..."
+        },
+        "submit": "Tuma",
+        "submitting": "Inatumwa..."
+      },
+      "successMessage": "Ujumbe wako umetumwa kwa mafanikio! Tutawasiliana nawe haraka iwezekanavyo. 🎉",
+      "errorMessage": "Kitu kimeshindikana. Tafadhali jaribu tena."
     }
   }
 }

@@ -42,7 +42,7 @@
         "label": "Dil"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Metod"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Geri sayım sayğacları və hərtərəfli təqvim görünüşü ilə dəqiq namaz vaxtlarını əldə edin. Qriqorian və Hicri tarixləri inteqrasiya edilmiş namaz cədvəlləri ilə izləyin.",
         "highlights": [
           "Real vaxt geri sayım",
-          "13 hesablama metodu",
+          "21 hesablama metodu",
           "İkili təqvim görünüşü",
           "Yerə əsaslanan vaxtlar"
         ]
@@ -175,6 +175,7 @@
     "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız. Pulsuz, gözəl və müasir müsəlmanlar üçün hazırlanmışdır.",
     "quickLinks": {
       "title": "Sürətli Keçidlər",
+      "support": "Dəstək",
       "privacy": "Məxfilik Siyasəti",
       "terms": "Şərtlər və Qaydalar"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "E-poçt tələb olunur",
+    "nameRequired": "Ad tələb olunur",
+    "messageRequired": "Mesaj tələb olunur",
     "somethingWrong": "Nəsə səhv getdi",
     "connectionError": "Bağlantı xətası baş verdi"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Şərtlər və Qaydalar - WAQT",
       "description": "WAQT tətbiqinin Şərtlər və Qaydalarını oxuyun. İntellektual mülkiyyət, xidmət dəyişiklikləri, məlumat təhlükəsizliyi və istifadəçi məsuliyyətləri haqqında məlumat əldə edin."
+    }
+  },
+  "support": {
+    "title": "Dəstək",
+    "backToHome": "Ana Səhifəyə Qayıt",
+    "metadata": {
+      "title": "Dəstək - WAQT",
+      "description": "WAQT tətbiqi haqqında tez-tez verilən suallar və dəstək. Hər hansı sualınız üçün bizimlə əlaqə saxlayın."
+    },
+    "faq": {
+      "title": "Tez-tez Verilən Suallar",
+      "description": "WAQT haqqında ən çox verilən sualların cavablarını burada tapa bilərsiniz.",
+      "items": {
+        "0": {
+          "question": "Niyə namaz vaxtları yerli məsciddən fərqlənir?",
+          "answer": "Namaz vaxtları hesablama metoduna və fiqh məzhəbinə əsaslanır. 'Ayarlar' menyusundan yerli məscidinizə uyğun dəyişiklik edə bilərsiniz."
+        },
+        "1": {
+          "question": "Azan bildirişlərini necə aktivləşdirə və ya söndürə bilərəm?",
+          "answer": "'Bildirişlər' bölməsinə daxil olun. Hər namaz vaxtı üçün tam Azan, sadə səs və ya səssiz rejim seçə bilərsiniz."
+        },
+        "2": {
+          "question": "Tətbiq niyə mənim yerimi (lokasiyamı) istəyir?",
+          "answer": "Dəqiq namaz vaxtlarını hesablamaq və olduğunuz ərazidə Qiblə istiqamətini düzgün təyin etmək üçün dəqiq mövqeyiniz tələb olunur."
+        },
+        "3": {
+          "question": "Qiblə kompası qeyri-dəqiq görünür. Nə etməliyəm?",
+          "answer": "Zəhmət olmasa GPS-in açıq olduğundan və yaxınlıqda maqnit maneələrin olmadığından əmin olun. Telefonunuzu '8' rəqəmi formasında hərəkət etdirərək kalibrasiya edin."
+        },
+        "4": {
+          "question": "Hicri tarixi əl ilə düzəldə bilərəmmi?",
+          "answer": "Bəli. Hicri təqvim Ayın görünməsinə əsaslandığı üçün 1-2 gün fərq ola bilər. 'Ayarlar' menyusundan gün fərqini əl ilə tənzimləyə bilərsiniz."
+        },
+        "5": {
+          "question": "Tətbiq internetsiz işləyirmi?",
+          "answer": "Bəli. Tətbiqi açıb aylıq cədvəli yüklədikdən sonra namaz vaxtlarını internet bağlantısı olmadan da görə bilərsiniz."
+        },
+        "6": {
+          "question": "Tətbiqin dilini necə dəyişə bilərəm?",
+          "answer": "Tətbiq sistem dilinizi avtomatik aşkarlayır. Ancaq 'Ayarlar > Ümumi' menyusundan istədiyiniz dili əl ilə də seçə bilərsiniz."
+        }
+      }
+    },
+    "contact": {
+      "title": "Bizimlə Əlaqə",
+      "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq.",
+      "form": {
+        "name": {
+          "label": "Ad",
+          "placeholder": "Adınız"
+        },
+        "email": {
+          "label": "E-poçt",
+          "placeholder": "sizin@email.com"
+        },
+        "subject": {
+          "label": "Mövzu",
+          "placeholder": "Mesajınızın mövzusu (istəyə bağlı)"
+        },
+        "message": {
+          "label": "Mesaj",
+          "placeholder": "Mesajınızı buraya yazın..."
+        },
+        "submit": "Göndər",
+        "submitting": "Göndərilir..."
+      },
+      "successMessage": "Mesajınız uğurla göndərildi! Mümkün qədər tez sizə cavab verəcəyik. 🎉",
+      "errorMessage": "Nəsə səhv getdi. Zəhmət olmasa yenidən cəhd edin."
     }
   }
 }

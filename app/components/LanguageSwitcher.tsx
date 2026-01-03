@@ -7,30 +7,30 @@ import { FaGlobe } from "react-icons/fa";
 import { useState } from "react";
 
 const languages = [
-  { code: "ar", name: "العربية", flag: "🇸🇦" },
-  { code: "az", name: "Azərbaycan", flag: "🇦🇿" },
-  { code: "bn", name: "বাংলা", flag: "🇧🇩" },
-  { code: "bs", name: "Bosanski", flag: "🇧🇦" },
-  { code: "zh", name: "中文", flag: "🇨🇳" },
-  { code: "en", name: "English", flag: "🇬🇧" },
-  { code: "fr", name: "Français", flag: "🇫🇷" },
-  { code: "de", name: "Deutsch", flag: "🇩🇪" },
-  { code: "es", name: "Español", flag: "🇪🇸" },
-  { code: "fa", name: "فارسی", flag: "🇮🇷" },
-  { code: "hi", name: "हिन्दी", flag: "🇮🇳" },
-  { code: "id", name: "Bahasa Indonesia", flag: "🇮🇩" },
-  { code: "ku", name: "کوردی", flag: "🇮🇶" },
-  { code: "ml", name: "മലയാളം", flag: "🇮🇳" },
-  { code: "ms", name: "Bahasa Melayu", flag: "🇲🇾" },
-  { code: "nl", name: "Nederlands", flag: "🇳🇱" },
-  { code: "pt", name: "Português", flag: "🇵🇹" },
-  { code: "ru", name: "Русский", flag: "🇷🇺" },
-  { code: "sq", name: "Shqip", flag: "🇦🇱" },
-  { code: "sw", name: "Kiswahili", flag: "🇰🇪" },
-  { code: "ta", name: "தமிழ்", flag: "🇮🇳" },
-  { code: "tr", name: "Türkçe", flag: "🇹🇷" },
-  { code: "ur", name: "اردو", flag: "🇵🇰" },
-  { code: "uz", name: "Oʻzbek", flag: "🇺🇿" },
+  { code: "ar", name: "العربية" },
+  { code: "az", name: "Azərbaycan" },
+  { code: "bn", name: "বাংলা" },
+  { code: "bs", name: "Bosanski" },
+  { code: "zh", name: "中文" },
+  { code: "en", name: "English" },
+  { code: "fr", name: "Français" },
+  { code: "de", name: "Deutsch" },
+  { code: "es", name: "Español" },
+  { code: "fa", name: "فارسی" },
+  { code: "hi", name: "हिन्दी" },
+  { code: "id", name: "Bahasa Indonesia" },
+  { code: "ckb", name: "کوردی" },
+  { code: "ml", name: "മലയാളം" },
+  { code: "ms", name: "Bahasa Melayu" },
+  { code: "nl", name: "Nederlands" },
+  { code: "pt", name: "Português" },
+  { code: "ru", name: "Русский" },
+  { code: "sq", name: "Shqip" },
+  { code: "sw", name: "Kiswahili" },
+  { code: "ta", name: "தமிழ்" },
+  { code: "tr", name: "Türkçe" },
+  { code: "ur", name: "اردو" },
+  { code: "uz", name: "Oʻzbek" },
 ];
 
 export default function LanguageSwitcher() {
@@ -42,7 +42,7 @@ export default function LanguageSwitcher() {
   const currentLanguage = languages.find((lang) => lang.code === locale);
 
   // RTL languages
-  const rtlLocales = ["ar", "fa", "ur", "ku"];
+  const rtlLocales = ["ar", "fa", "ur", "ckb"];
   const isRTL = rtlLocales.includes(locale);
 
   const switchLanguage = (newLocale: string) => {
@@ -61,15 +61,14 @@ export default function LanguageSwitcher() {
       {/* Trigger Button */}
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all"
+        className="absolute top-6 right-6 z-50 flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all"
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >
         <FaGlobe className="w-4 h-4" />
         <span className="hidden sm:inline font-semibold">
-          {currentLanguage?.flag} {currentLanguage?.name}
+          {currentLanguage?.name}
         </span>
-        <span className="sm:hidden font-semibold">{currentLanguage?.flag}</span>
       </motion.button>
 
       {/* Dropdown */}
@@ -100,7 +99,6 @@ export default function LanguageSwitcher() {
                     : "hover:bg-neutral-100 text-neutral-800"
                 } ${isRTL ? "text-right" : "text-left"}`}
               >
-                <span className="text-xl">{lang.flag}</span>
                 <span className="font-semibold">{lang.name}</span>
                 {locale === lang.code && (
                   <span className={`text-sm ${isRTL ? "mr-auto" : "ml-auto"}`}>

@@ -42,7 +42,7 @@
         "label": "Jezici"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Metode"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Dobijte precizna vremena namaza sa odbrojavanjem i sveobuhvatnim prikazom kalendara. Pratite i gregorijanske i hidžretske datume sa integriranim rasporedima namaza.",
         "highlights": [
           "Odbrojavanje u realnom vremenu",
-          "13 metoda izračuna",
+          "21 metoda izračuna",
           "Dvostruki prikaz kalendara",
           "Vremena bazirana na lokaciji"
         ]
@@ -175,6 +175,7 @@
     "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič. Besplatno, lijepo i dizajnirano za moderne muslimane.",
     "quickLinks": {
       "title": "Brzi Linkovi",
+      "support": "Podrška",
       "privacy": "Politika Privatnosti",
       "terms": "Uslovi i Odredbe"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Email je obavezan",
+    "nameRequired": "Ime je obavezno",
+    "messageRequired": "Poruka je obavezna",
     "somethingWrong": "Nešto je pošlo po zlu",
     "connectionError": "Došlo je do greške u vezi"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Uslovi i Odredbe - WAQT",
       "description": "Pročitajte Uslove i Odredbe za WAQT aplikaciju. Saznajte o intelektualnom vlasništvu, izmjenama usluga, sigurnosti podataka i odgovornostima korisnika."
+    }
+  },
+  "support": {
+    "title": "Podrška",
+    "backToHome": "Nazad na Početnu",
+    "metadata": {
+      "title": "Podrška - WAQT",
+      "description": "Često postavljana pitanja i podrška za WAQT aplikaciju. Kontaktirajte nas za bilo koje pitanje."
+    },
+    "faq": {
+      "title": "Često Postavljana Pitanja",
+      "description": "Pronađite odgovore na najčešće postavljana pitanja o WAQT.",
+      "items": {
+        "0": {
+          "question": "Zašto se namaz vaktovi razlikuju od moje lokalne džamije?",
+          "answer": "Namaz vaktovi zavise od metode računanja i pravnih postavki (Mezheba). Možete ih promijeniti u 'Postavkama' kako bi odgovarali vašoj lokalnoj džamiji."
+        },
+        "1": {
+          "question": "Kako da uključim ili isključim obavijesti za Ezan?",
+          "answer": "Idite u odjeljak 'Obavijesti'. Možete prilagoditi upozorenja za svaki namaz, birajući između potpunog Ezana, kratkog zvuka ili tihog načina rada."
+        },
+        "2": {
+          "question": "Zašto aplikacija traži moju lokaciju?",
+          "answer": "Vaša precizna lokacija je potrebna za računanje tačnih namaz vaktova na osnovu položaja sunca i za određivanje tačnog smjera Kible za vaše područje."
+        },
+        "3": {
+          "question": "Kompas za Kiblu izgleda netačno. Šta da radim?",
+          "answer": "Molimo provjerite da li je GPS uključen i da nema magnetnih smetnji u blizini uređaja. Kalibrirajte kompas pomjeranjem telefona u obliku broja '8'."
+        },
+        "4": {
+          "question": "Mogu li ručno podesiti Hidžretski datum?",
+          "answer": "Da. Budući da Hidžretski kalendar zavisi o viđenju mlađaka, može doći do razlike od 1-2 dana. Datum možete ručno korigovati u meniju 'Postavke'."
+        },
+        "5": {
+          "question": "Radi li aplikacija bez interneta?",
+          "answer": "Da. Nakon što otvorite aplikaciju i preuzmete mjesečni raspored (vaktiju), vremena namaza možete pregledati i bez internet konekcije."
+        },
+        "6": {
+          "question": "Kako mogu promijeniti jezik aplikacije?",
+          "answer": "Aplikacija automatski prepoznaje jezik sistema. Ipak, željeni jezik možete ručno odabrati u meniju 'Postavke > Općenito'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontaktirajte Nas",
+      "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći.",
+      "form": {
+        "name": {
+          "label": "Ime",
+          "placeholder": "Vaše ime"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Predmet",
+          "placeholder": "Predmet vaše poruke (opcionalno)"
+        },
+        "message": {
+          "label": "Poruka",
+          "placeholder": "Napišite vašu poruku ovdje..."
+        },
+        "submit": "Pošalji",
+        "submitting": "Slanje..."
+      },
+      "successMessage": "Vaša poruka je uspješno poslana! Kontaktirat ćemo vas što je prije moguće. 🎉",
+      "errorMessage": "Nešto je pošlo po zlu. Molimo pokušajte ponovo."
     }
   }
 }

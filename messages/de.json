@@ -42,7 +42,7 @@
         "label": "Sprachen"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Methoden"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Erhalten Sie präzise Gebetszeiten mit Countdown-Timern und einer umfassenden Kalenderansicht. Verfolgen Sie sowohl gregorianische als auch Hidschri-Daten mit integrierten Gebetsplänen.",
         "highlights": [
           "Echtzeit-Countdown",
-          "13 Berechnungsmethoden",
+          "21 Berechnungsmethoden",
           "Doppelte Kalenderansicht",
           "Standortbasierte Zeiten"
         ]
@@ -175,6 +175,7 @@
     "description": "Ihr vertrauenswürdiger Begleiter für genaue Gebetszeiten, Qibla-Richtung und islamische Anleitung. Kostenlos, schön und für moderne Muslime gestaltet.",
     "quickLinks": {
       "title": "Schnelllinks",
+      "support": "Support",
       "privacy": "Datenschutzrichtlinie",
       "terms": "Allgemeine Geschäftsbedingungen"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "E-Mail ist erforderlich",
+    "nameRequired": "Name ist erforderlich",
+    "messageRequired": "Nachricht ist erforderlich",
     "somethingWrong": "Etwas ist schief gelaufen",
     "connectionError": "Ein Verbindungsfehler ist aufgetreten"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Allgemeine Geschäftsbedingungen - WAQT",
       "description": "Lesen Sie die Allgemeinen Geschäftsbedingungen der WAQT-App. Erfahren Sie mehr über geistiges Eigentum, Dienständerungen, Datensicherheit und Benutzerverantwortlichkeiten."
+    }
+  },
+  "support": {
+    "title": "Support",
+    "backToHome": "Zurück zur Startseite",
+    "metadata": {
+      "title": "Support - WAQT",
+      "description": "Häufig gestellte Fragen und Support für die WAQT-App. Kontaktieren Sie uns bei Fragen."
+    },
+    "faq": {
+      "title": "Häufig Gestellte Fragen",
+      "description": "Finden Sie Antworten auf die am häufigsten gestellten Fragen zu WAQT.",
+      "items": {
+        "0": {
+          "question": "Warum weichen die Gebetszeiten von meiner lokalen Moschee ab?",
+          "answer": "Die Gebetszeiten hängen von der Berechnungsmethode und den juristischen Einstellungen (Madhab) ab. Sie können diese unter 'Einstellungen' ändern, um sie an Ihre lokale Moschee anzupassen."
+        },
+        "1": {
+          "question": "Wie kann ich Adhan-Benachrichtigungen aktivieren oder deaktivieren?",
+          "answer": "Gehen Sie zum Bereich 'Benachrichtigungen'. Sie können die Alarme für jede Gebetszeit individuell anpassen: vollständiger Adhan, ein einfacher Piepton oder Stummmodus."
+        },
+        "2": {
+          "question": "Warum benötigt die App meinen Standort?",
+          "answer": "Ihr genauer Standort ist erforderlich, um exakte Gebetszeiten basierend auf dem Sonnenstand zu berechnen und die korrekte Qibla-Richtung für Ihren Ort zu bestimmen."
+        },
+        "3": {
+          "question": "Der Qibla-Kompass scheint ungenau zu sein. Was soll ich tun?",
+          "answer": "Bitte stellen Sie sicher, dass Ihr GPS aktiviert ist und sich keine magnetischen Störquellen in der Nähe befinden. Kalibrieren Sie den Kompass, indem Sie Ihr Handy in Form einer '8' bewegen."
+        },
+        "4": {
+          "question": "Kann ich das Hijri-Datum manuell anpassen?",
+          "answer": "Ja. Da der Hijri-Kalender von der Mondsichtung abhängt, kann es eine Differenz von 1-2 Tagen geben. Sie können die Datumskorrektur manuell im Menü 'Einstellungen' vornehmen."
+        },
+        "5": {
+          "question": "Funktioniert die App auch offline?",
+          "answer": "Ja. Sobald Sie die App öffnen und der monatliche Zeitplan geladen wurde, können Sie die Gebetszeiten auch ohne Internetverbindung einsehen."
+        },
+        "6": {
+          "question": "Wie kann ich die Sprache der App ändern?",
+          "answer": "Die App erkennt Ihre Systemsprache automatisch. Sie können jedoch Ihre bevorzugte Sprache manuell im Menü 'Einstellungen > Allgemein' auswählen."
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontaktieren Sie Uns",
+      "description": "Zögern Sie nicht, uns bei Fragen, Vorschlägen oder Feedback zu kontaktieren. Wir helfen Ihnen gerne.",
+      "form": {
+        "name": {
+          "label": "Name",
+          "placeholder": "Ihr Name"
+        },
+        "email": {
+          "label": "E-Mail",
+          "placeholder": "ihre@email.com"
+        },
+        "subject": {
+          "label": "Betreff",
+          "placeholder": "Betreff Ihrer Nachricht (optional)"
+        },
+        "message": {
+          "label": "Nachricht",
+          "placeholder": "Schreiben Sie Ihre Nachricht hier..."
+        },
+        "submit": "Senden",
+        "submitting": "Wird gesendet..."
+      },
+      "successMessage": "Ihre Nachricht wurde erfolgreich gesendet! Wir werden uns so schnell wie möglich bei Ihnen melden. 🎉",
+      "errorMessage": "Etwas ist schief gelaufen. Bitte versuchen Sie es erneut."
     }
   }
 }

@@ -42,7 +42,7 @@
         "label": "Tillar"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Usullar"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Teskari hisoblagichlar va keng qamrovli taqvim ko'rinishi bilan aniq namoz vaqtlarini oling. Integratsiyalashgan namoz jadvali bilan Grigorian va Hijriy sanalarni kuzating.",
         "highlights": [
           "Real vaqt teskari hisoblash",
-          "13 hisoblash usullari",
+          "21 hisoblash usullari",
           "Ikki tomonlama taqvim ko'rinishi",
           "Joylashuvga asoslangan vaqtlar"
         ]
@@ -175,6 +175,7 @@
     "description": "Aniq namoz vaqtlari, Qibla yo'nalishi va islomiy yo'riqnoma uchun ishonchli hamrohingiz. Bepul, chiroyli va zamonaviy musulmonlar uchun mo'ljallangan.",
     "quickLinks": {
       "title": "Tezkor Havolalar",
+      "support": "Yordam",
       "privacy": "Maxfiylik Siyosati",
       "terms": "Shartlar va Qoidalar"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Email talab qilinadi",
+    "nameRequired": "Ism talab qilinadi",
+    "messageRequired": "Xabar talab qilinadi",
     "somethingWrong": "Nimadir noto'g'ri ketdi",
     "connectionError": "Ulanish xatosi yuz berdi"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Shartlar va Qoidalar - WAQT",
       "description": "WAQT ilovasi uchun Shartlar va Qoidalarni o'qing. Intellektual mulk, xizmat o'zgarishlari, ma'lumotlar xavfsizligi va foydalanuvchi mas'uliyatlari haqida biling."
+    }
+  },
+  "support": {
+    "title": "Yordam",
+    "backToHome": "Bosh Sahifaga Qaytish",
+    "metadata": {
+      "title": "Yordam - WAQT",
+      "description": "WAQT ilovasi uchun tez-tez beriladigan savollar va yordam. Har qanday savol uchun biz bilan bog'laning."
+    },
+    "faq": {
+      "title": "Tez-tez Beriladigan Savollar",
+      "description": "WAQT haqida eng ko'p beriladigan savollarning javoblarini bu yerda toping.",
+      "items": {
+        "0": {
+          "question": "Nega namoz vaqtlari mahalliy masjiddan farq qiladi?",
+          "answer": "Namoz vaqtlari hisoblash usuli va fiqhiy sozlamalarga (Mazhab) bog'liq. Mahalliy masjidingizga moslashtirish uchun 'Sozlamalar' menyusidan bularni o'zgartirishingiz mumkin."
+        },
+        "1": {
+          "question": "Azon bildirishnomalarini qanday yoqish yoki o'chirish mumkin?",
+          "answer": "'Bildirishnomalar' bo'limiga o'ting. Har bir namoz vaqti uchun to'liq Azon, qisqa tovush yoki ovozsiz rejimni tanlab, ogohlantirishlarni sozlashingiz mumkin."
+        },
+        "2": {
+          "question": "Nima uchun ilova mening joylashuvimni talab qiladi?",
+          "answer": "Quyosh holatiga qarab aniq namoz vaqtlarini hisoblash va hududingiz uchun to'g'ri Qibla yo'nalishini aniqlash uchun sizning aniq joylashuvingiz kerak bo'ladi."
+        },
+        "3": {
+          "question": "Qibla kompasi noto'g'ri ishlayotganga o'xshaydi. Nima qilishim kerak?",
+          "answer": "Iltimos, GPS yoqilganligini va qurilma yaqinida magnit xalaqitlar yo'qligini tekshiring. Telefoningizni '8' shaklida harakatlantirib, kompasni kalibrlang."
+        },
+        "4": {
+          "question": "Hijriy sanani qo'lda to'g'irlasam bo'ladimi?",
+          "answer": "Ha. Hijriy taqvim Oyning ko'rinishiga asoslangani uchun 1-2 kun farq bo'lishi mumkin. Sanani 'Sozlamalar' menyusida qo'lda o'zgartirishingiz mumkin."
+        },
+        "5": {
+          "question": "Ilova internetsiz ishlaydimi?",
+          "answer": "Ha. Ilovani ochib, oylik taqvim yuklangandan so'ng, namoz vaqtlarini internetga ulanmasdan ko'rishingiz mumkin."
+        },
+        "6": {
+          "question": "Ilova tilini qanday o'zgartirish mumkin?",
+          "answer": "Ilova tizim tilini avtomatik aniqlaydi. Biroq, 'Sozlamalar > Umumiy' menyusidan kerakli tilni qo'lda tanlashingiz mumkin."
+        }
+      }
+    },
+    "contact": {
+      "title": "Biz bilan Bog'laning",
+      "description": "Har qanday savol, taklif yoki fikr-mulohaza uchun biz bilan bog'lanishdan tortinmang. Sizga yordam berishdan xursandmiz.",
+      "form": {
+        "name": {
+          "label": "Ism",
+          "placeholder": "Ismingiz"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Mavzu",
+          "placeholder": "Xabaringizning mavzusi (ixtiyoriy)"
+        },
+        "message": {
+          "label": "Xabar",
+          "placeholder": "Xabaringizni bu yerga yozing..."
+        },
+        "submit": "Yuborish",
+        "submitting": "Yuborilmoqda..."
+      },
+      "successMessage": "Xabaringiz muvaffaqiyatli yuborildi! Biz sizga imkon qadar tezroq javob beramiz. 🎉",
+      "errorMessage": "Nimadir noto'g'ri ketdi. Iltimos, qayta urinib ko'ring."
     }
   }
 }

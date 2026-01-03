@@ -42,7 +42,7 @@
         "label": "Languages"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Methods"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
         "highlights": [
           "Real-time countdown",
-          "13 calculation methods",
+          "21 calculation methods",
           "Dual calendar view",
           "Location-based times"
         ]
@@ -175,6 +175,7 @@
     "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance. Free, beautiful, and designed for modern Muslims.",
     "quickLinks": {
       "title": "Quick Links",
+      "support": "Support",
       "privacy": "Privacy Policy",
       "terms": "Terms & Conditions"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Email is required",
+    "nameRequired": "Name is required",
+    "messageRequired": "Message is required",
     "somethingWrong": "Something went wrong",
     "connectionError": "Connection error occurred"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Terms & Conditions - WAQT",
       "description": "Read the Terms & Conditions for WAQT app. Learn about intellectual property, service modifications, data security, and user responsibilities."
+    }
+  },
+  "support": {
+    "title": "Support",
+    "backToHome": "Back to Home",
+    "metadata": {
+      "title": "Support - WAQT",
+      "description": "Frequently asked questions and support for WAQT app. Contact us for any questions."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to the most commonly asked questions about WAQT.",
+      "items": {
+        "0": {
+          "question": "Is WAQT app free?",
+          "answer": "Yes, WAQT is completely free. You can download and use the app without any cost. It is supported by ads but all core features are free to use."
+        },
+        "1": {
+          "question": "Which platforms is it available on?",
+          "answer": "WAQT is currently available on iOS and Android platforms. We will add support for more platforms soon."
+        },
+        "2": {
+          "question": "How are prayer times calculated?",
+          "answer": "WAQT calculates prayer times using 21 different calculation methods. These methods are optimized for different Islamic schools of thought and geographical regions. You can select the method that best suits you within the app."
+        },
+        "3": {
+          "question": "How can I find the Qibla direction?",
+          "answer": "You can easily find the Qibla direction using WAQT's advanced compass feature. The app uses GPS and magnetic compass to show the direction to Mecca."
+        },
+        "4": {
+          "question": "Does it work offline?",
+          "answer": "Yes, most features of WAQT work offline. Prayer times, Qibla direction, Quran reading, and other core features can be used without an internet connection."
+        },
+        "5": {
+          "question": "Which languages does it support?",
+          "answer": "WAQT currently supports 24 different languages. You can select your preferred language from the app settings."
+        },
+        "6": {
+          "question": "How can I change the app language?",
+          "answer": "The app automatically detects your system language. However, you can manually select your preferred language from the 'Settings > General' menu."
+        }
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you.",
+      "form": {
+        "name": {
+          "label": "Name",
+          "placeholder": "Your name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Subject",
+          "placeholder": "Subject of your message (optional)"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Write your message here..."
+        },
+        "submit": "Send",
+        "submitting": "Sending..."
+      },
+      "successMessage": "Your message has been sent successfully! We'll get back to you as soon as possible. 🎉",
+      "errorMessage": "Something went wrong. Please try again."
     }
   }
 }

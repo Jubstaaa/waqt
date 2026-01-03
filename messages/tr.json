@@ -42,7 +42,7 @@
         "label": "Dil"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Yöntem"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Geri sayım sayaçları ve kapsamlı takvim görünümü ile hassas namaz vakitlerini alın. Miladi ve Hicri tarihleri entegre namaz programları ile takip edin.",
         "highlights": [
           "Gerçek zamanlı geri sayım",
-          "13 hesaplama yöntemi",
+          "21 hesaplama yöntemi",
           "Çift takvim görünümü",
           "Konuma dayalı vakitler"
         ]
@@ -175,6 +175,7 @@
     "description": "Doğru namaz vakitleri, Kıble yönü ve İslami rehberlik için güvenilir arkadaşınız. Ücretsiz, güzel ve modern Müslümanlar için tasarlanmış.",
     "quickLinks": {
       "title": "Hızlı Bağlantılar",
+      "support": "Destek",
       "privacy": "Gizlilik Politikası",
       "terms": "Şartlar ve Koşullar"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "E-posta gereklidir",
+    "nameRequired": "İsim gereklidir",
+    "messageRequired": "Mesaj gereklidir",
     "somethingWrong": "Bir şeyler yanlış gitti",
     "connectionError": "Bağlantı hatası oluştu"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Şartlar ve Koşullar - WAQT",
       "description": "WAQT uygulamasının Şartlar ve Koşullarını okuyun. Fikri mülkiyet, hizmet değişiklikleri, veri güvenliği ve kullanıcı sorumlulukları hakkında bilgi edinin."
+    }
+  },
+  "support": {
+    "title": "Destek",
+    "backToHome": "Ana Sayfaya Dön",
+    "metadata": {
+      "title": "Destek - WAQT",
+      "description": "WAQT uygulaması hakkında sık sorulan sorular ve destek. Sorularınız için bizimle iletişime geçin."
+    },
+    "faq": {
+      "title": "Sık Sorulan Sorular",
+      "description": "WAQT hakkında en çok sorulan soruların cevaplarını burada bulabilirsiniz.",
+      "items": {
+        "0": {
+          "question": "WAQT uygulaması ücretsiz mi?",
+          "answer": "Evet, WAQT tamamen ücretsizdir. Uygulamayı indirip kullanabilirsiniz. Reklamlar ile desteklenmektedir ancak temel özellikler tamamen ücretsizdir."
+        },
+        "1": {
+          "question": "Hangi platformlarda mevcut?",
+          "answer": "WAQT şu anda iOS ve Android platformlarında mevcuttur. Yakında daha fazla platform desteği ekleyeceğiz."
+        },
+        "2": {
+          "question": "Namaz vakitleri nasıl hesaplanıyor?",
+          "answer": "WAQT, 21 farklı hesaplama yöntemi kullanarak namaz vakitlerini hesaplar. Bu yöntemler farklı İslami mezhepler ve coğrafi bölgeler için optimize edilmiştir. Uygulama içinde size en uygun yöntemi seçebilirsiniz."
+        },
+        "3": {
+          "question": "Kıble yönünü nasıl bulabilirim?",
+          "answer": "WAQT'un gelişmiş pusula özelliği ile Kıble yönünü kolayca bulabilirsiniz. Uygulama GPS ve manyetik pusula kullanarak Mekke yönünü gösterir."
+        },
+        "4": {
+          "question": "Çevrimdışı çalışıyor mu?",
+          "answer": "Evet, WAQT'un çoğu özelliği çevrimdışı çalışır. Namaz vakitleri, Kıble yönü, Kuran okuma ve diğer temel özellikler internet bağlantısı olmadan da kullanılabilir."
+        },
+        "5": {
+          "question": "Hangi dilleri destekliyor?",
+          "answer": "WAQT şu anda 24 farklı dili desteklemektedir. Uygulama içinde dil ayarlarından istediğiniz dili seçebilirsiniz."
+        },
+        "6": {
+          "question": "Uygulama dilini nasıl değiştirebilirim?",
+          "answer": "Uygulama, sistem dilinizi otomatik olarak algılar. Yine de 'Ayarlar > Genel' menüsünden tercih ettiğiniz dili manuel olarak seçebilirsiniz."
+        }
+      }
+    },
+    "contact": {
+      "title": "Bizimle İletişime Geçin",
+      "description": "Sorularınız, önerileriniz veya geri bildirimleriniz için bizimle iletişime geçmekten çekinmeyin. Size yardımcı olmaktan mutluluk duyarız.",
+      "form": {
+        "name": {
+          "label": "İsim",
+          "placeholder": "Adınız"
+        },
+        "email": {
+          "label": "E-posta",
+          "placeholder": "sizin@email.com"
+        },
+        "subject": {
+          "label": "Konu",
+          "placeholder": "Mesajınızın konusu (isteğe bağlı)"
+        },
+        "message": {
+          "label": "Mesaj",
+          "placeholder": "Mesajınızı buraya yazın..."
+        },
+        "submit": "Gönder",
+        "submitting": "Gönderiliyor..."
+      },
+      "successMessage": "Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız. 🎉",
+      "errorMessage": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
     }
   }
 }

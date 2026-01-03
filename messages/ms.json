@@ -42,7 +42,7 @@
         "label": "Bahasa"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Kaedah"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Dapatkan masa solat yang tepat dengan pemasa kiraan undur dan paparan kalendar yang komprehensif. Jejaki tarikh Gregorian dan Hijri dengan jadual solat bersepadu.",
         "highlights": [
           "Kiraan undur masa nyata",
-          "13 kaedah pengiraan",
+          "21 kaedah pengiraan",
           "Paparan kalendar dwi",
           "Masa berdasarkan lokasi"
         ]
@@ -175,6 +175,7 @@
     "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam. Percuma, cantik, dan direka untuk Muslim moden.",
     "quickLinks": {
       "title": "Pautan Pantas",
+      "support": "Sokongan",
       "privacy": "Dasar Privasi",
       "terms": "Terma & Syarat"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "E-mel diperlukan",
+    "nameRequired": "Nama diperlukan",
+    "messageRequired": "Mesej diperlukan",
     "somethingWrong": "Sesuatu telah berlaku",
     "connectionError": "Ralat sambungan berlaku"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Terma & Syarat - WAQT",
       "description": "Baca Terma & Syarat untuk aplikasi WAQT. Pelajari tentang harta intelek, pengubahsuaian perkhidmatan, keselamatan data, dan tanggungjawab pengguna."
+    }
+  },
+  "support": {
+    "title": "Sokongan",
+    "backToHome": "Kembali ke Laman Utama",
+    "metadata": {
+      "title": "Sokongan - WAQT",
+      "description": "Soalan yang sering ditanya dan sokongan untuk aplikasi WAQT. Hubungi kami untuk sebarang soalan."
+    },
+    "faq": {
+      "title": "Soalan Lazim",
+      "description": "Cari jawapan kepada soalan yang paling kerap ditanya tentang WAQT.",
+      "items": {
+        "0": {
+          "question": "Mengapa waktu solat berbeza dengan masjid tempatan saya?",
+          "answer": "Waktu solat bergantung pada kaedah pengiraan dan tetapan mazhab. Anda boleh mengubahnya di menu 'Tetapan' untuk menyamakannya dengan masjid tempatan anda."
+        },
+        "1": {
+          "question": "Bagaimana cara mengaktifkan atau mematikan notifikasi Azan?",
+          "answer": "Pergi ke bahagian 'Notifikasi'. Anda boleh menyesuaikan amaran untuk setiap waktu solat, memilih antara Azan penuh, bunyi ringkas, atau mod senyap."
+        },
+        "2": {
+          "question": "Mengapa aplikasi memerlukan lokasi saya?",
+          "answer": "Lokasi tepat anda diperlukan untuk mengira waktu solat yang jitu berdasarkan kedudukan matahari dan untuk menentukan arah Kiblat yang betul bagi kawasan anda."
+        },
+        "3": {
+          "question": "Kompas Kiblat nampak tidak tepat. Apa yang perlu saya buat?",
+          "answer": "Sila pastikan GPS anda dihidupkan dan tiada gangguan magnetik berhampiran peranti. Kalibrasi kompas dengan menggerakkan telefon anda dalam bentuk angka '8'."
+        },
+        "4": {
+          "question": "Bolehkah saya melaraskan tarikh Hijrah secara manual?",
+          "answer": "Ya. Memandangkan kalendar Hijrah bergantung pada pencerapan anak bulan, mungkin terdapat perbezaan 1-2 hari. Anda boleh melaraskan tarikh secara manual dalam menu 'Tetapan'."
+        },
+        "5": {
+          "question": "Adakah aplikasi ini berfungsi di luar talian (offline)?",
+          "answer": "Ya. Setelah anda membuka aplikasi dan jadual bulanan dimuat turun, anda boleh melihat waktu solat tanpa sambungan internet."
+        },
+        "6": {
+          "question": "Bagaimana saya boleh menukar bahasa aplikasi?",
+          "answer": "Aplikasi mengesan bahasa sistem anda secara automatik. Walau bagaimanapun, anda boleh memilih bahasa pilihan anda secara manual dari menu 'Tetapan > Umum'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda.",
+      "form": {
+        "name": {
+          "label": "Nama",
+          "placeholder": "Nama anda"
+        },
+        "email": {
+          "label": "E-mel",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Subjek",
+          "placeholder": "Subjek mesej anda (pilihan)"
+        },
+        "message": {
+          "label": "Mesej",
+          "placeholder": "Tulis mesej anda di sini..."
+        },
+        "submit": "Hantar",
+        "submitting": "Menghantar..."
+      },
+      "successMessage": "Mesej anda berjaya dihantar! Kami akan menghubungi anda secepat mungkin. 🎉",
+      "errorMessage": "Sesuatu telah berlaku. Sila cuba lagi."
     }
   }
 }

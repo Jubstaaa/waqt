@@ -8,7 +8,6 @@ import AnimatedBackground from "./ui/AnimatedBackground";
 import DownloadButtons from "./ui/DownloadButtons";
 import AppScreenshot from "./ui/AppScreenshot";
 import StatsGrid from "./ui/StatsGrid";
-import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Hero() {
   const t = useTranslations("hero");
@@ -22,16 +21,6 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
       <AnimatedBackground variant="primary" />
-
-      {/* Language Switcher - Fixed Position */}
-      <motion.div
-        className="absolute top-6 right-6 z-50"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.8 }}
-      >
-        <LanguageSwitcher />
-      </motion.div>
 
       {/* Content */}
       <div className="container mx-auto px-6 py-20 relative z-10">
@@ -112,7 +101,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
             >
               <AppScreenshot
-                src={getLocalizedImagePath(locale, "1.png")}
+                src={getLocalizedImagePath(locale, "in-app-image-1.png")}
                 alt={t("imageAlt")}
                 glowColor="bg-waqt-primary/20"
                 priority

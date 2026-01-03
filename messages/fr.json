@@ -42,7 +42,7 @@
         "label": "Langues"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Méthodes"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Obtenez des heures de prière précises avec des compteurs à rebours et une vue calendrier complète. Suivez les dates grégoriennes et hijri avec des horaires de prière intégrés.",
         "highlights": [
           "Compte à rebours en temps réel",
-          "13 méthodes de calcul",
+          "21 méthodes de calcul",
           "Vue calendrier double",
           "Heures basées sur la localisation"
         ]
@@ -175,6 +175,7 @@
     "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques. Gratuit, beau et conçu pour les musulmans modernes.",
     "quickLinks": {
       "title": "Liens Rapides",
+      "support": "Support",
       "privacy": "Politique de Confidentialité",
       "terms": "Conditions Générales"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "L'email est requis",
+    "nameRequired": "Le nom est requis",
+    "messageRequired": "Le message est requis",
     "somethingWrong": "Quelque chose s'est mal passé",
     "connectionError": "Une erreur de connexion s'est produite"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Conditions Générales - WAQT",
       "description": "Lisez les Conditions Générales de l'application WAQT. Apprenez-en plus sur la propriété intellectuelle, les modifications de service, la sécurité des données et les responsabilités des utilisateurs."
+    }
+  },
+  "support": {
+    "title": "Support",
+    "backToHome": "Retour à l'Accueil",
+    "metadata": {
+      "title": "Support - WAQT",
+      "description": "Questions fréquemment posées et support pour l'application WAQT. Contactez-nous pour toute question."
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "description": "Trouvez des réponses aux questions les plus courantes sur WAQT.",
+      "items": {
+        "0": {
+          "question": "Pourquoi les horaires de prière diffèrent-ils de ceux de ma mosquée locale ?",
+          "answer": "Les horaires dépendent de la méthode de calcul et des paramètres juridiques (Madhab). Vous pouvez les modifier dans les 'Paramètres' pour qu'ils correspondent à ceux de votre mosquée locale."
+        },
+        "1": {
+          "question": "Comment activer ou désactiver les notifications de l'Adhan ?",
+          "answer": "Allez dans la section 'Notifications'. Vous pouvez personnaliser les alertes pour chaque prière, en choisissant entre l'Adhan complet, un simple bip ou le mode silencieux."
+        },
+        "2": {
+          "question": "Pourquoi l'application a-t-elle besoin de ma localisation ?",
+          "answer": "Votre position précise est requise pour calculer les horaires exacts en fonction de la position du soleil et pour déterminer la direction correcte de la Qibla dans votre zone."
+        },
+        "3": {
+          "question": "La boussole Qibla semble inexacte. Que dois-je faire ?",
+          "answer": "Veuillez vous assurer que votre GPS est activé et qu'il n'y a pas d'interférences magnétiques à proximité. Calibrez la boussole en déplaçant votre téléphone en forme de '8'."
+        },
+        "4": {
+          "question": "Puis-je ajuster la date hégirienne manuellement ?",
+          "answer": "Oui. Le calendrier hégirien dépendant de l'observation de la lune, il peut y avoir un décalage de 1 à 2 jours. Vous pouvez ajuster la date manuellement dans le menu 'Paramètres'."
+        },
+        "5": {
+          "question": "L'application fonctionne-t-elle hors ligne ?",
+          "answer": "Oui. Une fois l'application ouverte et le calendrier mensuel téléchargé, vous pouvez consulter les horaires de prière sans connexion internet."
+        },
+        "6": {
+          "question": "Comment changer la langue de l'application ?",
+          "answer": "L'application détecte automatiquement la langue de votre système. Cependant, vous pouvez sélectionner manuellement votre langue préférée dans le menu 'Paramètres > Général'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Contactez-Nous",
+      "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider.",
+      "form": {
+        "name": {
+          "label": "Nom",
+          "placeholder": "Votre nom"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "votre@email.com"
+        },
+        "subject": {
+          "label": "Sujet",
+          "placeholder": "Sujet de votre message (optionnel)"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Écrivez votre message ici..."
+        },
+        "submit": "Envoyer",
+        "submitting": "Envoi en cours..."
+      },
+      "successMessage": "Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais. 🎉",
+      "errorMessage": "Quelque chose s'est mal passé. Veuillez réessayer."
     }
   }
 }

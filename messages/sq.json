@@ -42,7 +42,7 @@
         "label": "Gjuhë"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Metoda"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Merrni kohë të sakta të namazit me numërues të kohës së mbetur dhe një pamje të plotë kalendari. Ndiqni datat gregoriane dhe hijri me oraret e integruara të namazit.",
         "highlights": [
           "Numërim i kohës së mbetur në kohë reale",
-          "13 metoda llogaritjeje",
+          "21 metoda llogaritjeje",
           "Pamje kalendari e dyfishtë",
           "Kohë bazuar në vendndodhje"
         ]
@@ -175,6 +175,7 @@
     "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik. Falas, i bukur dhe i projektuar për myslimanët modernë.",
     "quickLinks": {
       "title": "Lidhje të Shpejta",
+      "support": "Mbështetje",
       "privacy": "Politika e Privatësisë",
       "terms": "Kushtet dhe Termat"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Emaili kërkohet",
+    "nameRequired": "Emri kërkohet",
+    "messageRequired": "Mesazhi kërkohet",
     "somethingWrong": "Diçka shkoi keq",
     "connectionError": "Ndodhi një gabim lidhjeje"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Kushtet dhe Termat - WAQT",
       "description": "Lexoni Kushtet dhe Termat për aplikacionin WAQT. Mësoni për pronësinë intelektuale, modifikimet e shërbimit, sigurinë e të dhënave dhe përgjegjësitë e përdoruesit."
+    }
+  },
+  "support": {
+    "title": "Mbështetje",
+    "backToHome": "Kthehu në Shtëpi",
+    "metadata": {
+      "title": "Mbështetje - WAQT",
+      "description": "Pyetje të bëra shpesh dhe mbështetje për aplikacionin WAQT. Na kontaktoni për çdo pyetje."
+    },
+    "faq": {
+      "title": "Pyetje të Bëra Shpesh",
+      "description": "Gjeni përgjigjet për pyetjet më të shpeshta rreth WAQT.",
+      "items": {
+        "0": {
+          "question": "Pse ndryshojnë kohët e namazit nga xhamia ime lokale?",
+          "answer": "Kohët e namazit varen nga metoda e llogaritjes dhe cilësimet juridike (Medhhebi). Ju mund t'i ndryshoni këto në menunë 'Cilësimet' për t'u përshtatur me xhaminë tuaj lokale."
+        },
+        "1": {
+          "question": "Si t'i aktivizoj ose çaktivizoj njoftimet e Ezanit?",
+          "answer": "Shkoni te seksioni 'Njoftimet'. Ju mund të personalizoni sinjalizimet për çdo kohë namazi, duke zgjedhur midis Ezanit të plotë, një tingulli të thjeshtë ose modalitetit të heshtur."
+        },
+        "2": {
+          "question": "Pse aplikacioni kërkon vendndodhjen time?",
+          "answer": "Vendndodhja juaj e saktë kërkohet për të llogaritur kohët e sakta të namazit bazuar në pozicionin e diellit dhe për të përcaktuar drejtimin e saktë të Kibles për zonën tuaj."
+        },
+        "3": {
+          "question": "Kompasi i Kibles duket i pasaktë. Çfarë duhet të bëj?",
+          "answer": "Ju lutemi sigurohuni që GPS-i juaj të jetë i ndezur dhe të mos ketë ndërhyrje magnetike pranë pajisjes. Kalibroni kompasin duke lëvizur telefonin tuaj në formën e numrit '8'."
+        },
+        "4": {
+          "question": "A mund ta rregulloj datën Hixhri manualisht?",
+          "answer": "Po. Meqenëse kalendari Hixhri varet nga shikimi i hënës, mund të ketë një ndryshim prej 1-2 ditësh. Ju mund ta rregulloni datën manualisht në menunë 'Cilësimet'."
+        },
+        "5": {
+          "question": "A punon aplikacioni pa internet?",
+          "answer": "Po. Sapo të hapni aplikacionin dhe të shkarkohet orari mujor, ju mund t'i shikoni kohët e namazit pa lidhje interneti."
+        },
+        "6": {
+          "question": "Si mund ta ndryshoj gjuhën e aplikacionit?",
+          "answer": "Aplikacioni zbulon automatikisht gjuhën e sistemit tuaj. Megjithatë, ju mund të zgjidhni gjuhën tuaj të preferuar manualisht nga menuja 'Cilësimet > Të përgjithshme'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Na Kontaktoni",
+      "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë.",
+      "form": {
+        "name": {
+          "label": "Emri",
+          "placeholder": "Emri juaj"
+        },
+        "email": {
+          "label": "Emaili",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Subjekti",
+          "placeholder": "Subjekti i mesazhit tuaj (opsional)"
+        },
+        "message": {
+          "label": "Mesazhi",
+          "placeholder": "Shkruani mesazhin tuaj këtu..."
+        },
+        "submit": "Dërgoni",
+        "submitting": "Duke dërguar..."
+      },
+      "successMessage": "Mesazhi juaj u dërgua me sukses! Ne do t'ju kontaktojmë sa më shpejt që është e mundur. 🎉",
+      "errorMessage": "Diçka shkoi keq. Ju lutemi provoni përsëri."
     }
   }
 }

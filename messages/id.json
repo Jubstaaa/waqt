@@ -42,7 +42,7 @@
         "label": "Bahasa"
       },
       "methods": {
-        "value": "13",
+        "value": "21",
         "label": "Metode"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Dapatkan waktu sholat yang tepat dengan timer hitung mundur dan tampilan kalender komprehensif. Lacak tanggal Masehi dan Hijriah dengan jadwal sholat terintegrasi.",
         "highlights": [
           "Hitung mundur waktu nyata",
-          "13 metode perhitungan",
+          "21 metode perhitungan",
           "Tampilan kalender ganda",
           "Waktu berbasis lokasi"
         ]
@@ -175,6 +175,7 @@
     "description": "Teman terpercaya Anda untuk waktu sholat yang akurat, arah Qibla, dan panduan Islami. Gratis, indah, dan dirancang untuk Muslim modern.",
     "quickLinks": {
       "title": "Tautan Cepat",
+      "support": "Dukungan",
       "privacy": "Kebijakan Privasi",
       "terms": "Syarat & Ketentuan"
     },
@@ -191,6 +192,8 @@
   },
   "actions": {
     "emailRequired": "Email diperlukan",
+    "nameRequired": "Nama diperlukan",
+    "messageRequired": "Pesan diperlukan",
     "somethingWrong": "Terjadi kesalahan",
     "connectionError": "Terjadi kesalahan koneksi"
   },
@@ -208,6 +211,74 @@
     "metadata": {
       "title": "Syarat & Ketentuan - WAQT",
       "description": "Baca Syarat & Ketentuan untuk aplikasi WAQT. Pelajari tentang kekayaan intelektual, modifikasi layanan, keamanan data, dan tanggung jawab pengguna."
+    }
+  },
+  "support": {
+    "title": "Dukungan",
+    "backToHome": "Kembali ke Beranda",
+    "metadata": {
+      "title": "Dukungan - WAQT",
+      "description": "Pertanyaan yang sering diajukan dan dukungan untuk aplikasi WAQT. Hubungi kami untuk pertanyaan apa pun."
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "description": "Temukan jawaban untuk pertanyaan yang paling sering diajukan tentang WAQT.",
+      "items": {
+        "0": {
+          "question": "Mengapa waktu shalat berbeda dengan masjid setempat saya?",
+          "answer": "Waktu shalat bergantung pada metode perhitungan dan pengaturan mazhab. Anda dapat mengubahnya di menu 'Pengaturan' agar sesuai dengan masjid setempat Anda."
+        },
+        "1": {
+          "question": "Bagaimana cara mengaktifkan atau menonaktifkan notifikasi Azan?",
+          "answer": "Buka bagian 'Notifikasi'. Anda dapat menyesuaikan peringatan untuk setiap waktu shalat, memilih antara Azan lengkap, bunyi bip sederhana, atau mode hening."
+        },
+        "2": {
+          "question": "Mengapa aplikasi membutuhkan lokasi saya?",
+          "answer": "Lokasi presisi Anda diperlukan untuk menghitung waktu shalat yang akurat berdasarkan posisi matahari dan untuk menentukan arah Kiblat yang benar bagi wilayah Anda."
+        },
+        "3": {
+          "question": "Kompas Kiblat sepertinya tidak akurat. Apa yang harus saya lakukan?",
+          "answer": "Pastikan GPS Anda aktif dan tidak ada gangguan magnetik di dekat perangkat. Kalibrasi kompas Anda dengan menggerakkan ponsel membentuk angka '8'."
+        },
+        "4": {
+          "question": "Bisakah saya menyesuaikan tanggal Hijriah secara manual?",
+          "answer": "Ya. Karena kalender Hijriah bergantung pada rukyatul hilal (pengamatan bulan), mungkin ada selisih 1-2 hari. Anda dapat menyesuaikan tanggal secara manual di menu 'Pengaturan'."
+        },
+        "5": {
+          "question": "Apakah aplikasi ini berfungsi secara offline?",
+          "answer": "Ya. Setelah Anda membuka aplikasi dan jadwal bulanan terunduh, Anda dapat melihat waktu shalat tanpa koneksi internet."
+        },
+        "6": {
+          "question": "Bagaimana cara mengubah bahasa aplikasi?",
+          "answer": "Aplikasi secara otomatis mendeteksi bahasa sistem Anda. Namun, Anda dapat memilih bahasa pilihan Anda secara manual dari menu 'Pengaturan > Umum'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "description": "Jangan ragu untuk menghubungi kami untuk pertanyaan, saran, atau umpan balik. Kami senang membantu Anda.",
+      "form": {
+        "name": {
+          "label": "Nama",
+          "placeholder": "Nama Anda"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Subjek",
+          "placeholder": "Subjek pesan Anda (opsional)"
+        },
+        "message": {
+          "label": "Pesan",
+          "placeholder": "Tulis pesan Anda di sini..."
+        },
+        "submit": "Kirim",
+        "submitting": "Mengirim..."
+      },
+      "successMessage": "Pesan Anda berhasil dikirim! Kami akan menghubungi Anda sesegera mungkin. 🎉",
+      "errorMessage": "Terjadi kesalahan. Silakan coba lagi."
     }
   }
 }

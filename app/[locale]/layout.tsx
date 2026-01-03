@@ -11,6 +11,7 @@ import Footer from "../components/Footer";
 import { Nunito } from "next/font/google";
 import type { Metadata } from "next";
 import "../globals.css";
+import LanguageSwitcher from "../components/LanguageSwitcher";
 
 const nunito = Nunito({
   variable: "--font-nunito",
@@ -64,13 +65,15 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages();
 
   // RTL languages
-  const rtlLocales = ["ar", "fa", "ur", "ku"];
+  const rtlLocales = ["ar", "fa", "ur", "ckb"];
   const dir = rtlLocales.includes(locale) ? "rtl" : "ltr";
 
   return (
     <html lang={locale} dir={dir}>
       <body className={`${nunito.variable} antialiased`}>
         <NextIntlClientProvider messages={messages}>
+          {/* Language Switcher - Fixed Position */}
+          <LanguageSwitcher />
           {children}
           <Footer />
         </NextIntlClientProvider>

@@ -120,7 +120,7 @@ export default function Features() {
       id: 1,
       title: t("items.prayerTimes.title"),
       description: t("items.prayerTimes.description"),
-      image: getLocalizedImagePath(locale, "1.png"),
+      image: getLocalizedImagePath(locale, "in-app-image-2.png"),
       icon: FaClock,
       color: "from-gradient-emerald-from to-gradient-emerald-to",
       highlights: [
@@ -134,7 +134,7 @@ export default function Features() {
       id: 2,
       title: t("items.qibla.title"),
       description: t("items.qibla.description"),
-      image: getLocalizedImagePath(locale, "2.png"),
+      image: getLocalizedImagePath(locale, "in-app-image-3.png"),
       icon: FaCompass,
       color: "from-gradient-blue-from to-gradient-blue-to",
       highlights: [
@@ -148,7 +148,7 @@ export default function Features() {
       id: 3,
       title: t("items.quran.title"),
       description: t("items.quran.description"),
-      image: getLocalizedImagePath(locale, "3.png"),
+      image: getLocalizedImagePath(locale, "in-app-image-4.png"),
       icon: FaBook,
       color: "from-gradient-purple-from to-gradient-purple-to",
       highlights: [
@@ -162,7 +162,7 @@ export default function Features() {
       id: 4,
       title: t("items.tracker.title"),
       description: t("items.tracker.description"),
-      image: getLocalizedImagePath(locale, "4.png"),
+      image: getLocalizedImagePath(locale, "in-app-image-5.png"),
       icon: FaChartBar,
       color: "from-gradient-orange-from to-gradient-orange-to",
       highlights: [
@@ -176,7 +176,7 @@ export default function Features() {
       id: 5,
       title: t("items.share.title"),
       description: t("items.share.description"),
-      image: getLocalizedImagePath(locale, "5.png"),
+      image: getLocalizedImagePath(locale, "in-app-image-6.png"),
       icon: FaShareAlt,
       color: "from-gradient-indigo-from to-gradient-indigo-to",
       highlights: [

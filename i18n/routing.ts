@@ -15,7 +15,7 @@ export const routing = defineRouting({
     "fa", // Persian (IR)
     "hi", // Hindi (IN)
     "id", // Indonesian (ID)
-    "ku", // Kurdish
+    "ckb", // Kurdish
     "ml", // Malayalam (IN)
     "ms", // Malay (MY)
     "nl", // Dutch (NL)

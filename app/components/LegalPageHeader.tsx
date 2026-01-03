@@ -5,7 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 
 interface LegalPageHeaderProps {
   title: string;
-  namespace: "privacy" | "terms";
+  namespace: "privacy" | "terms" | "support";
 }
 
 export default async function LegalPageHeader({

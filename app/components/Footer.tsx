@@ -103,6 +103,14 @@ export default function Footer() {
             <ul className="space-y-3">
               <li>
                 <Link
+                  href="/support"
+                  className="text-neutral-400 hover:text-waqt-primary transition-colors"
+                >
+                  {t("quickLinks.support")}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/privacy"
                   className="text-neutral-400 hover:text-waqt-primary transition-colors"
                 >
