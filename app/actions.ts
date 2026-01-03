@@ -76,7 +76,7 @@ ${message}
 
     const res = await resend.emails.send({
       from: "noreply@ilkerbalcilar.com",
-      to: "ilkerbalcilartr@gmail.com",
+      to: "info@haccoo.dev",
       subject: "New Contact Form Submission",
       text: emailContent,
       replyTo: email,
