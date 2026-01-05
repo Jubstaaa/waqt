@@ -225,32 +225,32 @@
       "description": "Hel jawaabaha su'aalaha ugu caansan ee ku saabsan WAQT.",
       "items": {
         "0": {
-          "question": "App-ka WAQT ma bilaash baa?",
-          "answer": "Haa, WAQT waa bilaash oo dhan. Waxaad soo dejisan kartaa oo adeegsan kartaa app-ka iyada oo aan wax kharash ah lahayn. Waxaa la taageerayaa waxaan laakiin dhammaan sifooyinka ugu muhiimsan waa bilaash in la adeegsado."
+          "question": "Maxay waqtiyada salaaddu uga duwan yihiin masaajidka xaafaddayda?",
+          "answer": "Waqtiyada salaaddu waxay ku xiran yihiin habka xisaabinta iyo go'aamada fiqhiga (Madhab). Waxaad ka beddeli kartaa qaybta 'Settings' si aad u waafajiso nidaamka masaajidkaaga (tusaale, ISNA, MWL, ama Diyanet)."
         },
         "1": {
-          "question": "Waa maxay banaanka ay ku jiraan?",
-          "answer": "WAQT hadda wuxuu ku jiraa banaanka iOS iyo Android. Waxaan dhowaan ku daraynaa taageero banaannada kale."
+          "question": "Sideen u shidaa ama u damiyaa ogeysiisyada Aadaanka?",
+          "answer": "Tag qaybta 'Notifications'. Waxaad u habeyn kartaa ogeysiisyada salaad kasta, adigoo dooranaya Aadaan buuxa, dhawaaq gaaban, ama aamusnaan."
         },
         "2": {
-          "question": "Sidee loo xisaabiyaa waqtiga salaadda?",
-          "answer": "WAQT wuxuu xisaabiyaa waqtiga salaadda adoo adeegsanaya 21 hab oo kala duwan oo xisaabinta. Hababkani waxaa loo hagaajiyay madaris kala duwan oo fikradda islaamiga ah iyo gobollada. Waxaad dooran kartaa habka ugu haboon ee app-ka gudahiisa."
+          "question": "Maxay app-ku ugu baahan tahay goobtayda (Location)?",
+          "answer": "Goobtaada saxda ah waxaa loo baahan yahay si loo xisaabiyo waqtiyada salaadda ee saxda ah iyadoo lagu saleynayo booska qorraxda iyo in la go'aamiyo jihada Qiblada ee saxda ah."
         },
         "3": {
-          "question": "Sidee aan u heli karaa jihada Qibla?",
-          "answer": "Waxaad si fudud u heli kartaa jihada Qibla adoo adeegsanaya sifada kombaska horumarsan ee WAQT. App-ku wuxuu adeegsadaa GPS iyo kombaska birta ah si uu u muujiyo jihada uu Makka u jiro."
+          "question": "Kombaska Qibladu wuxuu u muuqdaa mid aan sax ahayn. Maxaan sameeyaa?",
+          "answer": "Fadlan hubi in GPS-kaagu shidanyahay oo aysan jirin wax faragelin birlab ah (magnetic) oo u dhow aaladdaada. Hagaaji kombaska adigoo taleefankaaga u dhaqaajinaya qaabka lambarka '8'."
         },
         "4": {
-          "question": "Ma shaqeynaa offline?",
-          "answer": "Haa, inta badan sifooyinka WAQT waxay u shaqeyaan offline. Waqtiga salaadda, jihada Qibla, akhriska Quraanka, iyo sifooyinka kale ee ugu muhiimsan waxaa la isticmaali karaa iyada oo aan xidhiidh internet ah lahayn."
+          "question": "Ma beddeli karaa taariikhda Hijriga gacantayda?",
+          "answer": "Haa. Maadaama kalandarka Hijrigu ku xiran yahay aragtida dayaxa, waxaa dhici kara farqi 1-2 maalmood ah. Waxaad gacanta ku hagaajin kartaa taariikhda qaybta 'Settings'."
         },
         "5": {
-          "question": "Waa maxay luuqadaha ay taageerayso?",
-          "answer": "WAQT hadda wuxuu taageerayaa 28 luuqadood oo kala duwan. Waxaad dooran kartaa luuqadaada aad doorbidayso ka settings-ka app-ka."
+          "question": "App-ku ma shaqeeyaa internet la'aan?",
+          "answer": "Haa. Markaad furto app-ka oo uu soo dejiyo jadwalka bisha, waxaad arki kartaa waqtiyada salaadda adigoon lahayn internet."
         },
         "6": {
-          "question": "Sidee aan u beddeli karaa luuqada app-ka?",
-          "answer": "App-ku si toos ah ayuu u ogaadaa luuqada nidaamkaaga. Si kastaba ha ahaatee, waxaad gacantaada ku dooran kartaa luuqadaada aad doorbidayso ka menu-ka 'Settings > General'."
+          "question": "Sideen u beddeli karaa luuqadda app-ka?",
+          "answer": "App-ku wuxuu si toos ah u ogaadaa luuqadda taleefankaaga. Si kastaba ha ahaatee, waxaad gacanta ku dooran kartaa luuqadda aad doorbidayso qaybta 'Settings > General'."
         }
       }
     },
@@ -282,4 +282,5 @@
     }
   }
 }
+
 

@@ -225,32 +225,32 @@
       "description": "Nemo amsoshi ga tambayoyin da ake yawan yi game da WAQT.",
       "items": {
         "0": {
-          "question": "App na WAQT kyauta ne?",
-          "answer": "Ee, WAQT gaba ɗaya kyauta ne. Zaka iya zazzagewa da amfani da app ba tare da kowane farashi ba. Ana tallafawa shi da tallace-tallace amma duk manyan fasali suna kyauta don amfani."
+          "question": "Me yasa lokutan sallah suka bambanta da na masallacin unguwarmu?",
+          "answer": "Lokutan sallah sun dogara ne da hanyar lissafi da mazhabobi (Madhab). Kuna iya canza waɗannan a cikin menu na 'Settings' don dacewa da tsarin masallacin yankinku (misali, ISNA, MWL, ko Diyanet)."
         },
         "1": {
-          "question": "A kan wane dandamali yake samuwa?",
-          "answer": "WAQT yana samuwa a halin yanzu akan dandamali na iOS da Android. Za mu ƙara tallafi don ƙarin dandamali nan ba da jimawa ba."
+          "question": "Ta yaya zan kunna ko kashe sanarwar Kiran Sallah (Adhan)?",
+          "answer": "Je zuwa sashin 'Notifications'. Kuna iya tsara faɗakarwa ga kowane lokacin sallah, ta zaɓar cikakken Kiran Sallah, gajeren sauti, ko yanayin shiru."
         },
         "2": {
-          "question": "Yaya ake lissafin lokutan salla?",
-          "answer": "WAQT yana lissafin lokutan salla ta amfani da hanyoyin lissafi 21 daban-daban. Waɗannan hanyoyin an inganta su don makarantun tunani na musulunci daban-daban da yankuna. Zaka iya zaɓar hanyar da ta fi dacewa da kai a cikin app."
+          "question": "Me yasa manhajar ke buƙatar sanin wurina (Location)?",
+          "answer": "Ana buƙatar ainihin wurin da kuke don lissafin daidaitattun lokutan sallah dangane da matsayin rana da kuma don nuna daidaiwar alƙibla (Qibla) a yankinku."
         },
         "3": {
-          "question": "Yaya zan iya nemo shugaban Qibla?",
-          "answer": "Zaka iya nemo shugaban Qibla cikin sauƙi ta amfani da fasalin kompas na ci gaba na WAQT. App yana amfani da GPS da kompas na maganadisu don nuna shugaban zuwa Makka."
+          "question": "Kamfas ɗin Alƙibla kamar ba ya aiki daidai. Me ya kamata in yi?",
+          "answer": "Da fatan za a tabbatar GPS ɗinku a kunna yake kuma babu wani abin da ke kawo cikas ga maganadisu kusa da wayarku. Daidaita kamfas ɗin ta hanyar motsa wayarku a siffar lamba '8'."
         },
         "4": {
-          "question": "Yana aiki ba tare da intanet ba?",
-          "answer": "Ee, yawancin fasali na WAQT suna aiki ba tare da intanet ba. Lokutan salla, shugaban Qibla, karatun Alkur'ani, da sauran manyan fasali za a iya amfani da su ba tare da haɗin intanet ba."
+          "question": "Zan iya daidaita kwanan watan Hijira da hannu?",
+          "answer": "Eh. Tunda kalandar Hijira ta dogara ne da ganin wata, ana iya samun bambancin kwana 1-2. Kuna iya daidaita kwanan watan da hannu a cikin menu na 'Settings'."
         },
         "5": {
-          "question": "Wane harsuna yake tallafawa?",
-          "answer": "WAQT yana tallafawa harsuna 28 daban-daban a halin yanzu. Zaka iya zaɓar harshen da kake so daga saitunan app."
+          "question": "Shin manhajar tana aiki ba tare da intanet ba?",
+          "answer": "Eh. Da zarar kun buɗe manhajar kuma ta sauke jadawalin watan, kuna iya duba lokutan sallah ba tare da haɗin intanet ba."
         },
         "6": {
-          "question": "Yaya zan iya canza harshen app?",
-          "answer": "App yana gano harshen tsarin ku kai tsaye. Duk da haka, zaka iya zaɓar harshen da kake so da hannu daga menu na 'Saituna > Gabaɗaya'."
+          "question": "Ta yaya zan canza yaren manhajar?",
+          "answer": "Manhajar tana gano yaren wayarku ta atomatik. Koyaya, kuna iya zaɓar yaren da kuke so da hannu daga menu na 'Settings > General'."
         }
       }
     },
@@ -282,4 +282,5 @@
     }
   }
 }
+
 

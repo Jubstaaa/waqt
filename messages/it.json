@@ -225,32 +225,32 @@
       "description": "Trova risposte alle domande più comuni su WAQT.",
       "items": {
         "0": {
-          "question": "L'app WAQT è gratuita?",
-          "answer": "Sì, WAQT è completamente gratuito. Puoi scaricare e utilizzare l'app senza alcun costo. È supportata da pubblicità ma tutte le funzionalità principali sono gratuite."
+          "question": "Perché gli orari di preghiera sono diversi da quelli della mia moschea locale?",
+          "answer": "Gli orari di preghiera dipendono dal metodo di calcolo e dalle impostazioni giuridiche (Madhab). Puoi modificarli nel menu 'Impostazioni' per adattarli alla convenzione della tua moschea locale (es. ISNA, MWL o Diyanet)."
         },
         "1": {
-          "question": "Su quali piattaforme è disponibile?",
-          "answer": "WAQT è attualmente disponibile su piattaforme iOS e Android. Aggiungeremo presto il supporto per altre piattaforme."
+          "question": "Come posso abilitare o disabilitare le notifiche dell'Adhan?",
+          "answer": "Vai alla sezione 'Notifiche'. Puoi personalizzare gli avvisi per ogni orario di preghiera, scegliendo tra Adhan completo, un semplice segnale acustico o la modalità silenziosa."
         },
         "2": {
-          "question": "Come vengono calcolati gli orari di preghiera?",
-          "answer": "WAQT calcola gli orari di preghiera utilizzando 21 diversi metodi di calcolo. Questi metodi sono ottimizzati per diverse scuole di pensiero islamiche e regioni geografiche. Puoi selezionare il metodo che meglio si adatta a te nell'app."
+          "question": "Perché l'app ha bisogno della mia posizione?",
+          "answer": "La tua posizione precisa è necessaria per calcolare orari di preghiera accurati basati sulla posizione del sole e per determinare la corretta direzione della Qibla per la tua zona."
         },
         "3": {
-          "question": "Come posso trovare la direzione Qibla?",
-          "answer": "Puoi facilmente trovare la direzione Qibla utilizzando la funzione bussola avanzata di WAQT. L'app utilizza GPS e bussola magnetica per mostrare la direzione verso la Mecca."
+          "question": "La bussola Qibla sembra imprecisa. Cosa devo fare?",
+          "answer": "Assicurati che il GPS sia attivo e che non ci siano interferenze magnetiche vicino al tuo dispositivo. Calibra la bussola muovendo il telefono con un movimento a forma di '8'."
         },
         "4": {
-          "question": "Funziona offline?",
-          "answer": "Sì, la maggior parte delle funzionalità di WAQT funziona offline. Orari di preghiera, direzione Qibla, lettura del Corano e altre funzionalità principali possono essere utilizzate senza una connessione internet."
+          "question": "Posso regolare manualmente la data Hijri?",
+          "answer": "Sì. Poiché il calendario Hijri si basa sull'avvistamento della luna, potrebbe esserci una differenza di 1-2 giorni. Puoi regolare manualmente l'offset della data nel menu 'Impostazioni'."
         },
         "5": {
-          "question": "Quali lingue supporta?",
-          "answer": "WAQT supporta attualmente 28 lingue diverse. Puoi selezionare la tua lingua preferita dalle impostazioni dell'app."
+          "question": "L'app funziona offline?",
+          "answer": "Sì. Una volta aperta l'app e scaricato il programma mensile, puoi visualizzare gli orari di preghiera senza una connessione internet."
         },
         "6": {
           "question": "Come posso cambiare la lingua dell'app?",
-          "answer": "L'app rileva automaticamente la lingua del tuo sistema. Tuttavia, puoi selezionare manualmente la tua lingua preferita dal menu 'Impostazioni > Generale'."
+          "answer": "L'app rileva automaticamente la lingua del sistema. Tuttavia, puoi selezionare manualmente la lingua preferita dal menu 'Impostazioni > Generali'."
         }
       }
     },
@@ -282,3 +282,4 @@
     }
   }
 }
+
