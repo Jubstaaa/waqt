@@ -38,7 +38,7 @@
     "imageAlt": "Aplikasi Waktu Sholat WAQT",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Bahasa"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Segera Hadir",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Bahasa yang Didukung"
       },
       "free": {

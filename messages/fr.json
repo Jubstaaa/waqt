@@ -38,7 +38,7 @@
     "imageAlt": "Application WAQT des Heures de Prière",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Langues"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Bientôt Disponible",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Langues Supportées"
       },
       "free": {

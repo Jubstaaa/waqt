@@ -38,7 +38,7 @@
     "imageAlt": "WAQT Aplikacija za Vrijeme Namaza",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Jezici"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Uskoro",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Podržani Jezici"
       },
       "free": {

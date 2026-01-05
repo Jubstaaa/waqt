@@ -38,7 +38,7 @@
     "imageAlt": "Приложение WAQT Времени Намаза",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Языки"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Скоро",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Поддерживаемые Языки"
       },
       "free": {

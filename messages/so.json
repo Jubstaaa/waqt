@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "WAQT - App-ka Waqtiga Salaadda iyo Hanuunka Islaamiga",
+    "description": "Maamul waqtiga salaaddadaada adoo adeegsanaya Waqt. Waqtiga salaadda saxda ah, jihada Qibla, Tasbih dijital ah, Quraanka oo dhamaystiran, iyo waxyaabo kale. Waa la heli doonaa dhowaan iOS iyo Android.",
+    "keywords": [
+      "waqtiga salaadda",
+      "salah",
+      "namaz",
+      "qibla",
+      "app islaami ah",
+      "app muslim ah",
+      "quraan",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "taariikhda hijri"
+    ],
+    "openGraph": {
+      "title": "WAQT - Waqtiga Salaadda iyo Hanuunka Islaamiga",
+      "description": "Saaxiibkaaga aamin ah ee waqtiga salaadda saxda ah, jihada Qibla, iyo hanuunka islaamiga.",
+      "type": "website",
+      "locale": "so_SO"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Waqtiga Salaadda iyo Hanuunka Islaamiga",
+      "description": "Maamul waqtiga salaaddadaada adoo adeegsanaya Waqt. Waa la heli doonaa dhowaan iOS iyo Android."
+    }
+  },
+  "hero": {
+    "badge": "Saaxiibkaaga Salaadda ee Aamin ah",
+    "title": {
+      "part1": "Marna Ma",
+      "highlight": "Salaadda",
+      "part2": "Dhumin"
+    },
+    "description": "Waqtiga salaadda saxda ah, jihada Qibla, iyo hanuunka islaamiga oo dhammaan ku jira app qurux badan oo bilaash ah.",
+    "imageAlt": "App-ka Waqtiga Salaadda ee WAQT",
+    "stats": {
+      "languages": {
+        "value": "28",
+        "label": "Luuqadaha"
+      },
+      "methods": {
+        "value": "21",
+        "label": "Hababka"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Bilaash"
+      }
+    }
+  },
+  "features": {
+    "title": "Wax Kasta Oo Aad U Baahan Tahay",
+    "description": "Saaxiib islaami ah oo buuxa oo loo sameeyay muslimiinta casriga ah",
+    "items": {
+      "prayerTimes": {
+        "title": "Waqtiga Salaadda iyo Taariikhda",
+        "description": "Hel waqtiga salaadda saxda ah adoo adeegsanaya miisaamayaasha waaqiga iyo muuqaalka taariikhda oo buuxa. Raadso taariikhaha Gregorian iyo Hijri adoo adeegsanaya jadwalka salaadda ee la isku daray.",
+        "highlights": [
+          "Waaqiga miisaamayaasha",
+          "21 hab oo xisaabinta",
+          "Muuqaalka taariikhda labaad",
+          "Waqtiga goobta ku salaysan"
+        ]
+      },
+      "qibla": {
+        "title": "Helitaanka Qibla iyo Waxyaabo Kale",
+        "description": "Hel jihada uu Makka u jiro si degdeg ah adoo adeegsanaya kombaskaaga horumarsan. Ka hel waqtiga salaadda, raadinta salaadaha la dhacay, iyo dhammaan sifooyinka meel keliya.",
+        "highlights": [
+          "Kombaska waaqiga",
+          "Fogaanta uu Makka u jiro",
+          "Dashboard-ka waqtiga salaadda",
+          "Raadinta salaadaha la dhacay"
+        ]
+      },
+      "quran": {
+        "title": "Quraanka Oo Dhamaystiran",
+        "description": "Akhri Quraanka Quduuska ah adoo adeegsanaya qoraalka quruxda badan, turjumaadaha, iyo calaamadaha aayadaha. U soco si fudud Juz iyo Suuraadka.",
+        "highlights": [
+          "Qoraalka Quraanka oo dhamaystiran",
+          "Calaamadaha aayadaha",
+          "Socodka Juz",
+          "Naqshadeynta quruxda badan"
+        ]
+      },
+      "tracker": {
+        "title": "Raadinta Salaadda",
+        "description": "Raadi salaadahaaga la dhacay (Qada) adoo adeegsanaya interface fudud. Raadi salaadaha Fajr, Dhuhr, Asr, Maghrib, Isha, iyo Witr.",
+        "highlights": [
+          "Dhammaan noocyada salaadda",
+          "Kordhinta/hoosaadka fudud",
+          "Raadinta muuqaalka",
+          "Si joogto ah u joog"
+        ]
+      },
+      "share": {
+        "title": "Wadaag iyo Hanuunin",
+        "description": "Abuur sheekooyin iyo dhacdooyin islaami ah oo qurux badan adoo adeegsanaya aayadaha Quraanka. Wadaag diintaada adoo adeegsanaya gadaal u dhaqan iyo naqshadeynta la beddeli karo.",
+        "highlights": [
+          "Abuuraha sheekada",
+          "Aayadaha Quraanka",
+          "Gadaal u dhaqan qurux badan",
+          "Wadaag fudud"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Waxaana Jira",
+    "titleHighlight": "Waxyaabo Kale",
+    "description": "Saaxiib islaami ah oo buuxa oo sifooyin uu ku jiro si loo taageero safarkaaga ruuxa",
+    "items": {
+      "quran": {
+        "title": "Quraanka Oo Dhamaystiran",
+        "description": "Akhri adoo adeegsanaya turjumaad, calaamad buug, iyo mawduucyo badan"
+      },
+      "calendar": {
+        "title": "Taariikhda Hijri",
+        "description": "Raadi taariikhaha islaamiga ah iyo dhacdooyinka gaarka ah"
+      },
+      "mosques": {
+        "title": "Masaajidyada Dhaw",
+        "description": "Raadi masaajidyada iyo meelaha xalaal ah ee agagaarkaaga"
+      },
+      "notifications": {
+        "title": "Ogeysiisyada Xikmadda Leh",
+        "description": "5 cod dheeri ah oo Adhan ah oo leh digtoonaad gaar ah"
+      },
+      "tracker": {
+        "title": "Raadinta Salaadda",
+        "description": "Raadi salaadaha la dhacay (Qada) oo si joogto ah u joog"
+      },
+      "ramadan": {
+        "title": "Habka Ramadaan",
+        "description": "Sifooyin gaar ah oo loogu talagalay bisha barakaysan"
+      }
+    }
+  },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Soo Deji ka"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Ka Hel"
+    }
+  },
+  "cta": {
+    "title": "Diyaar Ma U Tahay Inaad Bilowdo Safarkaaga?",
+    "description": "Ku biir kunno badan oo muslim ah oo WAQT u kalsoonahay salaadaha maalintooda iyo koritaanka ruuxa. Waa la heli doonaa dhowaan iOS iyo Android.",
+    "comingSoon": "Waa la imanayaa dhowaan",
+    "stats": {
+      "languages": {
+        "value": "28",
+        "label": "Luuqadaha La Taageeray"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Bilaash In La Adeegsado"
+      },
+      "offline": {
+        "value": "Offline",
+        "label": "Waxay U Shaqeysaa Meel Kasta"
+      },
+      "noAds": {
+        "value": "Ma Jiro Waxaan",
+        "label": "Khibrad Nadiif ah"
+      }
+    }
+  },
+  "footer": {
+    "description": "Saaxiibkaaga aamin ah ee waqtiga salaadda saxda ah, jihada Qibla, iyo hanuunka islaamiga. Bilaash, qurux badan, oo loo sameeyay muslimiinta casriga ah.",
+    "quickLinks": {
+      "title": "Xiriiriyaha Degdega ah",
+      "support": "Taageero",
+      "privacy": "Siyaasadda Qarsoodiga",
+      "terms": "Shuruudaha iyo Xuduudaha"
+    },
+    "newsletter": {
+      "title": "Si Cusub U Joog",
+      "description": "Ogeysiis hel marka WAQT uu banaankaaga ku soo baxo",
+      "placeholder": "your@email.com",
+      "submit": "I Ogeysii",
+      "subscribing": "Waa la diiwaan gelinayaa...",
+      "successMessage": "Si guul leh ayaa loo diiwaan geliyay! 🎉",
+      "errorMessage": "Wax qalad ah ayaa dhacay"
+    },
+    "copyright": "© {year} WAQT. Waxaa la sameeyay ❤️"
+  },
+  "actions": {
+    "emailRequired": "Email ayaa loo baahan yahay",
+    "nameRequired": "Magaca ayaa loo baahan yahay",
+    "messageRequired": "Fariinta ayaa loo baahan yahay",
+    "somethingWrong": "Wax qalad ah ayaa dhacay",
+    "connectionError": "Qalad xidhiidh ayaa dhacay"
+  },
+  "privacy": {
+    "title": "Siyaasadda Qarsoodiga",
+    "backToHome": "Ku Noqo Guri",
+    "metadata": {
+      "title": "Siyaasadda Qarsoodiga - WAQT",
+      "description": "Akhri Siyaasadda Qarsoodiga ee app-ka WAQT. Baro sida aan u soo ururino, u isticmaalno, oo u ilaalino macluumaadkaaga shakhsiyeed iyo xogta goobta."
+    }
+  },
+  "terms": {
+    "title": "Shuruudaha iyo Xuduudaha",
+    "backToHome": "Ku Noqo Guri",
+    "metadata": {
+      "title": "Shuruudaha iyo Xuduudaha - WAQT",
+      "description": "Akhri Shuruudaha iyo Xuduudaha ee app-ka WAQT. Baro ku saabsan hantida maskaxda, beddelada adeegga, amniga xogta, iyo mas'uuliyada isticmaalaha."
+    }
+  },
+  "support": {
+    "title": "Taageero",
+    "backToHome": "Ku Noqo Guri",
+    "metadata": {
+      "title": "Taageero - WAQT",
+      "description": "Su'aalaha inta badan la isweydiiyo iyo taageero ee app-ka WAQT. Nala soo xidhiidh su'aal kasta."
+    },
+    "faq": {
+      "title": "Su'aalaha Inta Badan La Isweydiiyo",
+      "description": "Hel jawaabaha su'aalaha ugu caansan ee ku saabsan WAQT.",
+      "items": {
+        "0": {
+          "question": "App-ka WAQT ma bilaash baa?",
+          "answer": "Haa, WAQT waa bilaash oo dhan. Waxaad soo dejisan kartaa oo adeegsan kartaa app-ka iyada oo aan wax kharash ah lahayn. Waxaa la taageerayaa waxaan laakiin dhammaan sifooyinka ugu muhiimsan waa bilaash in la adeegsado."
+        },
+        "1": {
+          "question": "Waa maxay banaanka ay ku jiraan?",
+          "answer": "WAQT hadda wuxuu ku jiraa banaanka iOS iyo Android. Waxaan dhowaan ku daraynaa taageero banaannada kale."
+        },
+        "2": {
+          "question": "Sidee loo xisaabiyaa waqtiga salaadda?",
+          "answer": "WAQT wuxuu xisaabiyaa waqtiga salaadda adoo adeegsanaya 21 hab oo kala duwan oo xisaabinta. Hababkani waxaa loo hagaajiyay madaris kala duwan oo fikradda islaamiga ah iyo gobollada. Waxaad dooran kartaa habka ugu haboon ee app-ka gudahiisa."
+        },
+        "3": {
+          "question": "Sidee aan u heli karaa jihada Qibla?",
+          "answer": "Waxaad si fudud u heli kartaa jihada Qibla adoo adeegsanaya sifada kombaska horumarsan ee WAQT. App-ku wuxuu adeegsadaa GPS iyo kombaska birta ah si uu u muujiyo jihada uu Makka u jiro."
+        },
+        "4": {
+          "question": "Ma shaqeynaa offline?",
+          "answer": "Haa, inta badan sifooyinka WAQT waxay u shaqeyaan offline. Waqtiga salaadda, jihada Qibla, akhriska Quraanka, iyo sifooyinka kale ee ugu muhiimsan waxaa la isticmaali karaa iyada oo aan xidhiidh internet ah lahayn."
+        },
+        "5": {
+          "question": "Waa maxay luuqadaha ay taageerayso?",
+          "answer": "WAQT hadda wuxuu taageerayaa 28 luuqadood oo kala duwan. Waxaad dooran kartaa luuqadaada aad doorbidayso ka settings-ka app-ka."
+        },
+        "6": {
+          "question": "Sidee aan u beddeli karaa luuqada app-ka?",
+          "answer": "App-ku si toos ah ayuu u ogaadaa luuqada nidaamkaaga. Si kastaba ha ahaatee, waxaad gacantaada ku dooran kartaa luuqadaada aad doorbidayso ka menu-ka 'Settings > General'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Nala Soo Xidhiidh",
+      "description": "Ha ka cabbi su'aal, talo, ama jawaab celin. Waxaan ku faraxsanahay inaan kaa caawino.",
+      "form": {
+        "name": {
+          "label": "Magaca",
+          "placeholder": "Magacaaga"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Mawduuca",
+          "placeholder": "Mawduuca fariintaada (ikhtiyaari ah)"
+        },
+        "message": {
+          "label": "Fariin",
+          "placeholder": "Halkan ku qor fariintaada..."
+        },
+        "submit": "Dir",
+        "submitting": "Waa la dirinayaa..."
+      },
+      "successMessage": "Fariintaada si guul leh ayaa loo diray! Waxaan dhowaan kuu soo celin doonaa. 🎉",
+      "errorMessage": "Wax qalad ah ayaa dhacay. Fadlan mar kale isku day."
+    }
+  }
+}
+

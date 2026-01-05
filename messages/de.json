@@ -38,7 +38,7 @@
     "imageAlt": "WAQT Gebetszeiten App",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Sprachen"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Demnächst",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Unterstützte Sprachen"
       },
       "free": {

@@ -38,7 +38,7 @@
     "imageAlt": "ئەپلیکەیشنی کاتی نوێژ WAQT",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "زمان"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "بەزووی دێت",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "زمانی پشتگیریکراو"
       },
       "free": {

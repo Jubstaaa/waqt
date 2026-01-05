@@ -38,7 +38,7 @@
     "imageAlt": "اپلیکیشن اوقات نماز WAQT",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "زبان"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "به زودی",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "زبان‌های پشتیبانی شده"
       },
       "free": {

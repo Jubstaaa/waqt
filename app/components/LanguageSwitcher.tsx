@@ -31,6 +31,10 @@ const languages = [
   { code: "tr", name: "Türkçe" },
   { code: "ur", name: "اردو" },
   { code: "uz", name: "Oʻzbek" },
+  { code: "it", name: "Italiano" },
+  { code: "am", name: "አማርኛ" },
+  { code: "ha", name: "Hausa" },
+  { code: "so", name: "Soomaali" },
 ];
 
 export default function LanguageSwitcher() {

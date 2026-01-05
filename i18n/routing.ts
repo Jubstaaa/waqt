@@ -27,6 +27,10 @@ export const routing = defineRouting({
     "tr", // Turkish (TR) - default
     "ur", // Urdu (PK)
     "uz", // Uzbek (UZ)
+    "it", // Italian (IT)
+    "am", // Amharic (ET)
+    "ha", // Hausa (NG)
+    "so", // Somali (SO)
   ],
 
   // Used when no locale matches

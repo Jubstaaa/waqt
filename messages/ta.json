@@ -38,7 +38,7 @@
     "imageAlt": "WAQT தொழுகை நேரம் பயன்பாடு",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "மொழிகள்"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "விரைவில் வருகிறது",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "ஆதரிக்கப்படும் மொழிகள்"
       },
       "free": {

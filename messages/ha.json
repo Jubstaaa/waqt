@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "WAQT - App na Lokutan Salla da Jagorar Musulunci",
+    "description": "Sarrafa lokutan sallarku tare da Waqt. Madaidaicin lokutan salla, shugaban Qibla, Tasbih na dijital, cikakken Alkur'ani, da ƙari. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
+    "keywords": [
+      "lokutan salla",
+      "salah",
+      "namaz",
+      "qibla",
+      "app na musulunci",
+      "app na musulmi",
+      "kur'ani",
+      "adhan",
+      "tasbih",
+      "dhikr",
+      "kalandar hijri"
+    ],
+    "openGraph": {
+      "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
+      "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci.",
+      "type": "website",
+      "locale": "ha_NG"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
+      "description": "Sarrafa lokutan sallarku tare da Waqt. Ana samuwa nan ba da jimawa ba akan iOS da Android."
+    }
+  },
+  "hero": {
+    "badge": "Abokin Sallarku na Aminci",
+    "title": {
+      "part1": "Kada Ka Rasa",
+      "highlight": "Salla",
+      "part2": "Kuma"
+    },
+    "description": "Madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci duk a cikin kyakkyawan app na kyauta.",
+    "imageAlt": "App na Lokutan Salla na WAQT",
+    "stats": {
+      "languages": {
+        "value": "28",
+        "label": "Harsuna"
+      },
+      "methods": {
+        "value": "21",
+        "label": "Hanyoyi"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Kyauta"
+      }
+    }
+  },
+  "features": {
+    "title": "Duk Abin da Kuke Bukuwa",
+    "description": "Abokin musulunci mai cikakke wanda aka tsara don musulmai na zamani",
+    "items": {
+      "prayerTimes": {
+        "title": "Lokutan Salla da Kalandar",
+        "description": "Samu madaidaicin lokutan salla tare da masu ƙididdigar lokaci da cikakkiyar kalandar. Bi diddigin kwanakin Gregorian da Hijri tare da jadawalin salla.",
+        "highlights": [
+          "Ƙididdigar lokaci na ainihi",
+          "Hanyoyin lissafi 21",
+          "Duban kalandar biyu",
+          "Lokutan da suka dogara da wuri"
+        ]
+      },
+      "qibla": {
+        "title": "Mai Nemo Qibla da ƙari",
+        "description": "Nemo shugaban zuwa Makka nan take tare da kompas ɗinmu na ci gaba. Samu lokutan salla, mai diddigin sallolin da suka ɓace, da duk fasali a wuri ɗaya.",
+        "highlights": [
+          "Kompas na ainihi",
+          "Nisa zuwa Makka",
+          "Dashboard na lokutan salla",
+          "Mai diddigin sallolin da suka ɓace"
+        ]
+      },
+      "quran": {
+        "title": "Cikakken Alkur'ani",
+        "description": "Karanta Alkur'ani Mai Tsarki tare da kyakkyawan rubutu, fassarori, da alamomin aya. Yi tafiya cikin sauƙi ta Juz da Surori.",
+        "highlights": [
+          "Cikakken rubutun Alkur'ani",
+          "Alamomin aya",
+          "Tafiya ta Juz",
+          "Kyakkyawan zane"
+        ]
+      },
+      "tracker": {
+        "title": "Mai Diddigin Salla",
+        "description": "Bi diddigin sallolinku da suka ɓace (Qada) tare da interface mai sauƙi. Bi diddigin sallolin Fajr, Dhuhr, Asr, Maghrib, Isha, da Witr.",
+        "highlights": [
+          "Duk nau'ikan salla",
+          "Ƙara/ragewa mai sauƙi",
+          "Diddigin gani",
+          "Kasance daidai"
+        ]
+      },
+      "share": {
+        "title": "Raba da Ƙarfafawa",
+        "description": "Ƙirƙiri labarai da rubutun musulunci masu kyau tare da ayoyin Alkur'ani. Raba imaninku tare da bangon baya da zane-zane masu daidaitawa.",
+        "highlights": [
+          "Mai ƙirƙirar labari",
+          "Ayoyin Alkur'ani",
+          "Bangon baya masu kyau",
+          "Raba mai sauƙi"
+        ]
+      }
+    }
+  },
+  "additionalFeatures": {
+    "titlePart1": "Kuma Akwai",
+    "titleHighlight": "Ƙari",
+    "description": "Abokin musulunci mai cikakke wanda ke da fasali don tallafawa tafiyarku ta ruhaniya",
+    "items": {
+      "quran": {
+        "title": "Cikakken Alkur'ani",
+        "description": "Karanta tare da fassara, alamar shafi, da jigogi da yawa"
+      },
+      "calendar": {
+        "title": "Kalandar Hijri",
+        "description": "Bi diddigin kwanakin musulunci da abubuwan musamman"
+      },
+      "mosques": {
+        "title": "Masallatai na Kusa",
+        "description": "Nemo masallatai da wuraren halal a kusa da ku"
+      },
+      "notifications": {
+        "title": "Sanarwa Mai Hikima",
+        "description": "Sautuna 5 na Adhan daban-daban tare da faɗakarwa na musamman"
+      },
+      "tracker": {
+        "title": "Mai Diddigin Salla",
+        "description": "Bi diddigin sallolin da suka ɓace (Qada) kuma kasance daidai"
+      },
+      "ramadan": {
+        "title": "Yanayin Ramadan",
+        "description": "Fasali na musamman don wata mai albarka"
+      }
+    }
+  },
+  "downloadButtons": {
+    "appStore": {
+      "label": "App Store",
+      "subLabel": "Zazzage daga"
+    },
+    "googlePlay": {
+      "label": "Google Play",
+      "subLabel": "Samu daga"
+    }
+  },
+  "cta": {
+    "title": "Shirye Kuke don Fara Tafiyarku?",
+    "description": "Haɗa da dubban musulmai waɗanda suka amince da WAQT don sallolinsu na yau da kullum da haɓakar ruhaniya. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
+    "comingSoon": "Ana zuwa nan ba da jimawa ba",
+    "stats": {
+      "languages": {
+        "value": "28",
+        "label": "Harsunan da Ake Taimakawa"
+      },
+      "free": {
+        "value": "100%",
+        "label": "Kyauta don Amfani"
+      },
+      "offline": {
+        "value": "Banda Intanet",
+        "label": "Yana Aiki Ko'ina"
+      },
+      "noAds": {
+        "value": "Babu Talla",
+        "label": "Kwarewa Mai Tsabta"
+      }
+    }
+  },
+  "footer": {
+    "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci. Kyauta, kyakkyawa, kuma an tsara don musulmai na zamani.",
+    "quickLinks": {
+      "title": "Hanyoyin Hanyoyi",
+      "support": "Taimako",
+      "privacy": "Manufar Sirri",
+      "terms": "Sharuɗɗa da Sharuɗɗa"
+    },
+    "newsletter": {
+      "title": "Kasance da Sabuntawa",
+      "description": "Samu sanarwa lokacin da WAQT ya fara a dandamalinku",
+      "placeholder": "your@email.com",
+      "submit": "Sanar da Ni",
+      "subscribing": "Ana yin rajista...",
+      "successMessage": "An yi rajista cikin nasara! 🎉",
+      "errorMessage": "Wani abu ya ɓace"
+    },
+    "copyright": "© {year} WAQT. An yi shi da ❤️ ta"
+  },
+  "actions": {
+    "emailRequired": "Ana buƙatar imel",
+    "nameRequired": "Ana buƙatar suna",
+    "messageRequired": "Ana buƙatar saƙo",
+    "somethingWrong": "Wani abu ya ɓace",
+    "connectionError": "An sami kuskuren haɗi"
+  },
+  "privacy": {
+    "title": "Manufar Sirri",
+    "backToHome": "Koma Gida",
+    "metadata": {
+      "title": "Manufar Sirri - WAQT",
+      "description": "Karanta Manufar Sirri don app na WAQT. Koyi yadda muke tattara, amfani, da kare bayanan ku na sirri da bayanan wuri."
+    }
+  },
+  "terms": {
+    "title": "Sharuɗɗa da Sharuɗɗa",
+    "backToHome": "Koma Gida",
+    "metadata": {
+      "title": "Sharuɗɗa da Sharuɗɗa - WAQT",
+      "description": "Karanta Sharuɗɗa da Sharuɗɗa don app na WAQT. Koyi game da dukiyar hankali, gyare-gyaren sabis, tsaron bayanai, da alhakin mai amfani."
+    }
+  },
+  "support": {
+    "title": "Taimako",
+    "backToHome": "Koma Gida",
+    "metadata": {
+      "title": "Taimako - WAQT",
+      "description": "Tambayoyin da ake yawan yi da taimako don app na WAQT. Tuntube mu don kowane tambaya."
+    },
+    "faq": {
+      "title": "Tambayoyin da Ake Yawan Yi",
+      "description": "Nemo amsoshi ga tambayoyin da ake yawan yi game da WAQT.",
+      "items": {
+        "0": {
+          "question": "App na WAQT kyauta ne?",
+          "answer": "Ee, WAQT gaba ɗaya kyauta ne. Zaka iya zazzagewa da amfani da app ba tare da kowane farashi ba. Ana tallafawa shi da tallace-tallace amma duk manyan fasali suna kyauta don amfani."
+        },
+        "1": {
+          "question": "A kan wane dandamali yake samuwa?",
+          "answer": "WAQT yana samuwa a halin yanzu akan dandamali na iOS da Android. Za mu ƙara tallafi don ƙarin dandamali nan ba da jimawa ba."
+        },
+        "2": {
+          "question": "Yaya ake lissafin lokutan salla?",
+          "answer": "WAQT yana lissafin lokutan salla ta amfani da hanyoyin lissafi 21 daban-daban. Waɗannan hanyoyin an inganta su don makarantun tunani na musulunci daban-daban da yankuna. Zaka iya zaɓar hanyar da ta fi dacewa da kai a cikin app."
+        },
+        "3": {
+          "question": "Yaya zan iya nemo shugaban Qibla?",
+          "answer": "Zaka iya nemo shugaban Qibla cikin sauƙi ta amfani da fasalin kompas na ci gaba na WAQT. App yana amfani da GPS da kompas na maganadisu don nuna shugaban zuwa Makka."
+        },
+        "4": {
+          "question": "Yana aiki ba tare da intanet ba?",
+          "answer": "Ee, yawancin fasali na WAQT suna aiki ba tare da intanet ba. Lokutan salla, shugaban Qibla, karatun Alkur'ani, da sauran manyan fasali za a iya amfani da su ba tare da haɗin intanet ba."
+        },
+        "5": {
+          "question": "Wane harsuna yake tallafawa?",
+          "answer": "WAQT yana tallafawa harsuna 28 daban-daban a halin yanzu. Zaka iya zaɓar harshen da kake so daga saitunan app."
+        },
+        "6": {
+          "question": "Yaya zan iya canza harshen app?",
+          "answer": "App yana gano harshen tsarin ku kai tsaye. Duk da haka, zaka iya zaɓar harshen da kake so da hannu daga menu na 'Saituna > Gabaɗaya'."
+        }
+      }
+    },
+    "contact": {
+      "title": "Tuntube Mu",
+      "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku.",
+      "form": {
+        "name": {
+          "label": "Suna",
+          "placeholder": "Sunanku"
+        },
+        "email": {
+          "label": "Imel",
+          "placeholder": "your@email.com"
+        },
+        "subject": {
+          "label": "Jigo",
+          "placeholder": "Jigon saƙonku (na zaɓi)"
+        },
+        "message": {
+          "label": "Saƙo",
+          "placeholder": "Rubuta saƙonku a nan..."
+        },
+        "submit": "Aika",
+        "submitting": "Ana aikawa..."
+      },
+      "successMessage": "An aika saƙonku cikin nasara! Za mu dawo muku da wuri-wuri. 🎉",
+      "errorMessage": "Wani abu ya ɓace. Don Allah sake gwadawa."
+    }
+  }
+}
+

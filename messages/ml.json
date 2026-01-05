@@ -38,7 +38,7 @@
     "imageAlt": "WAQT പ്രാർത്ഥന സമയങ്ങൾ ആപ്പ്",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "ഭാഷകൾ"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "ഉടൻ വരുന്നു",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "പിന്തുണയുള്ള ഭാഷകൾ"
       },
       "free": {

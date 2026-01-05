@@ -38,7 +38,7 @@
     "imageAlt": "Aplicativo WAQT de Horários de Oração",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Idiomas"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Em Breve",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Idiomas Suportados"
       },
       "free": {

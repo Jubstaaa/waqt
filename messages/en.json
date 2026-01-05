@@ -38,7 +38,7 @@
     "imageAlt": "WAQT Prayer Times App",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Languages"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Coming Soon",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Languages Supported"
       },
       "free": {
@@ -246,7 +246,7 @@
         },
         "5": {
           "question": "Which languages does it support?",
-          "answer": "WAQT currently supports 24 different languages. You can select your preferred language from the app settings."
+          "answer": "WAQT currently supports 28 different languages. You can select your preferred language from the app settings."
         },
         "6": {
           "question": "How can I change the app language?",

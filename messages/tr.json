@@ -38,7 +38,7 @@
     "imageAlt": "WAQT Namaz Vakitleri Uygulaması",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Dil"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "Yakında",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "Desteklenen Dil"
       },
       "free": {
@@ -246,7 +246,7 @@
         },
         "5": {
           "question": "Hangi dilleri destekliyor?",
-          "answer": "WAQT şu anda 24 farklı dili desteklemektedir. Uygulama içinde dil ayarlarından istediğiniz dili seçebilirsiniz."
+          "answer": "WAQT şu anda 28 farklı dili desteklemektedir. Uygulama içinde dil ayarlarından istediğiniz dili seçebilirsiniz."
         },
         "6": {
           "question": "Uygulama dilini nasıl değiştirebilirim?",

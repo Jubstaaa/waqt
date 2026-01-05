@@ -38,7 +38,7 @@
     "imageAlt": "WAQT 礼拜时间应用",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "语言"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "即将推出",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "支持的语言"
       },
       "free": {

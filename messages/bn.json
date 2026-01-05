@@ -38,7 +38,7 @@
     "imageAlt": "WAQT নামাজের সময় অ্যাপ",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "ভাষা"
       },
       "methods": {
@@ -154,7 +154,7 @@
     "comingSoon": "শীঘ্রই আসছে",
     "stats": {
       "languages": {
-        "value": "24",
+        "value": "28",
         "label": "সমর্থিত ভাষা"
       },
       "free": {
