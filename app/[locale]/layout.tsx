@@ -1,3 +1,4 @@
+import * as React from "react";
 import { NextIntlClientProvider } from "next-intl";
 import {
   getMessages,
@@ -73,7 +74,9 @@ export default async function LocaleLayout({ children, params }: Props) {
       <body className={`${nunito.variable} antialiased`}>
         <NextIntlClientProvider messages={messages}>
           {/* Language Switcher - Fixed Position */}
-          <LanguageSwitcher />
+          <React.Suspense fallback={null}>
+            <LanguageSwitcher />
+          </React.Suspense>
           {children}
           <Footer />
         </NextIntlClientProvider>
