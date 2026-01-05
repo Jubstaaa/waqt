@@ -21,9 +21,9 @@ export default async function PrivacyPage({
 
   const t = await getTranslations({ locale, namespace: "privacy" });
 
-  // Mobil app'ten açıldığında embedded=true parametresi gelecek
+  // Mobil app'ten açıldığında embedded parametresi gelecek (?embedded veya ?embedded=true)
   const resolvedSearchParams = await searchParams;
-  const isEmbedded = resolvedSearchParams.embedded === "true";
+  const isEmbedded = resolvedSearchParams.embedded !== undefined;
 
   return (
     <div className="min-h-screen bg-background">

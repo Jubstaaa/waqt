@@ -1,6 +1,8 @@
 "use client";
 
+import * as React from "react";
 import { useState, useTransition } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { FaEnvelope, FaTwitter, FaInstagram, FaFacebook } from "react-icons/fa";
@@ -8,6 +10,14 @@ import { useTranslations } from "next-intl";
 import { subscribeUser } from "@/app/actions";
 
 export default function Footer() {
+  const searchParams = useSearchParams();
+  const isEmbedded = searchParams.has("embedded");
+  
+  // Embedded modda Footer'ı gösterme
+  if (isEmbedded) {
+    return null;
+  }
+
   const currentYear = new Date().getFullYear();
   const [isPending, startTransition] = useTransition();
   const [message, setMessage] = useState<{

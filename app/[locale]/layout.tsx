@@ -78,7 +78,9 @@ export default async function LocaleLayout({ children, params }: Props) {
             <LanguageSwitcher />
           </React.Suspense>
           {children}
-          <Footer />
+          <React.Suspense fallback={null}>
+            <Footer />
+          </React.Suspense>
         </NextIntlClientProvider>
       </body>
     </html>
