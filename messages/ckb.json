@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "وەری بگرە لە"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "وەری بگرە لە",
+      "url": ""
     }
   },
   "cta": {

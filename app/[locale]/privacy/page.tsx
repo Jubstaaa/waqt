@@ -12,18 +12,30 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function PrivacyPage() {
+export default async function PrivacyPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ embedded?: string }>;
+}) {
   const locale = await getLocale();
 
   const t = await getTranslations({ locale, namespace: "privacy" });
 
+  // Mobil app'ten açıldığında ?embedded parametresi gelecek
+  const params = await searchParams;
+  const isEmbedded = params.embedded !== undefined;
+
   return (
     <div className="min-h-screen bg-background">
-      <LegalPageHeader title={t("title")} namespace="privacy" />
+      <LegalPageHeader
+        title={t("title")}
+        namespace="privacy"
+        showBackButton={!isEmbedded}
+      />
 
-      <div className="container mx-auto px-6 py-16">
+      <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
         <div className="max-w-4xl mx-auto">
-          <article className="prose prose-lg prose-gray max-w-none">
+          <article className="prose prose-sm md:prose-lg prose-gray max-w-none">
             <p>
               This privacy policy applies to the WAQT app (hereby referred to as
               &quot;Application&quot;) for mobile devices that was created by

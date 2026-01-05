@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "دریافت از"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "دریافت از",
+      "url": ""
     }
   },
   "cta": {

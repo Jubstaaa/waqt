@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Merr në"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Merr në",
+      "url": ""
     }
   },
   "cta": {

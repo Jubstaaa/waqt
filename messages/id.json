@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Dapatkan di"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Dapatkan di",
+      "url": ""
     }
   },
   "cta": {

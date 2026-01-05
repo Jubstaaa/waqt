@@ -145,6 +145,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "احصل عليه من"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "احصل عليه من",
+      "url": ""
     }
   },
   "cta": {

@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Preuzmi sa"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Preuzmi sa",
+      "url": ""
     }
   },
   "cta": {

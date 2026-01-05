@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "在 Google Play 上获取"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "在 AppGallery 上获取",
+      "url": ""
     }
   },
   "cta": {

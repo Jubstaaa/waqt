@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "ከዚህ ያግኙ"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "ከዚህ ያግኙ",
+      "url": ""
     }
   },
   "cta": {

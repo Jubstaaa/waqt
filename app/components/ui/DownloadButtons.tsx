@@ -1,7 +1,8 @@
 "use client";
 
+import * as React from "react";
 import { motion } from "framer-motion";
-import { SiAppstore, SiGoogleplay } from "react-icons/si";
+import { SiAppstore, SiGoogleplay, SiAppgallery } from "react-icons/si";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
@@ -30,22 +31,34 @@ export default function DownloadButtons({
   };
 
   const sizeStyles = {
-    medium: "px-8 py-4 text-lg",
+    medium: "px-6 py-4 text-lg",
     large: "px-10 py-5 text-xl",
   };
 
   const iconSize = size === "large" ? "w-7 h-7" : "w-6 h-6";
+
+  const handleClick = React.useCallback((url: string) => {
+    window.open(url, "_blank", "noopener,noreferrer");
+  }, []);
 
   const buttons = [
     {
       icon: SiAppstore,
       label: t("appStore.label"),
       subLabel: t("appStore.subLabel"),
+      url: "https://apps.apple.com/app/id6734567890?action=write-review",
     },
     {
       icon: SiGoogleplay,
       label: t("googlePlay.label"),
       subLabel: t("googlePlay.subLabel"),
+      url: "https://play.google.com/store/apps/details?id=com.haccoo.waqt",
+    },
+    {
+      icon: SiAppgallery,
+      label: t("huawei.label"),
+      subLabel: t("huawei.subLabel"),
+      url: t("huawei.url"),
     },
   ];
 
@@ -59,6 +72,7 @@ export default function DownloadButtons({
       {buttons.map((button, index) => (
         <motion.button
           key={index}
+          onClick={() => handleClick(button.url)}
           className={cn(baseStyles, variantStyles[variant], sizeStyles[size])}
           whileHover={{ scale: 1.05, y: variant === "white" ? -5 : -3 }}
           whileTap={{ scale: 0.95 }}

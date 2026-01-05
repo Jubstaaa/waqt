@@ -2,6 +2,7 @@
 
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
+import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { FaGlobe } from "react-icons/fa";
 import { useState } from "react";
@@ -41,9 +42,18 @@ export default function LanguageSwitcher() {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
+  const searchParams = useSearchParams();
   const [isOpen, setIsOpen] = useState(false);
 
+  // Embedded modda language selector'ı gizle
+  const isEmbedded = searchParams.has("embedded");
+
   const currentLanguage = languages.find((lang) => lang.code === locale);
+
+  // Embedded modda component'i render etme
+  if (isEmbedded) {
+    return null;
+  }
 
   // RTL languages
   const rtlLocales = ["ar", "fa", "ur", "ckb"];

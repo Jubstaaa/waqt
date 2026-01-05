@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "इसे प्राप्त करें"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "इसे प्राप्त करें",
+      "url": ""
     }
   },
   "cta": {

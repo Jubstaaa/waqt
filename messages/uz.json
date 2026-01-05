@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Oling"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Oling",
+      "url": ""
     }
   },
   "cta": {

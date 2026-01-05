@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Pata kwenye"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Pata kwenye",
+      "url": ""
     }
   },
   "cta": {

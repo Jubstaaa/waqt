@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Samu daga"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Samu daga",
+      "url": ""
     }
   },
   "cta": {

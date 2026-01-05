@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Ka Hel"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Ka Hel",
+      "url": ""
     }
   },
   "cta": {

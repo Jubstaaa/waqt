@@ -13,13 +13,24 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function SupportPage() {
+export default async function SupportPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ embedded?: string }>;
+}) {
   const locale = await getLocale();
   const t = await getTranslations({ locale, namespace: "support" });
 
+  const params = await searchParams;
+  const isEmbedded = params.embedded !== undefined;
+
   return (
     <div className="min-h-screen bg-background">
-      <LegalPageHeader title={t("title")} namespace="support" />
+      <LegalPageHeader
+        title={t("title")}
+        namespace="support"
+        showBackButton={!isEmbedded}
+      />
 
       <SupportContent />
     </div>

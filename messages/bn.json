@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "এটি পান"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "এটি পান",
+      "url": ""
     }
   },
   "cta": {

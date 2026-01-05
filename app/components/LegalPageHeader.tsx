@@ -6,28 +6,32 @@ import { getLocale, getTranslations } from "next-intl/server";
 interface LegalPageHeaderProps {
   title: string;
   namespace: "privacy" | "terms" | "support";
+  showBackButton?: boolean;
 }
 
 export default async function LegalPageHeader({
   title,
   namespace,
+  showBackButton = true,
 }: LegalPageHeaderProps) {
   const locale = await getLocale();
   const t = await getTranslations({ locale, namespace });
 
   return (
-    <div className="bg-background py-16">
-      <div className="container mx-auto px-6">
+    <div className="bg-background py-8 md:py-16">
+      <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-8 group"
-          >
-            <FaArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>{t("backToHome")}</span>
-          </Link>
-          <div className="flex items-center gap-4 mb-4">
-            <div className="w-20 h-20 bg-surface rounded-3xl flex items-center justify-center p-3 shadow-xl">
+          {showBackButton && (
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-6 md:mb-8 group"
+            >
+              <FaArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+              <span>{t("backToHome")}</span>
+            </Link>
+          )}
+          <div className="flex items-center gap-3 md:gap-4 mb-4">
+            <div className="w-12 h-12 md:w-16 md:h-16 lg:w-20 lg:h-20 bg-surface rounded-2xl md:rounded-3xl flex items-center justify-center p-2 md:p-3 shadow-xl">
               <Image
                 src="/logo.png"
                 alt="WAQT Logo"
@@ -36,7 +40,7 @@ export default async function LegalPageHeader({
                 className="w-full h-full object-contain"
               />
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-foreground">
+            <h1 className="text-2xl md:text-4xl lg:text-5xl xl:text-6xl font-black text-foreground">
               {title}
             </h1>
           </div>

@@ -146,6 +146,11 @@
     "googlePlay": {
       "label": "Google Play",
       "subLabel": "Disponible en"
+    },
+    "huawei": {
+      "label": "AppGallery",
+      "subLabel": "Disponible en",
+      "url": ""
     }
   },
   "cta": {
