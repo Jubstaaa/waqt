@@ -12,25 +12,16 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function PrivacyPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ embedded?: string }>;
-}) {
+export default async function PrivacyPage() {
   const locale = await getLocale();
 
   const t = await getTranslations({ locale, namespace: "privacy" });
-
-  // Mobil app'ten açıldığında embedded parametresi gelecek (?embedded veya ?embedded=true)
-  const resolvedSearchParams = await searchParams;
-  const isEmbedded = resolvedSearchParams.embedded !== undefined;
 
   return (
     <div className="min-h-screen bg-background">
       <LegalPageHeader
         title={t("title")}
         namespace="privacy"
-        showBackButton={!isEmbedded}
       />
 
       <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">

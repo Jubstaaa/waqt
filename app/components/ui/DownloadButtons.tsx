@@ -58,7 +58,7 @@ export default function DownloadButtons({
       icon: SiAppgallery,
       label: t("huawei.label"),
       subLabel: t("huawei.subLabel"),
-      url: t("huawei.url"),
+      url: "https://appgallery.huawei.com/app/C116579151",
     },
   ];
 

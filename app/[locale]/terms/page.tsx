@@ -12,24 +12,16 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function TermsPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ embedded?: string }>;
-}) {
+export default async function TermsPage() {
   const locale = await getLocale();
 
   const t = await getTranslations({ locale, namespace: "terms" });
-
-  const params = await searchParams;
-  const isEmbedded = params.embedded !== undefined;
 
   return (
     <div className="min-h-screen bg-background">
       <LegalPageHeader
         title={t("title")}
         namespace="terms"
-        showBackButton={!isEmbedded}
       />
 
       <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">

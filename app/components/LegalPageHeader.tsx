@@ -1,27 +1,31 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { FaArrowLeft } from "react-icons/fa";
-import { getLocale, getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
+import { useSearchParams } from "next/navigation";
 
 interface LegalPageHeaderProps {
   title: string;
   namespace: "privacy" | "terms" | "support";
-  showBackButton?: boolean;
 }
 
-export default async function LegalPageHeader({
+export default function LegalPageHeader({
   title,
   namespace,
-  showBackButton = true,
 }: LegalPageHeaderProps) {
-  const locale = await getLocale();
-  const t = await getTranslations({ locale, namespace });
+  const t = useTranslations(namespace);
+  const searchParams = useSearchParams();
+
+  // Embedded modda back button'u gizle
+  const isEmbedded = searchParams.has("embedded");
 
   return (
     <div className="bg-background py-8 md:py-16">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto">
-          {showBackButton && (
+          {!isEmbedded && (
             <Link
               href="/"
               className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-6 md:mb-8 group"
