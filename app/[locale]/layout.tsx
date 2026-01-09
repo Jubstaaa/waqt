@@ -13,6 +13,9 @@ import { Nunito } from "next/font/google";
 import type { Metadata } from "next";
 import "../globals.css";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+import { generateHreflangAlternates } from "@/lib/hreflang";
+import { getPathname } from "@/i18n/navigation";
+import { headers } from "next/headers";
 
 const nunito = Nunito({
   variable: "--font-nunito",
@@ -33,12 +36,27 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
+  const headersList = await headers();
+  const headerPathname = headersList.get("x-pathname");
+  const fullPathname = headerPathname || "/";
+
+  const cleanPath = fullPathname.replace(new RegExp(`^/${locale}`), "") || "/";
+
+  // Default locale için path'e locale ekleme
+  const canonicalPath =
+    locale === routing.defaultLocale
+      ? `${cleanPath === "/" ? "" : cleanPath}`
+      : `/${locale}${cleanPath === "/" ? "" : cleanPath}`;
 
   return {
     title: t("title"),
     description: t("description"),
     keywords: t.raw("keywords") as string[],
     authors: [{ name: "Haccoo", url: "https://haccoo.dev" }],
+    alternates: {
+      canonical: `https://waqt.haccoo.dev${canonicalPath}`,
+      languages: generateHreflangAlternates(cleanPath),
+    },
     openGraph: {
       title: t("openGraph.title"),
       description: t("openGraph.description"),
