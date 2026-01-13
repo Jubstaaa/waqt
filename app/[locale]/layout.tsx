@@ -14,7 +14,6 @@ import type { Metadata } from "next";
 import "../globals.css";
 import LanguageSwitcher from "../components/LanguageSwitcher";
 import { generateHreflangAlternates } from "@/lib/hreflang";
-import { getPathname } from "@/i18n/navigation";
 import { headers } from "next/headers";
 
 const nunito = Nunito({
@@ -53,6 +52,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: t("description"),
     keywords: t.raw("keywords") as string[],
     authors: [{ name: "Haccoo", url: "https://haccoo.dev" }],
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     alternates: {
       canonical: `https://waqt.haccoo.dev${canonicalPath}`,
       languages: generateHreflangAlternates(cleanPath),
@@ -62,6 +72,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: t("openGraph.description"),
       type: t("openGraph.type") as "website",
       locale: t("openGraph.locale"),
+      url: `https://waqt.haccoo.dev${canonicalPath}`,
+      siteName: "WAQT",
     },
     twitter: {
       card: t("twitter.card") as "summary_large_image",
