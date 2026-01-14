@@ -154,6 +154,15 @@ html {
   margin-top: 0;
 }
 
+.prose h1 {
+  font-size: 1.875rem;
+  font-weight: 900;
+  line-height: 2.25rem;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  color: var(--prose-heading);
+}
+
 .prose h2 {
   font-size: 1.875rem;
   font-weight: 900;

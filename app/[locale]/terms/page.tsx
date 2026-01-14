@@ -19,162 +19,167 @@ export default async function TermsPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <LegalPageHeader
-        title={t("title")}
-        namespace="terms"
-      />
+      <LegalPageHeader title={t("title")} namespace="terms" />
 
       <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
         <div className="max-w-4xl mx-auto">
           <article className="prose prose-sm md:prose-lg prose-gray max-w-none">
+            <h1>END USER LICENSE AGREEMENT (EULA) & TERMS OF USE</h1>
             <p>
-              These terms and conditions apply to the WAQT app (hereby referred
-              to as &quot;Application&quot;) for mobile devices that was created
-              by Haccoo (hereby referred to as &quot;Service Provider&quot;) as
-              an Ad Supported service.
+              <strong>Last Updated: January 14, 2026</strong>
             </p>
 
             <p>
-              Upon downloading or utilizing the Application, you are
-              automatically agreeing to the following terms. It is strongly
-              advised that you thoroughly read and understand these terms prior
-              to using the Application.
+              This End User License Agreement (&quot;Agreement&quot;) is a
+              binding legal agreement between you and Haccoo (represented by
+              Hakan Berk Balcılar). This Agreement governs your use of the
+              application &quot;Waqt&quot; or any other applications
+              (collectively, the &quot;Application&quot;) made available through
+              the Apple App Store or Google Play Store.
             </p>
 
-            <h2>Intellectual Property</h2>
             <p>
-              Unauthorized copying, modification of the Application, any part of
-              the Application, or our trademarks is strictly prohibited. Any
-              attempts to extract the source code of the Application, translate
-              the Application into other languages, or create derivative
-              versions are not permitted. All trademarks, copyrights, database
-              rights, and other intellectual property rights related to the
-              Application remain the property of the Service Provider.
+              By installing or using the Application, you agree to be bound by
+              this Agreement.
             </p>
 
-            <h2>Service Modifications</h2>
+            <h2>1. Acknowledgment & Parties</h2>
             <p>
-              The Service Provider is dedicated to ensuring that the Application
-              is as beneficial and efficient as possible. As such, they reserve
-              the right to modify the Application or charge for their services
-              at any time and for any reason. The Service Provider assures you
-              that any charges for the Application or its services will be
-              clearly communicated to you.
+              This Agreement is concluded between you and Haccoo only, and not
+              with Apple Inc. (&quot;Apple&quot;) or Google LLC
+              (&quot;Google&quot;). Haccoo, not Apple or Google, is solely
+              responsible for the Application and the content thereof.
             </p>
 
-            <h2>Data and Security</h2>
+            <h2>2. Scope of License</h2>
             <p>
-              The Application stores and processes personal data that you have
-              provided to the Service Provider in order to provide the Service.
-              It is your responsibility to maintain the security of your phone
-              and access to the Application. The Service Provider strongly
-              advise against jailbreaking or rooting your phone, which involves
-              removing software restrictions and limitations imposed by the
-              official operating system of your device. Such actions could
-              expose your phone to malware, viruses, malicious programs,
-              compromise your phone&apos;s security features, and may result in
-              the Application not functioning correctly or at all.
+              Haccoo grants you a limited, non-exclusive, non-transferable,
+              revocable license to use the Application for personal,
+              non-commercial purposes on any mobile devices that you own or
+              control.
+            </p>
+            <p>
+              <strong>For iOS Users:</strong> This license is subject to the
+              Usage Rules set forth in the Apple Media Services Terms and
+              Conditions. The Application may be accessed and used by other
+              accounts associated with the purchaser via Family Sharing or
+              volume purchasing.
+            </p>
+            <p>
+              <strong>For Android Users:</strong> This license is subject to the
+              Google Play Terms of Service.
             </p>
 
-            <h2>Third-Party Services</h2>
+            <h2>3. Subscriptions and Payments</h2>
             <p>
-              Please note that the Application utilizes third-party services
-              that have their own Terms and Conditions. Below are the links to
-              the Terms and Conditions of the third-party service providers used
-              by the Application:
+              Some features of the Application may be billed on a subscription
+              basis.
             </p>
             <ul>
-              <li>Google Play Services</li>
-              <li>AdMob</li>
-              <li>Mapbox</li>
+              <li>
+                <strong>Billing:</strong> Payment will be charged to your Apple
+                Account or Google Play Account at confirmation of purchase.
+              </li>
+              <li>
+                <strong>Auto-Renewal:</strong> Your Subscription will
+                automatically renew unless auto-renew is turned off at least
+                24-hours before the end of the current period.
+              </li>
+              <li>
+                <strong>Management:</strong> You can manage your Subscription
+                and turn off auto-renewal by going to your Account Settings on
+                the respective App Store after purchase.
+              </li>
+              <li>
+                <strong>Price Changes:</strong> We reserve the right to adjust
+                pricing for our Service at any time.
+              </li>
             </ul>
 
-            <h2>Internet Connection</h2>
+            <h2>4. Maintenance and Support</h2>
             <p>
-              Please be aware that the Service Provider does not assume
-              responsibility for certain aspects. Some functions of the
-              Application require an active internet connection, which can be
-              Wi-Fi or provided by your mobile network provider. The Service
-              Provider cannot be held responsible if the Application does not
-              function at full capacity due to lack of access to Wi-Fi or if you
-              have exhausted your data allowance.
+              Haccoo is solely responsible for providing any maintenance and
+              support services for the Application. You acknowledge that neither
+              Apple nor Google has any obligation whatsoever to furnish any
+              maintenance and support services with respect to the Application.
             </p>
 
+            <h2>5. Warranty</h2>
             <p>
-              If you are using the application outside of a Wi-Fi area, please
-              be aware that your mobile network provider&apos;s agreement terms
-              still apply. Consequently, you may incur charges from your mobile
-              provider for data usage during the connection to the application,
-              or other third-party charges. By using the application, you accept
-              responsibility for any such charges, including roaming data
-              charges if you use the application outside of your home territory
-              (i.e., region or country) without disabling data roaming. If you
-              are not the bill payer for the device on which you are using the
-              application, they assume that you have obtained permission from
-              the bill payer.
+              Haccoo is solely responsible for any product warranties, whether
+              express or implied by law.
+            </p>
+            <p>
+              <strong>For iOS Users:</strong> In the event of any failure of the
+              Application to conform to any applicable warranty, you may notify
+              Apple, and Apple will refund the purchase price for the
+              Application to you. To the maximum extent permitted by applicable
+              law, Apple will have no other warranty obligation whatsoever with
+              respect to the Application.
             </p>
 
-            <h2>Device Responsibility</h2>
+            <h2>6. Product Claims</h2>
             <p>
-              Similarly, the Service Provider cannot always assume
-              responsibility for your usage of the application. For instance, it
-              is your responsibility to ensure that your device remains charged.
-              If your device runs out of battery and you are unable to access
-              the Service, the Service Provider cannot be held responsible.
+              You and Haccoo acknowledge that Haccoo, not Apple or Google, is
+              responsible for addressing any claims relating to the Application
+              or your possession and/or use of the Application, including: (i)
+              product liability claims; (ii) any claim that the Application
+              fails to conform to any applicable legal or regulatory
+              requirement; and (iii) claims arising under consumer protection or
+              privacy legislation.
             </p>
 
-            <h2>Service Accuracy</h2>
+            <h2>7. Intellectual Property Rights</h2>
             <p>
-              In terms of the Service Provider&apos;s responsibility for your
-              use of the application, it is important to note that while they
-              strive to ensure that it is updated and accurate at all times,
-              they do rely on third parties to provide information to them so
-              that they can make it available to you. The Service Provider
-              accepts no liability for any loss, direct or indirect, that you
-              experience as a result of relying entirely on this functionality
-              of the application.
+              In the event of any third-party claim that the Application
+              infringes that third party&apos;s intellectual property rights,
+              Haccoo, not Apple or Google, will be solely responsible for the
+              investigation, defense, settlement, and discharge of any such
+              claim.
             </p>
 
-            <h2>Application Updates</h2>
+            <h2>8. Legal Compliance</h2>
             <p>
-              The Service Provider may wish to update the application at some
-              point. The application is currently available as per the
-              requirements for the operating system (and for any additional
-              systems they decide to extend the availability of the application
-              to) may change, and you will need to download the updates if you
-              want to continue using the application. The Service Provider does
-              not guarantee that it will always update the application so that
-              it is relevant to you and/or compatible with the particular
-              operating system version installed on your device. However, you
-              agree to always accept updates to the application when offered to
-              you. The Service Provider may also wish to cease providing the
-              application and may terminate its use at any time without
-              providing termination notice to you. Unless they inform you
-              otherwise, upon any termination, (a) the rights and licenses
-              granted to you in these terms will end; (b) you must cease using
-              the application, and (if necessary) delete it from your device.
+              You represent and warrant that (i) you are not located in a
+              country that is subject to a U.S. Government embargo, or that has
+              been designated by the U.S. Government as a &quot;terrorist
+              supporting&quot; country; and (ii) you are not listed on any U.S.
+              Government list of prohibited or restricted parties.
             </p>
 
-            <h2>Changes to These Terms and Conditions</h2>
+            <h2>9. Third Party Terms of Agreement</h2>
             <p>
-              The Service Provider may periodically update their Terms and
-              Conditions. Therefore, you are advised to review this page
-              regularly for any changes. The Service Provider will notify you of
-              any changes by posting the new Terms and Conditions on this page.
+              You must comply with applicable third-party terms of agreement
+              when using the Application (e.g., you must not be in violation of
+              your wireless data service agreement).
             </p>
 
+            <h2>10. Third Party Beneficiary</h2>
             <p>
-              <strong>
-                These terms and conditions are effective as of 2025-12-29
-              </strong>
+              <strong>For iOS Users:</strong> You acknowledge and agree that
+              Apple, and Apple&apos;s subsidiaries, are third-party
+              beneficiaries of this Agreement. Upon your acceptance of this
+              Agreement, Apple will have the right (and will be deemed to have
+              accepted the right) to enforce this Agreement against you as a
+              third-party beneficiary thereof.
             </p>
 
-            <h2>Contact Us</h2>
+            <h2>11. Contact Information</h2>
             <p>
-              If you have any questions or suggestions about the Terms and
-              Conditions, please do not hesitate to contact the Service Provider
-              at <a href="mailto:info@haccoo.dev">info@haccoo.dev</a>.
+              If you have any questions, complaints, or claims with respect to
+              the Application, please contact us at:
             </p>
+            <ul>
+              <li>Developer: Haccoo (Hakan Berk Balcılar)</li>
+              <li>Address: Istanbul, Turkey</li>
+              <li>
+                Email: <a href="mailto:info@haccoo.dev">info@haccoo.dev</a>
+              </li>
+              <li>
+                Web:{" "}
+                <a href="https://waqt.haccoo.dev">https://waqt.haccoo.dev</a>
+              </li>
+            </ul>
           </article>
         </div>
       </div>
