@@ -26,7 +26,7 @@ export default function DownloadButtons({
 
   const variantStyles = {
     primary:
-      "bg-waqt-primary hover:bg-waqt-green-accent text-white hover:shadow-2xl",
+      "bg-waqt-primary hover:bg-waqt-green-accent text-neutral-900 hover:shadow-2xl",
     white: "bg-white hover:bg-neutral-50 text-neutral-900 shadow-2xl",
   };
 
@@ -80,7 +80,7 @@ export default function DownloadButtons({
           <button.icon className={iconSize} />
           {layout === "detailed" ? (
             <div className="text-left">
-              <div className="text-xs text-neutral-600">{button.subLabel}</div>
+              <div className="text-xs opacity-70">{button.subLabel}</div>
               <div
                 className={cn(
                   size === "large" ? "text-lg" : "text-base",

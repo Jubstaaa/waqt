@@ -13,10 +13,7 @@ export default function Footer() {
   const searchParams = useSearchParams();
   const isEmbedded = searchParams.has("embedded");
   
-  // Embedded modda Footer'ı gösterme
-  if (isEmbedded) {
-    return null;
-  }
+ 
 
   const currentYear = new Date().getFullYear();
   const [isPending, startTransition] = useTransition();
@@ -51,6 +48,10 @@ export default function Footer() {
     });
   };
 
+  if (isEmbedded) {
+    return null;
+  }
+
   return (
     <footer className="relative bg-neutral-900 border-t border-neutral-800">
       <div className="container mx-auto px-6 py-16">
@@ -69,7 +70,7 @@ export default function Footer() {
               </div>
               <div className="text-3xl font-black text-white">WAQT</div>
             </div>
-            <p className="text-neutral-400 leading-relaxed mb-6 max-w-md">
+            <p className="text-neutral-300 leading-relaxed mb-6 max-w-md">
               {t("description")}
             </p>
             {/* Social Links */}
@@ -114,7 +115,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/support"
-                  className="text-neutral-400 hover:text-waqt-primary transition-colors"
+                  className="text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current"
                 >
                   {t("quickLinks.support")}
                 </Link>
@@ -122,7 +123,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/privacy"
-                  className="text-neutral-400 hover:text-waqt-primary transition-colors"
+                  className="text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current"
                 >
                   {t("quickLinks.privacy")}
                 </Link>
@@ -130,7 +131,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/terms"
-                  className="text-neutral-400 hover:text-waqt-primary transition-colors"
+                  className="text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current"
                 >
                   {t("quickLinks.terms")}
                 </Link>
@@ -143,7 +144,7 @@ export default function Footer() {
             <h3 className="text-white font-bold text-lg mb-6">
               {t("newsletter.title")}
             </h3>
-            <p className="text-neutral-400 mb-4">
+            <p className="text-neutral-300 mb-4">
               {t("newsletter.description")}
             </p>
             <form
@@ -162,7 +163,7 @@ export default function Footer() {
               <button
                 type="submit"
                 disabled={isPending}
-                className="px-6 py-3 bg-waqt-primary hover:bg-waqt-green-accent text-white font-bold rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="px-6 py-3 bg-waqt-primary hover:bg-waqt-green-accent text-neutral-900 font-bold rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isPending
                   ? t("newsletter.subscribing")
@@ -188,13 +189,13 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-neutral-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="text-neutral-400 text-sm">
+            <div className="text-neutral-300 text-sm">
               {t("copyright", { year: currentYear })}{" "}
               <Link
                 href="https://haccoo.dev"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-waqt-primary hover:underline"
+                className="text-waqt-primary hover:text-waqt-green-accent underline"
               >
                 Haccoo
               </Link>

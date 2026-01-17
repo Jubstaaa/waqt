@@ -13,14 +13,14 @@ import { Nunito } from "next/font/google";
 import type { Metadata } from "next";
 import "../globals.css";
 import LanguageSwitcher from "../components/LanguageSwitcher";
-import { generateHreflangAlternates } from "@/lib/hreflang";
-import { headers } from "next/headers";
 
 const nunito = Nunito({
   variable: "--font-nunito",
   subsets: ["latin"],
   weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
   display: "swap",
+  preload: true,
+  fallback: ["system-ui", "arial"],
 });
 
 export function generateStaticParams() {
@@ -35,17 +35,6 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
-  const headersList = await headers();
-  const headerPathname = headersList.get("x-pathname");
-  const fullPathname = headerPathname || "/";
-
-  const cleanPath = fullPathname.replace(new RegExp(`^/${locale}`), "") || "/";
-
-  // Default locale için path'e locale ekleme
-  const canonicalPath =
-    locale === routing.defaultLocale
-      ? `${cleanPath === "/" ? "" : cleanPath}`
-      : `/${locale}${cleanPath === "/" ? "" : cleanPath}`;
 
   return {
     title: t("title"),
@@ -63,16 +52,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "max-snippet": -1,
       },
     },
-    alternates: {
-      canonical: `https://waqt.haccoo.dev${canonicalPath}`,
-      languages: generateHreflangAlternates(cleanPath),
-    },
     openGraph: {
       title: t("openGraph.title"),
       description: t("openGraph.description"),
       type: t("openGraph.type") as "website",
       locale: t("openGraph.locale"),
-      url: `https://waqt.haccoo.dev${canonicalPath}`,
+      url: `https://waqt.haccoo.dev`,
       siteName: "WAQT",
     },
     twitter: {

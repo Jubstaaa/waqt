@@ -75,11 +75,14 @@ export default function LanguageSwitcher() {
       {/* Trigger Button */}
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
+        aria-label={`Change language (Current: ${currentLanguage?.name})`}
+        aria-expanded={isOpen}
+        aria-haspopup="true"
         className="absolute top-6 right-6 z-50 flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all"
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >
-        <FaGlobe className="w-4 h-4" />
+        <FaGlobe className="w-4 h-4" aria-hidden="true" />
         <span className="hidden sm:inline font-semibold">
           {currentLanguage?.name}
         </span>
@@ -99,6 +102,8 @@ export default function LanguageSwitcher() {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
+            role="menu"
+            aria-label="Language selection"
             className={`absolute top-full mt-2 bg-white rounded-xl shadow-xl border border-neutral-200 z-50 min-w-[160px] max-h-[400px] overflow-y-auto ${
               isRTL ? "left-0" : "right-0"
             }`}
@@ -107,6 +112,9 @@ export default function LanguageSwitcher() {
               <button
                 key={lang.code}
                 onClick={() => switchLanguage(lang.code)}
+                role="menuitem"
+                aria-label={`Switch to ${lang.name}`}
+                aria-current={locale === lang.code ? "true" : "false"}
                 className={`w-full px-4 py-3 flex items-center gap-3 transition-colors ${
                   locale === lang.code
                     ? "bg-waqt-primary text-white"
@@ -115,7 +123,7 @@ export default function LanguageSwitcher() {
               >
                 <span className="font-semibold">{lang.name}</span>
                 {locale === lang.code && (
-                  <span className={`text-sm ${isRTL ? "mr-auto" : "ml-auto"}`}>
+                  <span className={`text-sm ${isRTL ? "mr-auto" : "ml-auto"}`} aria-hidden="true">
                     ✓
                   </span>
                 )}

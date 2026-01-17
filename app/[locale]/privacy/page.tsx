@@ -1,28 +1,36 @@
 import type { Metadata } from "next";
-import { getTranslations, getLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import LegalPageHeader from "../../components/LegalPageHeader";
+import { Suspense } from "react";
+import { generateCanonicalUrl, generateHreflangAlternates } from "@/lib/hreflang";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "privacy.metadata" });
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates: {
+      canonical: generateCanonicalUrl(locale, "/privacy"),
+      languages: generateHreflangAlternates("/privacy"),
+    },
   };
 }
 
-export default async function PrivacyPage() {
-  const locale = await getLocale();
+export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
 
   const t = await getTranslations({ locale, namespace: "privacy" });
 
   return (
     <div className="min-h-screen bg-background">
+      <Suspense>
       <LegalPageHeader
         title={t("title")}
         namespace="privacy"
       />
+      </Suspense>
 
       <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
         <div className="max-w-4xl mx-auto">

@@ -1,6 +1,6 @@
 import { routing } from "@/i18n/routing";
 
-const baseUrl = "https://waqt.haccoo.dev"; // Kendi domainin
+const baseUrl = "https://waqt.haccoo.dev";
 
 export function generateHreflangAlternates(path: string) {
   const languages: Record<string, string> = {};
@@ -23,4 +23,16 @@ export function generateHreflangAlternates(path: string) {
   languages["x-default"] = `${baseUrl}${cleanPath === "/" ? "" : cleanPath}`;
 
   return languages;
+}
+
+export function generateCanonicalUrl(locale: string, path: string) {
+  const cleanPath = path.startsWith("/") ? path : `/${path}`;
+
+  // Default locale için path'e locale ekleme
+  const canonicalPath =
+    locale === routing.defaultLocale
+      ? `${cleanPath === "/" ? "" : cleanPath}`
+      : `/${locale}${cleanPath === "/" ? "" : cleanPath}`;
+
+  return `${baseUrl}${canonicalPath}`;
 }

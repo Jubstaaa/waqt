@@ -1,23 +1,28 @@
 import type { Metadata } from "next";
-import { getTranslations, getLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import LegalPageHeader from "../../components/LegalPageHeader";
 import SupportContent from "../../components/SupportContent";
+import { Suspense } from "react";
+import { generateCanonicalUrl, generateHreflangAlternates } from "@/lib/hreflang";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "support.metadata" });
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates: {
+      canonical: generateCanonicalUrl(locale, "/support"),
+      languages: generateHreflangAlternates("/support"),
+    },
   };
 }
 
-export default async function SupportPage() {
-  const locale = await getLocale();
+export default async function SupportPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "support" });
 
-  // FAQ verilerini JSON-LD için hazırla
   const faqItems = [];
   for (let i = 0; i < 7; i++) {
     faqItems.push({
@@ -43,7 +48,10 @@ export default async function SupportPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
+<Suspense >
       <LegalPageHeader title={t("title")} namespace="support" />
+</Suspense>
+
 
       <SupportContent />
     </div>
