@@ -42,7 +42,7 @@
         "label": "Tillar"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Usullar"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Teskari hisoblagichlar va keng qamrovli taqvim ko'rinishi bilan aniq namoz vaqtlarini oling. Integratsiyalashgan namoz jadvali bilan Grigorian va Hijriy sanalarni kuzating.",
         "highlights": [
           "Real vaqt teskari hisoblash",
-          "21 hisoblash usullari",
+          "22 hisoblash usullari",
           "Ikki tomonlama taqvim ko'rinishi",
           "Joylashuvga asoslangan vaqtlar"
         ]

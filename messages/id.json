@@ -42,7 +42,7 @@
         "label": "Bahasa"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Metode"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Dapatkan waktu sholat yang tepat dengan timer hitung mundur dan tampilan kalender komprehensif. Lacak tanggal Masehi dan Hijriah dengan jadwal sholat terintegrasi.",
         "highlights": [
           "Hitung mundur waktu nyata",
-          "21 metode perhitungan",
+          "22 metode perhitungan",
           "Tampilan kalender ganda",
           "Waktu berbasis lokasi"
         ]

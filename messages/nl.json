@@ -42,7 +42,7 @@
         "label": "Talen"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Methoden"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Krijg nauwkeurige gebedstijden met afteltimers en een uitgebreide kalenderweergave. Volg zowel Gregoriaanse als Hidjri-datums met geïntegreerde gebedsschema's.",
         "highlights": [
           "Realtime aftellen",
-          "21 berekeningsmethoden",
+          "22 berekeningsmethoden",
           "Dubbele kalenderweergave",
           "Locatiegebaseerde tijden"
         ]

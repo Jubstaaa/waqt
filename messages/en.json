@@ -42,7 +42,7 @@
         "label": "Languages"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Methods"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
         "highlights": [
           "Real-time countdown",
-          "21 calculation methods",
+          "22 calculation methods",
           "Dual calendar view",
           "Location-based times"
         ]
@@ -239,7 +239,7 @@
         },
         "2": {
           "question": "How are prayer times calculated?",
-          "answer": "WAQT calculates prayer times using 21 different calculation methods. These methods are optimized for different Islamic schools of thought and geographical regions. You can select the method that best suits you within the app."
+          "answer": "WAQT calculates prayer times using 22 different calculation methods. These methods are optimized for different Islamic schools of thought and geographical regions. You can select the method that best suits you within the app."
         },
         "3": {
           "question": "How can I find the Qibla direction?",

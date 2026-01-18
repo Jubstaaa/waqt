@@ -42,7 +42,7 @@
         "label": "Sprachen"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Methoden"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Erhalten Sie präzise Gebetszeiten mit Countdown-Timern und einer umfassenden Kalenderansicht. Verfolgen Sie sowohl gregorianische als auch Hidschri-Daten mit integrierten Gebetsplänen.",
         "highlights": [
           "Echtzeit-Countdown",
-          "21 Berechnungsmethoden",
+          "22 Berechnungsmethoden",
           "Doppelte Kalenderansicht",
           "Standortbasierte Zeiten"
         ]

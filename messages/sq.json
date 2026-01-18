@@ -42,7 +42,7 @@
         "label": "Gjuhë"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Metoda"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Merrni kohë të sakta të namazit me numërues të kohës së mbetur dhe një pamje të plotë kalendari. Ndiqni datat gregoriane dhe hijri me oraret e integruara të namazit.",
         "highlights": [
           "Numërim i kohës së mbetur në kohë reale",
-          "21 metoda llogaritjeje",
+          "22 metoda llogaritjeje",
           "Pamje kalendari e dyfishtë",
           "Kohë bazuar në vendndodhje"
         ]

@@ -3,11 +3,11 @@
 import * as React from "react";
 import { useState, useTransition } from "react";
 import { useSearchParams } from "next/navigation";
-import Link from "next/link";
 import Image from "next/image";
 import { FaEnvelope, FaTwitter, FaInstagram, FaFacebook } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { subscribeUser } from "@/app/actions";
+import { Link } from "@/i18n/navigation";
 
 export default function Footer() {
   const searchParams = useSearchParams();

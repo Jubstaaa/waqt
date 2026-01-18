@@ -42,7 +42,7 @@
         "label": "Lingue"
       },
       "methods": {
-        "value": "21",
+        "value": "22",
         "label": "Metodi"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Ottieni orari di preghiera precisi con timer di countdown e una vista calendario completa. Tieni traccia di date gregoriane e hijri con programmi di preghiera integrati.",
         "highlights": [
           "Countdown in tempo reale",
-          "21 metodi di calcolo",
+          "22 metodi di calcolo",
           "Vista calendario doppia",
           "Orari basati sulla posizione"
         ]
