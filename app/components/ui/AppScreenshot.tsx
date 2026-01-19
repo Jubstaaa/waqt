@@ -12,6 +12,9 @@ interface AppScreenshotProps {
   className?: string;
 }
 
+// LCP için optimize edilmiş boyutlar - mobil/tablet/masaüstü breakpoint'leri
+const IMAGE_SIZES = "(max-width: 640px) 320px, (max-width: 768px) 384px, 448px";
+
 export default function AppScreenshot({
   src,
   alt,
@@ -42,7 +45,16 @@ export default function AppScreenshot({
         transition={{ duration: 0.3 }}
       >
         <div className="relative aspect-[9/19.5]">
-          <Image src={src} alt={alt} fill className="object-cover" priority={priority} />
+          <Image
+            src={src}
+            alt={alt}
+            fill
+            sizes={IMAGE_SIZES}
+            className="object-cover"
+            priority={priority}
+            fetchPriority={priority ? "high" : "auto"}
+            quality={80}
+          />
         </div>
       </motion.div>
     </div>

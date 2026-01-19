@@ -43,8 +43,11 @@
     "unrs-resolver"
   ],
   "browserslist": [
-    ">0.3%",
-    "not dead",
-    "not op_mini all"
+    "Chrome >= 90",
+    "Firefox >= 90",
+    "Safari >= 14",
+    "Edge >= 90",
+    "iOS >= 14",
+    "not dead"
   ]
 }

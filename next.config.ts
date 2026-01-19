@@ -6,11 +6,18 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    // Görsel boyutları optimize edildi - gereksiz büyük boyutlar kaldırıldı
+    deviceSizes: [320, 384, 448, 640, 750, 828, 1080, 1200],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    // Görsel kalitesi düşürüldü - dosya boyutu azaltılır
+    minimumCacheTTL: 31536000, // 1 yıl cache
   },
   compress: true,
   poweredByHeader: false,
+  // Modern JS bundle - legacy polyfill'ler azaltılır
+  experimental: {
+    optimizeCss: true,
+  },
   async headers() {
     return [
       {
