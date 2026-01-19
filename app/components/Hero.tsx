@@ -101,7 +101,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
             >
               <AppScreenshot
-                src={getLocalizedImagePath(locale, "in-app-image-1.png")}
+                src={getLocalizedImagePath(locale, "in-app-image-1.webp")}
                 alt={t("imageAlt")}
                 glowColor="bg-waqt-primary/20"
                 priority
