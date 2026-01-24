@@ -156,7 +156,6 @@
   "cta": {
     "title": "Səyahətinizə Başlamağa Hazırsınız?",
     "description": "Günlük namazları və mənəvi inkişafı üçün WAQT-a etibar edən minlərlə müsəlmana qoşulun. Tezliklə iOS və Android-də.",
-    "comingSoon": "Tezliklə",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Oflayn",
         "label": "Hər Yerdə İşləyir"
-      },
-      "noAds": {
-        "value": "Reklam Yoxdur",
-        "label": "Təmiz Təcrübə"
       }
     }
   },

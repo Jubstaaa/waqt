@@ -156,7 +156,6 @@
   "cta": {
     "title": "Spremni da Započnete Svoje Putovanje?",
     "description": "Pridružite se hiljadama muslimana koji vjeruju WAQT-u za svoje dnevne namaze i duhovni rast. Uskoro dostupno na iOS i Android.",
-    "comingSoon": "Uskoro",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Offline",
         "label": "Radi Bilo Gdje"
-      },
-      "noAds": {
-        "value": "Bez Reklama",
-        "label": "Čisto Iskustvo"
       }
     }
   },

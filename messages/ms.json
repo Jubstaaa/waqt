@@ -156,7 +156,6 @@
   "cta": {
     "title": "Bersedia untuk Memulakan Perjalanan Anda?",
     "description": "Sertai beribu-ribu Muslim yang mempercayai WAQT untuk solat harian dan pertumbuhan rohani mereka. Akan datang di iOS dan Android.",
-    "comingSoon": "Akan Datang",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Luar Talian",
         "label": "Berfungsi Di Mana-mana"
-      },
-      "noAds": {
-        "value": "Tiada Iklan",
-        "label": "Pengalaman Bersih"
       }
     }
   },

@@ -156,7 +156,6 @@
   "cta": {
     "title": "准备好开始您的旅程了吗？",
     "description": "加入数千名信任 WAQT 进行日常礼拜和精神成长的穆斯林。即将在 iOS 和 Android 上推出。",
-    "comingSoon": "即将推出",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "离线",
         "label": "随处可用"
-      },
-      "noAds": {
-        "value": "无广告",
-        "label": "纯净体验"
       }
     }
   },

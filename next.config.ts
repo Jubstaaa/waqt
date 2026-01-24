@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
     // Görsel boyutları optimize edildi - gereksiz büyük boyutlar kaldırıldı
     deviceSizes: [320, 384, 448, 640, 750, 828, 1080, 1200],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    qualities: [75, 80], // Desteklenen kalite değerleri
     // Görsel kalitesi düşürüldü - dosya boyutu azaltılır
     minimumCacheTTL: 31536000, // 1 yıl cache
   },

@@ -156,7 +156,6 @@
   "cta": {
     "title": "Yolculuğunuza Başlamaya Hazır mısınız?",
     "description": "Günlük namazları ve manevi gelişimi için WAQT'a güvenen binlerce Müslüman'a katılın. Yakında iOS ve Android'de.",
-    "comingSoon": "Yakında",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Çevrimdışı",
         "label": "Her Yerde Çalışır"
-      },
-      "noAds": {
-        "value": "Reklamsız",
-        "label": "Temiz Deneyim"
       }
     }
   },

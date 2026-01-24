@@ -156,7 +156,6 @@
   "cta": {
     "title": "Safaringizni Boshlashga Tayyormisiz?",
     "description": "Kunlik namozlari va ruhiy o'sishi uchun WAQT'ga ishonadigan minglab musulmonlarga qo'shiling. Tez orada iOS va Android'da.",
-    "comingSoon": "Tez Orada",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Oflayn",
         "label": "Har Qanday Joyda Ishlaydi"
-      },
-      "noAds": {
-        "value": "Reklama Yo'q",
-        "label": "Toza Tajriba"
       }
     }
   },

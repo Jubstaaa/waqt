@@ -156,7 +156,6 @@
   "cta": {
     "title": "Pronto para Começar Sua Jornada?",
     "description": "Junte-se a milhares de muçulmanos que confiam no WAQT para suas orações diárias e crescimento espiritual. Em breve no iOS e Android.",
-    "comingSoon": "Em Breve",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Offline",
         "label": "Funciona em Qualquer Lugar"
-      },
-      "noAds": {
-        "value": "Sem Anúncios",
-        "label": "Experiência Limpa"
       }
     }
   },

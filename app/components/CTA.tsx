@@ -17,7 +17,6 @@ export default function CTA() {
     { value: t("stats.languages.value"), label: t("stats.languages.label") },
     { value: t("stats.free.value"), label: t("stats.free.label") },
     { value: t("stats.offline.value"), label: t("stats.offline.label") },
-    { value: t("stats.noAds.value"), label: t("stats.noAds.label") },
   ];
 
   return (
@@ -85,23 +84,8 @@ export default function CTA() {
             />
           </motion.div>
 
-          {/* Coming Soon Badge */}
-          <motion.div
-            className="inline-block mb-12"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
-            transition={{ duration: 0.6, delay: 0.6 }}
-          >
-            <motion.span
-              className="px-8 py-3 bg-white/20 backdrop-blur-md text-white rounded-full text-lg font-semibold border border-white/30"
-              whileHover={{ scale: 1.05, backgroundColor: "rgba(255,255,255,0.3)" }}
-            >
-              {t("comingSoon")}
-            </motion.span>
-          </motion.div>
-
           {/* Trust Indicators */}
-          <StatsGrid stats={stats} isInView={isInView} columns={4} variant="white" />
+          <StatsGrid stats={stats} isInView={isInView} columns={3} variant="white" />
         </motion.div>
       </div>
     </section>

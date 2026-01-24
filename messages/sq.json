@@ -156,7 +156,6 @@
   "cta": {
     "title": "Gati për të Filluar Udhëtimin Tuaj?",
     "description": "Bashkohuni me mijëra myslimanë që u besojnë WAQT për namazet e tyre ditore dhe rritjen shpirtërore. Së shpejti në iOS dhe Android.",
-    "comingSoon": "Së Shpejti",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Jashtë Linje",
         "label": "Funksionon Kudo"
-      },
-      "noAds": {
-        "value": "Pa Reklama",
-        "label": "Përvojë e Pastër"
       }
     }
   },

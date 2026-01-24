@@ -156,7 +156,6 @@
   "cta": {
     "title": "Prêt à Commencer Votre Voyage ?",
     "description": "Rejoignez des milliers de musulmans qui font confiance à WAQT pour leurs prières quotidiennes et leur croissance spirituelle. Bientôt disponible sur iOS et Android.",
-    "comingSoon": "Bientôt Disponible",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Hors Ligne",
         "label": "Fonctionne Partout"
-      },
-      "noAds": {
-        "value": "Sans Publicité",
-        "label": "Expérience Propre"
       }
     }
   },

@@ -156,7 +156,6 @@
   "cta": {
     "title": "Shirye Kuke don Fara Tafiyarku?",
     "description": "Haɗa da dubban musulmai waɗanda suka amince da WAQT don sallolinsu na yau da kullum da haɓakar ruhaniya. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
-    "comingSoon": "Ana zuwa nan ba da jimawa ba",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Banda Intanet",
         "label": "Yana Aiki Ko'ina"
-      },
-      "noAds": {
-        "value": "Babu Talla",
-        "label": "Kwarewa Mai Tsabta"
       }
     }
   },
@@ -287,5 +282,3 @@
     }
   }
 }
-
-

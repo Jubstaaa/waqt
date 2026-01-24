@@ -156,7 +156,6 @@
   "cta": {
     "title": "Diyaar Ma U Tahay Inaad Bilowdo Safarkaaga?",
     "description": "Ku biir kunno badan oo muslim ah oo WAQT u kalsoonahay salaadaha maalintooda iyo koritaanka ruuxa. Waa la heli doonaa dhowaan iOS iyo Android.",
-    "comingSoon": "Waa la imanayaa dhowaan",
     "stats": {
       "languages": {
         "value": "28",
@@ -169,10 +168,6 @@
       "offline": {
         "value": "Offline",
         "label": "Waxay U Shaqeysaa Meel Kasta"
-      },
-      "noAds": {
-        "value": "Ma Jiro Waxaan",
-        "label": "Khibrad Nadiif ah"
       }
     }
   },
@@ -287,5 +282,3 @@
     }
   }
 }
-
-
