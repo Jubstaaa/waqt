@@ -4,6 +4,5 @@ Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-
 Sitemap: https://waqt.haccoo.dev/sitemap.xml
 
