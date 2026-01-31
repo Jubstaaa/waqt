@@ -102,6 +102,42 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
                 <strong>Price Changes:</strong> We reserve the right to adjust
                 pricing for our Service at any time.
               </li>
+              <li>
+                <strong>Lifetime Access (One-Time Purchase):</strong> If you
+                purchase a &quot;Lifetime&quot; plan, you are granted a license
+                to access the specific Premium features available at the time of
+                purchase for as long as the Application is available and
+                supported by Haccoo (&quot;Service Lifetime&quot;).
+                
+                <div className="mt-3 p-3 bg-gray-50 border border-gray-200 rounded-md text-sm text-gray-700">
+                  <p className="font-semibold mb-2">Specific Terms for Lifetime Access:</p>
+                  <ol className="list-decimal pl-4 space-y-2">
+                    <li>
+                      <strong>Definition of Lifetime:</strong> &quot;Lifetime&quot;
+                      refers to the operational life of the Application, not the
+                      life of the user. It does not imply that the Service will
+                      exist indefinitely.
+                    </li>
+                    <li>
+                      <strong>Service Termination:</strong> Haccoo reserves the
+                      right to modify, suspend, or discontinue the Application
+                      or the Service at any time for business or technical
+                      reasons. In the event that the Application is
+                      discontinued, your &quot;Lifetime&quot; access will
+                      terminate, and you will not be entitled to a refund of the
+                      one-time fee.
+                    </li>
+                    <li>
+                      <strong>Future Features:</strong> Lifetime access covers
+                      current Premium features and future updates that Haccoo,
+                      in its sole discretion, decides to include in this plan.
+                      It does not guarantee access to future major features,
+                      cloud-based services with significant recurring costs, or
+                      separate add-on products.
+                    </li>
+                  </ol>
+                </div>
+              </li>
             </ul>
 
             <h2>4. Maintenance and Support</h2>
