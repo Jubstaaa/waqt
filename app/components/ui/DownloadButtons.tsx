@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import { motion } from "framer-motion";
 import { SiAppstore, SiGoogleplay, SiAppgallery } from "react-icons/si";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
@@ -70,12 +69,10 @@ export default function DownloadButtons({
       )}
     >
       {buttons.map((button, index) => (
-        <motion.button
+        <button
           key={index}
           onClick={() => handleClick(button.url)}
           className={cn(baseStyles, variantStyles[variant], sizeStyles[size])}
-          whileHover={{ scale: 1.05, y: variant === "white" ? -5 : -3 }}
-          whileTap={{ scale: 0.95 }}
         >
           <button.icon className={iconSize} />
           {layout === "detailed" ? (
@@ -93,7 +90,7 @@ export default function DownloadButtons({
           ) : (
             <span>{button.label}</span>
           )}
-        </motion.button>
+        </button>
       ))}
     </div>
   );

@@ -1,7 +1,6 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import * as React from "react";
 import {
   FaClock,
   FaCompass,
@@ -33,29 +32,18 @@ interface FeatureCardProps {
 }
 
 function FeatureCard({ feature, index }: FeatureCardProps) {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const ref = React.useRef(null);
   const isEven = index % 2 === 1;
 
   return (
-    <motion.div
+    <div
       ref={ref}
       className={`grid lg:grid-cols-2 gap-12 items-center mb-32 ${
         isEven ? "lg:flex-row-reverse" : ""
       }`}
-      initial={{ opacity: 0, y: 50 }}
-      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
-      transition={{ duration: 0.6, delay: index * 0.2 }}
     >
       {/* Content */}
-      <motion.div
-        className={`${isEven ? "lg:order-2" : ""} space-y-6`}
-        initial={{ opacity: 0, x: isEven ? 50 : -50 }}
-        animate={
-          isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: isEven ? 50 : -50 }
-        }
-        transition={{ duration: 0.6, delay: index * 0.2 + 0.2 }}
-      >
+      <div className={`${isEven ? "lg:order-2" : ""} space-y-6`}>
         <IconBadge
           icon={feature.icon}
           gradientColor={feature.color}
@@ -73,45 +61,28 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
         {/* Highlights */}
         <ul className="grid sm:grid-cols-2 gap-4">
           {feature.highlights.map((highlight, idx) => (
-            <motion.li
-              key={idx}
-              className="flex items-center gap-3 text-foreground"
-              initial={{ opacity: 0, x: -20 }}
-              animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
-              transition={{
-                duration: 0.4,
-                delay: index * 0.2 + 0.4 + idx * 0.1,
-              }}
-            >
+            <li key={idx} className="flex items-center gap-3 text-foreground">
               <FaCheckCircle className="w-6 h-6 text-waqt-primary shrink-0" />
               <span className="font-semibold">{highlight}</span>
-            </motion.li>
+            </li>
           ))}
         </ul>
-      </motion.div>
+      </div>
 
       {/* Image - Direct Screenshot */}
-      <motion.div
-        className={`${isEven ? "lg:order-1" : ""}`}
-        initial={{ opacity: 0, x: isEven ? -50 : 50 }}
-        animate={
-          isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: isEven ? -50 : 50 }
-        }
-        transition={{ duration: 0.6, delay: index * 0.2 + 0.2 }}
-      >
+      <div className={`${isEven ? "lg:order-1" : ""}`}>
         <AppScreenshot
           src={feature.image}
           alt={feature.title}
           glowColor={`bg-gradient-to-br ${feature.color} opacity-20`}
         />
-      </motion.div>
-    </motion.div>
+      </div>
+    </div>
   );
 }
 
 export default function Features() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const ref = React.useRef(null);
   const t = useTranslations("features");
   const locale = useLocale();
 
@@ -190,11 +161,7 @@ export default function Features() {
 
   return (
     <section ref={ref} className="relative py-32 bg-background">
-      <SectionHeader
-        title={t("title")}
-        description={t("description")}
-        isInView={isInView}
-      />
+      <SectionHeader title={t("title")} description={t("description")} />
 
       <div className="container mx-auto px-6">
         {features.map((feature, index) => (

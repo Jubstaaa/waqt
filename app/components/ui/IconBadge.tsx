@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { IconType } from "react-icons";
 import { cn } from "@/lib/utils";
 
@@ -24,17 +23,15 @@ export default function IconBadge({
   };
 
   return (
-    <motion.div
+    <div
       className={cn(
         "inline-flex items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg",
         gradientColor,
         sizes[size].container,
         className
       )}
-      whileHover={{ scale: 1.1, rotate: 5 }}
-      transition={{ type: "spring", stiffness: 300 }}
     >
       <Icon className={sizes[size].icon} />
-    </motion.div>
+    </div>
   );
 }

@@ -1,11 +1,10 @@
 "use client";
 
+import * as React from "react";
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { useSearchParams } from "next/navigation";
-import { motion } from "framer-motion";
 import { FaGlobe } from "react-icons/fa";
-import { useState } from "react";
 
 const languages = [
   { code: "ar", name: "العربية" },
@@ -43,7 +42,7 @@ export default function LanguageSwitcher() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = React.useState(false);
 
   // Embedded modda language selector'ı gizle
   const isEmbedded = searchParams.has("embedded");
@@ -73,20 +72,18 @@ export default function LanguageSwitcher() {
   return (
     <div className="relative">
       {/* Trigger Button */}
-      <motion.button
+      <button
         onClick={() => setIsOpen(!isOpen)}
         aria-label={`Change language (Current: ${currentLanguage?.name})`}
         aria-expanded={isOpen}
         aria-haspopup="true"
         className="absolute top-6 right-6 z-50 flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all"
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
       >
         <FaGlobe className="w-4 h-4" aria-hidden="true" />
         <span className="hidden sm:inline font-semibold">
           {currentLanguage?.name}
         </span>
-      </motion.button>
+      </button>
 
       {/* Dropdown */}
       {isOpen && (
@@ -98,10 +95,7 @@ export default function LanguageSwitcher() {
           />
 
           {/* Menu */}
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
+          <div
             role="menu"
             aria-label="Language selection"
             className={`absolute top-full mt-2 bg-white rounded-xl shadow-xl border border-neutral-200 z-50 min-w-[160px] max-h-[400px] overflow-y-auto ${
@@ -123,13 +117,16 @@ export default function LanguageSwitcher() {
               >
                 <span className="font-semibold">{lang.name}</span>
                 {locale === lang.code && (
-                  <span className={`text-sm ${isRTL ? "mr-auto" : "ml-auto"}`} aria-hidden="true">
+                  <span
+                    className={`text-sm ${isRTL ? "mr-auto" : "ml-auto"}`}
+                    aria-hidden="true"
+                  >
                     ✓
                   </span>
                 )}
               </button>
             ))}
-          </motion.div>
+          </div>
         </>
       )}
     </div>

@@ -1,7 +1,6 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import * as React from "react";
 import {
   FaBook,
   FaCalendarAlt,
@@ -23,8 +22,7 @@ interface AdditionalFeature {
 }
 
 export default function AdditionalFeatures() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const ref = React.useRef(null);
   const t = useTranslations("additionalFeatures");
 
   const additionalFeatures: AdditionalFeature[] = [
@@ -72,37 +70,28 @@ export default function AdditionalFeatures() {
         <SectionHeader
           title={
             <>
-              {t("titlePart1")} <span className="text-waqt-primary">{t("titleHighlight")}</span>
+              {t("titlePart1")}{" "}
+              <span className="text-waqt-primary">{t("titleHighlight")}</span>
             </>
           }
           description={t("description")}
-          isInView={isInView}
         />
 
         {/* Features Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {additionalFeatures.map((feature, index) => (
-            <motion.div
+            <div
               key={index}
               className="relative bg-surface rounded-3xl p-8 border border-border overflow-hidden"
-              initial={{ opacity: 0, y: 30 }}
-              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              whileHover={{ y: -8, scale: 1.02 }}
             >
               {/* Gradient Background on Hover */}
-              <motion.div
+              <div
                 className={`absolute inset-0 bg-gradient-to-br ${feature.color} opacity-0`}
-                whileHover={{ opacity: 0.05 }}
-                transition={{ duration: 0.3 }}
               />
 
               {/* Gradient Accent Top */}
-              <motion.div
+              <div
                 className={`absolute top-0 left-0 w-full h-1 bg-gradient-to-r ${feature.color}`}
-                initial={{ scaleX: 0 }}
-                whileHover={{ scaleX: 1 }}
-                transition={{ duration: 0.3 }}
               />
 
               {/* Content */}
@@ -124,15 +113,8 @@ export default function AdditionalFeatures() {
               </div>
 
               {/* Shadow Effect */}
-              <motion.div
-                className="absolute inset-0 rounded-3xl shadow-none"
-                whileHover={{
-                  boxShadow:
-                    "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
-                }}
-                transition={{ duration: 0.3 }}
-              />
-            </motion.div>
+              <div className="absolute inset-0 rounded-3xl shadow-none" />
+            </div>
           ))}
         </div>
       </div>

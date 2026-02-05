@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 interface Stat {
@@ -35,34 +34,29 @@ export default function StatsGrid({
       : { value: "text-waqt-primary", label: "text-foreground-secondary" };
 
   return (
-    <motion.div
+    <div
       className={cn(
         "grid gap-6 md:gap-8",
         gridCols[columns],
         variant === "white" && "pt-12 border-t border-white/20",
         className
       )}
-      initial={{ opacity: 0, y: 30 }}
-      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-      transition={{ duration: 0.6, delay: 0.6 }}
     >
       {stats.map((stat, idx) => (
-        <motion.div
-          key={idx}
-          className="text-center"
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.5, delay: 0.7 + idx * 0.1 }}
-          whileHover={{ scale: 1.1 }}
-        >
-          <div className={cn("text-3xl md:text-4xl font-black mb-2", textColor.value)}>
+        <div key={idx} className="text-center">
+          <div
+            className={cn(
+              "text-3xl md:text-4xl font-black mb-2",
+              textColor.value
+            )}
+          >
             {stat.value}
           </div>
           <div className={cn("text-sm font-medium", textColor.label)}>
             {stat.label}
           </div>
-        </motion.div>
+        </div>
       ))}
-    </motion.div>
+    </div>
   );
 }

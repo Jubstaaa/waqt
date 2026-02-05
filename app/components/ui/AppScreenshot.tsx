@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
@@ -23,27 +22,16 @@ export default function AppScreenshot({
   className,
 }: AppScreenshotProps) {
   return (
-    <div className={cn("relative w-full max-w-sm md:max-w-md mx-auto", className)}>
+    <div
+      className={cn("relative w-full max-w-sm md:max-w-md mx-auto", className)}
+    >
       {/* Glowing Effect */}
-      <motion.div
+      <div
         className={cn("absolute inset-0 rounded-[40px] blur-3xl", glowColor)}
-        animate={{
-          scale: [1, 1.1, 1],
-          opacity: [0.2, 0.3, 0.2],
-        }}
-        transition={{
-          duration: 4,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
       />
 
       {/* App Screenshot */}
-      <motion.div
-        className="relative rounded-[40px] overflow-hidden shadow-2xl"
-        whileHover={{ scale: 1.02, y: -10 }}
-        transition={{ duration: 0.3 }}
-      >
+      <div className="relative rounded-[40px] overflow-hidden shadow-2xl">
         <div className="relative aspect-[9/19.5]">
           <Image
             src={src}
@@ -56,7 +44,7 @@ export default function AppScreenshot({
             quality={80}
           />
         </div>
-      </motion.div>
+      </div>
     </div>
   );
 }

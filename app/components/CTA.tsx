@@ -1,16 +1,13 @@
 "use client";
 
-import { useRef } from "react";
+import * as React from "react";
 import Image from "next/image";
-import { motion, useInView } from "framer-motion";
 import { useTranslations } from "next-intl";
 import AnimatedBackground from "./ui/AnimatedBackground";
 import DownloadButtons from "./ui/DownloadButtons";
 import StatsGrid from "./ui/StatsGrid";
 
 export default function CTA() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-50px" });
   const t = useTranslations("cta");
 
   const stats = [
@@ -20,27 +17,13 @@ export default function CTA() {
   ];
 
   return (
-    <section
-      ref={ref}
-      className="relative py-32 bg-gradient-to-br from-waqt-primary via-gradient-emerald-from to-gradient-teal-to overflow-hidden"
-    >
+    <section className="relative py-32 bg-gradient-to-br from-waqt-primary via-gradient-emerald-from to-gradient-teal-to overflow-hidden">
       <AnimatedBackground variant="white" />
 
       <div className="container mx-auto px-6 relative z-10">
-        <motion.div
-          className="max-w-5xl mx-auto text-center"
-          initial={{ opacity: 0, y: 50 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
-          transition={{ duration: 0.6 }}
-        >
+        <div className="max-w-5xl mx-auto text-center">
           {/* Logo */}
-          <motion.div
-            className="inline-flex items-center justify-center w-32 h-32 bg-white rounded-3xl shadow-2xl mb-8 p-6"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            whileHover={{ scale: 1.1, rotate: 5 }}
-          >
+          <div className="inline-flex items-center justify-center w-32 h-32 bg-white rounded-3xl shadow-2xl mb-8 p-6">
             <Image
               src="/logo.png"
               alt="WAQT"
@@ -48,45 +31,36 @@ export default function CTA() {
               height={96}
               className="w-full h-full object-contain"
             />
-          </motion.div>
+          </div>
 
           {/* Heading */}
-          <motion.h2
-            className="text-5xl md:text-6xl lg:text-7xl font-black text-white mb-6 leading-tight"
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-          >
+          <h2 className="text-5xl md:text-6xl lg:text-7xl font-black text-white mb-6 leading-tight">
             {t("title")}
-          </motion.h2>
+          </h2>
 
           {/* Description */}
-          <motion.p
-            className="text-xl md:text-2xl text-white/90 mb-12 max-w-3xl mx-auto"
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-          >
+          <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-3xl mx-auto">
             {t("description")}
-          </motion.p>
+          </p>
 
           {/* Download Buttons */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-          >
+          <div>
             <DownloadButtons
               variant="white"
               size="large"
               layout="detailed"
               className="mb-12"
             />
-          </motion.div>
+          </div>
 
           {/* Trust Indicators */}
-          <StatsGrid stats={stats} isInView={isInView} columns={3} variant="white" />
-        </motion.div>
+          <StatsGrid
+            stats={stats}
+            isInView={true}
+            columns={3}
+            variant="white"
+          />
+        </div>
       </div>
     </section>
   );
