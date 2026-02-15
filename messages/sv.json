@@ -1,0 +1,284 @@
+{
+    "metadata": {
+        "title": "WAQT - Bönetider och islamisk vägledning",
+        "description": "Bemästra dina bönetider med Waqt. Exakta bönetider, Qibla-riktning, digital Tasbih, hela Koranen och mer. Tillgänglig på iOS, Android och Huawei AppGallery.",
+        "keywords": [
+            "bönetider",
+            "salah",
+            "namaz",
+            "qibla",
+            "islamisk app",
+            "muslimsk app",
+            "koranen",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "hijri-kalender"
+        ],
+        "openGraph": {
+            "title": "WAQT - Bönetider och islamisk vägledning",
+            "description": "Din pålitliga följeslagare för exakta bönetider, Qibla-riktning och islamisk vägledning.",
+            "type": "website",
+            "locale": "sv_SE"
+        },
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Bönetider och islamisk vägledning",
+            "description": "Bemästra dina bönetider med Waqt. Tillgänglig på iOS, Android och Huawei AppGallery."
+        }
+    },
+    "hero": {
+        "badge": "Din pålitliga bönföljeslagare",
+        "title": {
+            "part1": "Missa aldrig en",
+            "highlight": "bön",
+            "part2": "igen"
+        },
+        "description": "Exakta bönetider, Qibla-riktning och islamisk vägledning, allt i en vacker, gratis app.",
+        "imageAlt": "WAQT Bönetider App",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Språk"
+            },
+            "methods": {
+                "value": "22",
+                "label": "Metoder"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis"
+            }
+        }
+    },
+    "features": {
+        "title": "Allt du behöver",
+        "description": "En omfattande islamisk följeslagare designad för moderna muslimer",
+        "items": {
+            "prayerTimes": {
+                "title": "Bönetider och kalender",
+                "description": "Få exakta bönetider med nedräkning och en omfattande kalendervy. Spåra både gregorianska och Hijri-datum med integrerade bönascheman.",
+                "highlights": [
+                    "Nedräkning i realtid",
+                    "22 beräkningsmetoder",
+                    "Dubbel kalendervy",
+                    "Platsbaserade tider"
+                ]
+            },
+            "qibla": {
+                "title": "Qibla-hittare och mer",
+                "description": "Hitta riktningen till Mecka omedelbart med vår avancerade kompass. Få tillgång till bönetider, spårning av missade böner och alla funktioner på ett ställe.",
+                "highlights": [
+                    "Realtidskompass",
+                    "Avstånd till Mecka",
+                    "Bönetider översikt",
+                    "Spårning av missade böner"
+                ]
+            },
+            "quran": {
+                "title": "Hela Koranen",
+                "description": "Läs den heliga Koranen med vacker typografi, översättningar och versmarkörer. Navigera enkelt genom Juz och Surahs.",
+                "highlights": [
+                    "Hela Korantexten",
+                    "Versmarkörer",
+                    "Juz-navigering",
+                    "Vacker design"
+                ]
+            },
+            "tracker": {
+                "title": "Bönspårare",
+                "description": "Spåra dina missade böner (Qada) med ett intuitivt gränssnitt. Håll koll på Fajr, Dhuhr, Asr, Maghrib, Isha och Witr böner.",
+                "highlights": [
+                    "Alla böntyper",
+                    "Enkel ökning/minskning",
+                    "Visuell spårning",
+                    "Håll dig konsekvent"
+                ]
+            },
+            "share": {
+                "title": "Dela och inspirera",
+                "description": "Skapa vackra islamiska berättelser och inlägg med koranverser. Dela din tro med anpassningsbara bakgrunder och design.",
+                "highlights": [
+                    "Berättelseskapare",
+                    "Koranverser",
+                    "Vackra bakgrunder",
+                    "Enkel delning"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Och det finns",
+        "titleHighlight": "mer",
+        "description": "En omfattande islamisk följeslagare fullpackad med funktioner för att stödja din andliga resa",
+        "items": {
+            "quran": {
+                "title": "Hela Koranen",
+                "description": "Läs med översättning, bokmärke och flera teman"
+            },
+            "calendar": {
+                "title": "Hijri-kalender",
+                "description": "Spåra islamiska datum och speciella händelser"
+            },
+            "mosques": {
+                "title": "Närliggande moskéer",
+                "description": "Hitta moskéer och halal-ställen runt dig"
+            },
+            "notifications": {
+                "title": "Smarta aviseringar",
+                "description": "5 olika Adhan-ljud med anpassade varningar"
+            },
+            "tracker": {
+                "title": "Bönspårare",
+                "description": "Spåra missade böner (Qada) och håll dig konsekvent"
+            },
+            "ramadan": {
+                "title": "Ramadan-läge",
+                "description": "Särskilda funktioner för den välsignade månaden"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Ladda ner på"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Hämta den på"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Hämta den på",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Redo att börja din resa?",
+        "description": "Gå med i tusentals muslimer som litar på WAQT för sina dagliga böner och andliga tillväxt. Tillgänglig på iOS, Android och Huawei AppGallery.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Språk som stöds"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis att använda"
+            },
+            "offline": {
+                "value": "Offline",
+                "label": "Fungerar överallt"
+            }
+        }
+    },
+    "footer": {
+        "description": "Din pålitliga följeslagare för exakta bönetider, Qibla-riktning och islamisk vägledning. Gratis, vacker och designad för moderna muslimer.",
+        "quickLinks": {
+            "title": "Snabblänkar",
+            "support": "Support",
+            "privacy": "Integritetspolicy",
+            "terms": "Villkor"
+        },
+        "newsletter": {
+            "title": "Håll dig uppdaterad",
+            "description": "Prenumerera för att få de senaste uppdateringarna och funktionerna från WAQT",
+            "placeholder": "din@epost.com",
+            "submit": "Prenumerera",
+            "subscribing": "Prenumererar...",
+            "successMessage": "Framgångsrikt prenumererad! 🎉",
+            "errorMessage": "Något gick fel"
+        },
+        "copyright": "© {year} WAQT. Gjord med ❤️ av"
+    },
+    "actions": {
+        "emailRequired": "E-post krävs",
+        "nameRequired": "Namn krävs",
+        "messageRequired": "Meddelande krävs",
+        "somethingWrong": "Något gick fel",
+        "connectionError": "Anslutningsfel uppstod"
+    },
+    "privacy": {
+        "title": "Integritetspolicy",
+        "backToHome": "Tillbaka till hem",
+        "metadata": {
+            "title": "Integritetspolicy - WAQT",
+            "description": "Läs integritetspolicyn för WAQT-appen. Lär dig hur vi samlar in, använder och skyddar din personliga information och platsdata."
+        }
+    },
+    "terms": {
+        "title": "Villkor",
+        "backToHome": "Tillbaka till hem",
+        "metadata": {
+            "title": "Villkor - WAQT",
+            "description": "Läs villkoren för WAQT-appen. Lär dig om immateriella rättigheter, tjänsteändringar, datasäkerhet och användaransvar."
+        }
+    },
+    "support": {
+        "title": "Support",
+        "backToHome": "Tillbaka till hem",
+        "metadata": {
+            "title": "Support - WAQT",
+            "description": "Vanliga frågor och support för WAQT-appen. Kontakta oss för eventuella frågor."
+        },
+        "faq": {
+            "title": "Vanliga frågor",
+            "description": "Hitta svar på de vanligaste frågorna om WAQT.",
+            "items": {
+                "0": {
+                    "question": "Är WAQT-appen gratis?",
+                    "answer": "Ja, WAQT är helt gratis. Du kan ladda ner och använda appen utan kostnad. Alla kärnfunktioner är gratis att använda."
+                },
+                "1": {
+                    "question": "Vilka plattformar är den tillgänglig på?",
+                    "answer": "WAQT är för närvarande tillgänglig på iOS och Android-plattformar. Vi kommer att lägga till stöd för fler plattformar snart."
+                },
+                "2": {
+                    "question": "Hur beräknas bönetider?",
+                    "answer": "WAQT beräknar bönetider med hjälp av 22 olika beräkningsmetoder. Dessa metoder är optimerade för olika islamiska tankeskolor och geografiska regioner. Du kan välja den metod som passar dig bäst i appen."
+                },
+                "3": {
+                    "question": "Hur kan jag hitta Qibla-riktningen?",
+                    "answer": "Du kan enkelt hitta Qibla-riktningen med hjälp av WAQTs avancerade kompassfunktion. Appen använder GPS och magnetisk kompass för att visa riktningen till Mecka."
+                },
+                "4": {
+                    "question": "Fungerar den offline?",
+                    "answer": "Ja, de flesta funktionerna i WAQT fungerar offline. Bönetider, Qibla-riktning, Koranläsning och andra kärnfunktioner kan användas utan internetanslutning."
+                },
+                "5": {
+                    "question": "Vilka språk stöder den?",
+                    "answer": "WAQT stöder för närvarande 28 olika språk. Du kan välja önskat språk i appinställningarna."
+                },
+                "6": {
+                    "question": "Hur kan jag ändra appspråket?",
+                    "answer": "Appen upptäcker systemets språk automatiskt. Du kan dock välja önskat språk manuellt från menyn 'Inställningar > Allmänt'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Kontakta oss",
+            "description": "Tveka inte att kontakta oss för frågor, förslag eller feedback. Vi hjälper dig gärna.",
+            "form": {
+                "name": {
+                    "label": "Namn",
+                    "placeholder": "Ditt namn"
+                },
+                "email": {
+                    "label": "E-post",
+                    "placeholder": "din@epost.com"
+                },
+                "subject": {
+                    "label": "Ämne",
+                    "placeholder": "Ämnet för ditt meddelande (valfritt)"
+                },
+                "message": {
+                    "label": "Meddelande",
+                    "placeholder": "Skriv ditt meddelande här..."
+                },
+                "submit": "Skicka",
+                "submitting": "Skickar..."
+            },
+            "successMessage": "Ditt meddelande har skickats framgångsrikt! Vi återkommer till dig så snart som möjligt. 🎉",
+            "errorMessage": "Något gick fel. Försök igen."
+        }
+    }
+}

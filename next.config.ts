@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
-
+// TODO: Don't forget to add images for ja, ko, nb, ps, sv, th
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],

@@ -7,7 +7,7 @@ export const routing = defineRouting({
     "az", // Azerbaijani (AZ)
     "bn", // Bengali (BD)
     "bs", // Bosnian (BA)
-    "en", // English (US)
+    "en", // English (US) - default
     "zh", // Chinese (CN)
     "fr", // French (FR)
     "de", // German (DE)
@@ -24,13 +24,19 @@ export const routing = defineRouting({
     "sq", // Albanian (AL)
     "sw", // Swahili (KE)
     "ta", // Tamil (IN)
-    "tr", // Turkish (TR) - default
+    "tr", // Turkish (TR)
     "ur", // Urdu (PK)
     "uz", // Uzbek (UZ)
     "it", // Italian (IT)
     "am", // Amharic (ET)
     "ha", // Hausa (NG)
     "so", // Somali (SO)
+    "ko", // Korean (KR)
+    "ja", // Japanese (JP)
+    "nb", // Norwegian Bokmål (NO)
+    "ps", // Pashto (AF)
+    "sv", // Swedish (SE)
+    "th", // Thai (TH)
   ],
 
   // Used when no locale matches
