@@ -4,7 +4,7 @@ import * as React from "react";
 import { useState, useTransition } from "react";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
-import { FaEnvelope, FaTwitter, FaInstagram, FaFacebook } from "react-icons/fa";
+import { FaEnvelope, FaTiktok, FaInstagram } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { subscribeUser } from "@/app/actions";
 import { Link } from "@/i18n/navigation";
@@ -12,8 +12,8 @@ import { Link } from "@/i18n/navigation";
 export default function Footer() {
   const searchParams = useSearchParams();
   const isEmbedded = searchParams.has("embedded");
-  
- 
+
+
 
   const currentYear = new Date().getFullYear();
   const [isPending, startTransition] = useTransition();
@@ -76,26 +76,26 @@ export default function Footer() {
             {/* Social Links */}
             <div className="flex gap-4">
               <a
-                href="#"
+                href="https://www.tiktok.com/@haccoo.dev"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
-                aria-label="Twitter"
+                aria-label="TikTok"
               >
-                <FaTwitter className="w-5 h-5" />
+                <FaTiktok className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/haccoo.dev"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
                 aria-label="Instagram"
               >
                 <FaInstagram className="w-5 h-5" />
               </a>
-              <a
+              {/* <a
                 href="#"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
                 aria-label="Facebook"
               >
                 <FaFacebook className="w-5 h-5" />
-              </a>
+              </a> */}
               <a
                 href="mailto:info@haccoo.dev"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
@@ -173,11 +173,10 @@ export default function Footer() {
               {/* Message */}
               {message && (
                 <div
-                  className={`px-4 py-2 rounded-lg text-sm font-medium ${
-                    message.type === "success"
-                      ? "bg-waqt-primary/20 text-waqt-primary border border-waqt-primary/30"
-                      : "bg-red-500/20 text-red-400 border border-red-500/30"
-                  }`}
+                  className={`px-4 py-2 rounded-lg text-sm font-medium ${message.type === "success"
+                    ? "bg-waqt-primary/20 text-waqt-primary border border-waqt-primary/30"
+                    : "bg-red-500/20 text-red-400 border border-red-500/30"
+                    }`}
                 >
                   {message.text}
                 </div>
