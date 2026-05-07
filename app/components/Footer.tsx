@@ -77,6 +77,8 @@ export default function Footer() {
             <div className="flex gap-4">
               <a
                 href="https://www.tiktok.com/@haccoo.dev"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
                 aria-label="TikTok"
               >
@@ -84,6 +86,8 @@ export default function Footer() {
               </a>
               <a
                 href="https://www.instagram.com/haccoo.dev"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
                 aria-label="Instagram"
               >
