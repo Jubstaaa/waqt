@@ -4,17 +4,23 @@ import LegalPageHeader from "../../components/LegalPageHeader";
 import SupportContent from "../../components/SupportContent";
 import { Suspense } from "react";
 import { generateCanonicalUrl, generateHreflangAlternates } from "@/lib/hreflang";
+import { routing } from "@/i18n/routing";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "support.metadata" });
+
+  const hreflangAlternates = generateHreflangAlternates("/support");
 
   return {
     title: t("title"),
     description: t("description"),
     alternates: {
       canonical: generateCanonicalUrl(locale, "/support"),
-      languages: generateHreflangAlternates("/support"),
+      languages: {
+        ...hreflangAlternates,
+        "x-default": generateCanonicalUrl(routing.defaultLocale, "/support"),
+      },
     },
   };
 }

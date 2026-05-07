@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 31536000, // 1 yıl cache
   },
   compress: true,
+  trailingSlash: true,
   poweredByHeader: false,
   // Modern JS bundle - legacy polyfill'ler azaltılır
   experimental: {

@@ -14,6 +14,7 @@ import type { Metadata } from "next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import "../globals.css";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+import { generateCanonicalUrl } from "@/lib/hreflang";
 
 const nunito = Nunito({
   variable: "--font-nunito",
@@ -58,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: t("openGraph.description"),
       type: t("openGraph.type") as "website",
       locale: t("openGraph.locale"),
-      url: `https://waqt.haccoo.dev`,
+      url: generateCanonicalUrl(locale, "/"),
       siteName: "WAQT",
     },
     twitter: {

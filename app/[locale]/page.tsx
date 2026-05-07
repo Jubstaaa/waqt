@@ -5,6 +5,7 @@ import CTA from "../components/CTA";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { generateCanonicalUrl, generateHreflangAlternates } from "@/lib/hreflang";
+import { routing } from "@/i18n/routing";
 
 export async function generateMetadata({
   params,
@@ -13,10 +14,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
 
+  const hreflangAlternates = generateHreflangAlternates("/");
+
   return {
     alternates: {
       canonical: generateCanonicalUrl(locale, "/"),
-      languages: generateHreflangAlternates("/"),
+      languages: {
+        ...hreflangAlternates,
+        "x-default": generateCanonicalUrl(routing.defaultLocale, "/"),
+      },
     },
   };
 }

@@ -11,16 +11,16 @@ export function generateHreflangAlternates(path: string) {
   routing.locales.forEach((locale) => {
     // Default locale için path'e locale ekleme
     if (locale === routing.defaultLocale) {
-      languages[locale] = `${baseUrl}${cleanPath === "/" ? "" : cleanPath}`;
+      languages[locale] = `${baseUrl}${cleanPath === "/" ? "/" : cleanPath + "/"}`;
     } else {
       languages[locale] = `${baseUrl}/${locale}${
-        cleanPath === "/" ? "" : cleanPath
+        cleanPath === "/" ? "/" : cleanPath + "/"
       }`;
     }
   });
 
   // x-default genelde İngilizce veya dil seçimi olmayan ana sayfa olur
-  languages["x-default"] = `${baseUrl}${cleanPath === "/" ? "" : cleanPath}`;
+  languages["x-default"] = `${baseUrl}${cleanPath === "/" ? "/" : cleanPath + "/"}`;
 
   return languages;
 }
@@ -31,8 +31,8 @@ export function generateCanonicalUrl(locale: string, path: string) {
   // Default locale için path'e locale ekleme
   const canonicalPath =
     locale === routing.defaultLocale
-      ? `${cleanPath === "/" ? "" : cleanPath}`
-      : `/${locale}${cleanPath === "/" ? "" : cleanPath}`;
+      ? `${cleanPath === "/" ? "/" : cleanPath + "/"}`
+      : `/${locale}${cleanPath === "/" ? "/" : cleanPath + "/"}`;
 
   return `${baseUrl}${canonicalPath}`;
 }

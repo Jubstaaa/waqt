@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 
 const baseUrl = "https://waqt.haccoo.dev";
+const lastModifiedDate = new Date("2025-05-01");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const sitemapEntries: MetadataRoute.Sitemap = [];
@@ -12,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     sitemapEntries.push({
       url: `${baseUrl}${path}`,
-      lastModified: new Date(),
+      lastModified: lastModifiedDate,
       changeFrequency: "daily",
       priority: 1.0,
     });
@@ -26,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         locale === routing.defaultLocale ? route : `/${locale}${route}`;
       sitemapEntries.push({
         url: `${baseUrl}${path}`,
-        lastModified: new Date(),
+        lastModified: lastModifiedDate,
         changeFrequency: "monthly",
         priority: 0.8,
       });
