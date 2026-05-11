@@ -42,7 +42,7 @@
                 "label": "Språk"
             },
             "methods": {
-                "value": "24",
+                "value": "25",
                 "label": "Metoder"
             },
             "free": {
@@ -60,7 +60,7 @@
                 "description": "Få exakta bönetider med nedräkning och en omfattande kalendervy. Spåra både gregorianska och Hijri-datum med integrerade bönascheman.",
                 "highlights": [
                     "Nedräkning i realtid",
-                    "24 beräkningsmetoder",
+                    "25 beräkningsmetoder",
                     "Dubbel kalendervy",
                     "Platsbaserade tider"
                 ]
@@ -234,7 +234,7 @@
                 },
                 "2": {
                     "question": "Hur beräknas bönetider?",
-                    "answer": "WAQT beräknar bönetider med hjälp av 24 olika beräkningsmetoder. Dessa metoder är optimerade för olika islamiska tankeskolor och geografiska regioner. Du kan välja den metod som passar dig bäst i appen."
+                    "answer": "WAQT beräknar bönetider med hjälp av 25 olika beräkningsmetoder. Dessa metoder är optimerade för olika islamiska tankeskolor och geografiska regioner. Du kan välja den metod som passar dig bäst i appen."
                 },
                 "3": {
                     "question": "Hur kan jag hitta Qibla-riktningen?",

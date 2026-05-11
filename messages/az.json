@@ -42,7 +42,7 @@
         "label": "Dil"
       },
       "methods": {
-        "value": "24",
+        "value": "25",
         "label": "Metod"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Geri sayım sayğacları və hərtərəfli təqvim görünüşü ilə dəqiq namaz vaxtlarını əldə edin. Qriqorian və Hicri tarixləri inteqrasiya edilmiş namaz cədvəlləri ilə izləyin.",
         "highlights": [
           "Real vaxt geri sayım",
-          "24 hesablama metodu",
+          "25 hesablama metodu",
           "İkili təqvim görünüşü",
           "Yerə əsaslanan vaxtlar"
         ]

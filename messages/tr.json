@@ -42,7 +42,7 @@
         "label": "Dil"
       },
       "methods": {
-        "value": "24",
+        "value": "25",
         "label": "Yöntem"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Geri sayım sayaçları ve kapsamlı takvim görünümü ile hassas namaz vakitlerini alın. Miladi ve Hicri tarihleri entegre namaz programları ile takip edin.",
         "highlights": [
           "Gerçek zamanlı geri sayım",
-          "24 hesaplama yöntemi",
+          "25 hesaplama yöntemi",
           "Çift takvim görünümü",
           "Konuma dayalı vakitler"
         ]
@@ -234,7 +234,7 @@
         },
         "2": {
           "question": "Namaz vakitleri nasıl hesaplanıyor?",
-          "answer": "WAQT, 24 farklı hesaplama yöntemi kullanarak namaz vakitlerini hesaplar. Bu yöntemler farklı İslami mezhepler ve coğrafi bölgeler için optimize edilmiştir. Uygulama içinde size en uygun yöntemi seçebilirsiniz."
+          "answer": "WAQT, 25 farklı hesaplama yöntemi kullanarak namaz vakitlerini hesaplar. Bu yöntemler farklı İslami mezhepler ve coğrafi bölgeler için optimize edilmiştir. Uygulama içinde size en uygun yöntemi seçebilirsiniz."
         },
         "3": {
           "question": "Kıble yönünü nasıl bulabilirim?",

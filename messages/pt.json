@@ -42,7 +42,7 @@
         "label": "Idiomas"
       },
       "methods": {
-        "value": "24",
+        "value": "25",
         "label": "Métodos"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Obtenha horários de oração precisos com temporizadores de contagem regressiva e uma visualização completa do calendário. Acompanhe datas gregorianas e hijri com horários de oração integrados.",
         "highlights": [
           "Contagem regressiva em tempo real",
-          "24 métodos de cálculo",
+          "25 métodos de cálculo",
           "Visualização de calendário dupla",
           "Horários baseados em localização"
         ]

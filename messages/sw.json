@@ -42,7 +42,7 @@
         "label": "Lugha"
       },
       "methods": {
-        "value": "24",
+        "value": "25",
         "label": "Mbinu"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Pata nyakati sahihi za swala na vihesabu vya muda uliobaki na muonekano kamili wa kalenda. Fuatilia tarehe za Gregorian na Hijri na ratiba za swala zilizounganishwa.",
         "highlights": [
           "Kuhesabu muda uliobaki kwa wakati halisi",
-          "Mbinu 24 za kuhesabu",
+          "Mbinu 25 za kuhesabu",
           "Muonekano wa kalenda mbili",
           "Nyakati kulingana na eneo"
         ]

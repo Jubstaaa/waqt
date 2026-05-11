@@ -42,7 +42,7 @@
         "label": "Jezici"
       },
       "methods": {
-        "value": "24",
+        "value": "25",
         "label": "Metode"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Dobijte precizna vremena namaza sa odbrojavanjem i sveobuhvatnim prikazom kalendara. Pratite i gregorijanske i hidžretske datume sa integriranim rasporedima namaza.",
         "highlights": [
           "Odbrojavanje u realnom vremenu",
-          "24 metoda izračuna",
+          "25 metoda izračuna",
           "Dvostruki prikaz kalendara",
           "Vremena bazirana na lokaciji"
         ]
