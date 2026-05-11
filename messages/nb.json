@@ -42,7 +42,7 @@
                 "label": "Språk"
             },
             "methods": {
-                "value": "22",
+                "value": "24",
                 "label": "Metoder"
             },
             "free": {
@@ -60,7 +60,7 @@
                 "description": "Få presise bønnetider med nedtelling og en omfattende kalendervisning. Spor både gregorianske og Hijri-datoer med integrerte bønneplaner.",
                 "highlights": [
                     "Sanntidsnedtelling",
-                    "22 beregningsmetoder",
+                    "24 beregningsmetoder",
                     "Dobbel kalendervisning",
                     "Stedsbaserte tider"
                 ]
@@ -234,7 +234,7 @@
                 },
                 "2": {
                     "question": "Hvordan beregnes bønnetider?",
-                    "answer": "WAQT beregner bønnetider ved hjelp av 22 forskjellige beregningsmetoder. Disse metodene er optimalisert for forskjellige islamske tankeskoler og geografiske regioner. Du kan velge metoden som passer deg best i appen."
+                    "answer": "WAQT beregner bønnetider ved hjelp av 24 forskjellige beregningsmetoder. Disse metodene er optimalisert for forskjellige islamske tankeskoler og geografiske regioner. Du kan velge metoden som passer deg best i appen."
                 },
                 "3": {
                     "question": "Hvordan kan jeg finne Qibla-retningen?",

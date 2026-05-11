@@ -42,7 +42,7 @@
         "label": "Langues"
       },
       "methods": {
-        "value": "22",
+        "value": "24",
         "label": "Méthodes"
       },
       "free": {
@@ -60,7 +60,7 @@
         "description": "Obtenez des heures de prière précises avec des compteurs à rebours et une vue calendrier complète. Suivez les dates grégoriennes et hijri avec des horaires de prière intégrés.",
         "highlights": [
           "Compte à rebours en temps réel",
-          "22 méthodes de calcul",
+          "24 méthodes de calcul",
           "Vue calendrier double",
           "Heures basées sur la localisation"
         ]
