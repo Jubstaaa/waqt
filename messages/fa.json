@@ -179,23 +179,7 @@
       "privacy": "سیاست حریم خصوصی",
       "terms": "شرایط و ضوابط"
     },
-    "newsletter": {
-      "title": "به‌روز بمانید",
-      "description": "هنگامی که WAQT در پلتفرم شما راه‌اندازی می‌شود، مطلع شوید",
-      "placeholder": "your@email.com",
-      "submit": "به من اطلاع دهید",
-      "subscribing": "در حال اشتراک...",
-      "successMessage": "با موفقیت مشترک شدید! 🎉",
-      "errorMessage": "مشکلی پیش آمد"
-    },
     "copyright": "© {year} WAQT. ساخته شده با ❤️ توسط"
-  },
-  "actions": {
-    "emailRequired": "ایمیل الزامی است",
-    "nameRequired": "نام الزامی است",
-    "messageRequired": "پیام الزامی است",
-    "somethingWrong": "مشکلی پیش آمد",
-    "connectionError": "خطای اتصال رخ داد"
   },
   "privacy": {
     "title": "سیاست حریم خصوصی",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "تماس با ما",
-      "description": "برای هر سوال، پیشنهاد یا بازخوردی با ما تماس بگیرید. خوشحال می‌شویم به شما کمک کنیم.",
-      "form": {
-        "name": {
-          "label": "نام",
-          "placeholder": "نام شما"
-        },
-        "email": {
-          "label": "ایمیل",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "موضوع",
-          "placeholder": "موضوع پیام شما (اختیاری)"
-        },
-        "message": {
-          "label": "پیام",
-          "placeholder": "پیام خود را اینجا بنویسید..."
-        },
-        "submit": "ارسال",
-        "submitting": "در حال ارسال..."
-      },
-      "successMessage": "پیام شما با موفقیت ارسال شد! در اسرع وقت به شما پاسخ خواهیم داد. 🎉",
-      "errorMessage": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+      "description": "برای هر سوال، پیشنهاد یا بازخوردی با ما تماس بگیرید. خوشحال می‌شویم به شما کمک کنیم."
     }
   }
 }

@@ -179,23 +179,7 @@
       "privacy": "سیاسەتی تایبەتمەندی",
       "terms": "مەرج و بەڵگە"
     },
-    "newsletter": {
-      "title": "بەدواداچوون بکە",
-      "description": "ئاگادار ببە کاتێک WAQT لە پلاتفۆرمەکەت دەستپێدەکات",
-      "placeholder": "your@email.com",
-      "submit": "ئاگادارم بکەرەوە",
-      "subscribing": "بەشداریکردن...",
-      "successMessage": "بە سەرکەوتوویی بەشداری کرا! 🎉",
-      "errorMessage": "شتێک هەڵە بوو"
-    },
     "copyright": "© {year} WAQT. دروستکراو لەگەڵ ❤️ لەلایەن"
-  },
-  "actions": {
-    "emailRequired": "ئیمەیڵ پێویستە",
-    "nameRequired": "ناو پێویستە",
-    "messageRequired": "پەیام پێویستە",
-    "somethingWrong": "شتێک هەڵە بوو",
-    "connectionError": "هەڵەی پەیوەندی ڕوویدا"
   },
   "privacy": {
     "title": "سیاسەتی تایبەتمەندی",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "پەیوەندیمان پێوە بکە",
-      "description": "بۆ هەر پرسیار، پێشنیار یان وەڵامدانەوەیەک لێمان پێوە بکە. دڵخۆش دەبین بۆ یارمەتیتان.",
-      "form": {
-        "name": {
-          "label": "ناو",
-          "placeholder": "ناوەکەت"
-        },
-        "email": {
-          "label": "ئیمەیڵ",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "بابەت",
-          "placeholder": "بابەتی پەیامەکەت (دڵخۆش)"
-        },
-        "message": {
-          "label": "پەیام",
-          "placeholder": "پەیامەکەت لێرە بنووسە..."
-        },
-        "submit": "نێردن",
-        "submitting": "دەنێردرێت..."
-      },
-      "successMessage": "پەیامەکەت بە سەرکەوتوویی نێردرا! بە زوترین کات دەگەڕێینەوە. 🎉",
-      "errorMessage": "شتێک هەڵە بوو. تکایە دووبارە هەوڵ بدە."
+      "description": "بۆ هەر پرسیار، پێشنیار یان وەڵامدانەوەیەک لێمان پێوە بکە. دڵخۆش دەبین بۆ یارمەتیتان."
     }
   }
 }

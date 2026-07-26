@@ -179,23 +179,7 @@
       "privacy": "Sera ya Faragha",
       "terms": "Masharti na Hali"
     },
-    "newsletter": {
-      "title": "Endelea Kusasishwa",
-      "description": "Pata arifa wakati WAQT inapozinduliwa kwenye jukwaa lako",
-      "placeholder": "your@email.com",
-      "submit": "Nijulishe",
-      "subscribing": "Inajisajili...",
-      "successMessage": "Umejisajili kwa mafanikio! 🎉",
-      "errorMessage": "Kitu kimeshindikana"
-    },
     "copyright": "© {year} WAQT. Imeundwa na ❤️ na"
-  },
-  "actions": {
-    "emailRequired": "Barua pepe inahitajika",
-    "nameRequired": "Jina linahitajika",
-    "messageRequired": "Ujumbe unahitajika",
-    "somethingWrong": "Kitu kimeshindikana",
-    "connectionError": "Hitilafu ya muunganisho imetokea"
   },
   "privacy": {
     "title": "Sera ya Faragha",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Wasiliana Nasi",
-      "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia.",
-      "form": {
-        "name": {
-          "label": "Jina",
-          "placeholder": "Jina lako"
-        },
-        "email": {
-          "label": "Barua pepe",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Somo",
-          "placeholder": "Somo la ujumbe wako (si lazima)"
-        },
-        "message": {
-          "label": "Ujumbe",
-          "placeholder": "Andika ujumbe wako hapa..."
-        },
-        "submit": "Tuma",
-        "submitting": "Inatumwa..."
-      },
-      "successMessage": "Ujumbe wako umetumwa kwa mafanikio! Tutawasiliana nawe haraka iwezekanavyo. 🎉",
-      "errorMessage": "Kitu kimeshindikana. Tafadhali jaribu tena."
+      "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia."
     }
   }
 }

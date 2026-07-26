@@ -179,23 +179,7 @@
       "privacy": "गोपनीयता नीति",
       "terms": "नियम और शर्तें"
     },
-    "newsletter": {
-      "title": "अपडेट रहें",
-      "description": "जब WAQT आपके प्लेटफ़ॉर्म पर लॉन्च हो तो सूचित करें",
-      "placeholder": "your@email.com",
-      "submit": "मुझे सूचित करें",
-      "subscribing": "सदस्यता ले रहे हैं...",
-      "successMessage": "सफलतापूर्वक सदस्यता ली गई! 🎉",
-      "errorMessage": "कुछ गलत हो गया"
-    },
     "copyright": "© {year} WAQT. ❤️ से बनाया गया"
-  },
-  "actions": {
-    "emailRequired": "ईमेल आवश्यक है",
-    "nameRequired": "नाम आवश्यक है",
-    "messageRequired": "संदेश आवश्यक है",
-    "somethingWrong": "कुछ गलत हो गया",
-    "connectionError": "कनेक्शन त्रुटि हुई"
   },
   "privacy": {
     "title": "गोपनीयता नीति",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "हमसे संपर्क करें",
-      "description": "किसी भी प्रश्न, सुझाव या प्रतिक्रिया के लिए हमसे संपर्क करने में संकोच न करें। हम आपकी मदद करने में खुश होंगे।",
-      "form": {
-        "name": {
-          "label": "नाम",
-          "placeholder": "आपका नाम"
-        },
-        "email": {
-          "label": "ईमेल",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "विषय",
-          "placeholder": "आपके संदेश का विषय (वैकल्पिक)"
-        },
-        "message": {
-          "label": "संदेश",
-          "placeholder": "अपना संदेश यहाँ लिखें..."
-        },
-        "submit": "भेजें",
-        "submitting": "भेजा जा रहा है..."
-      },
-      "successMessage": "आपका संदेश सफलतापूर्वक भेजा गया है! हम जल्द से जल्द आपसे संपर्क करेंगे। 🎉",
-      "errorMessage": "कुछ गलत हो गया। कृपया पुनः प्रयास करें।"
+      "description": "किसी भी प्रश्न, सुझाव या प्रतिक्रिया के लिए हमसे संपर्क करने में संकोच न करें। हम आपकी मदद करने में खुश होंगे।"
     }
   }
 }

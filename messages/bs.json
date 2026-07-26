@@ -179,23 +179,7 @@
       "privacy": "Politika Privatnosti",
       "terms": "Uslovi i Odredbe"
     },
-    "newsletter": {
-      "title": "Ostanite Ažurni",
-      "description": "Budite obaviješteni kada se WAQT pokrene na vašoj platformi",
-      "placeholder": "vas@email.com",
-      "submit": "Obavijesti Me",
-      "subscribing": "Pretplaćivanje...",
-      "successMessage": "Uspješno pretplaćeno! 🎉",
-      "errorMessage": "Nešto je pošlo po zlu"
-    },
     "copyright": "© {year} WAQT. Napravljeno sa ❤️ od"
-  },
-  "actions": {
-    "emailRequired": "Email je obavezan",
-    "nameRequired": "Ime je obavezno",
-    "messageRequired": "Poruka je obavezna",
-    "somethingWrong": "Nešto je pošlo po zlu",
-    "connectionError": "Došlo je do greške u vezi"
   },
   "privacy": {
     "title": "Politika Privatnosti",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Kontaktirajte Nas",
-      "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći.",
-      "form": {
-        "name": {
-          "label": "Ime",
-          "placeholder": "Vaše ime"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Predmet",
-          "placeholder": "Predmet vaše poruke (opcionalno)"
-        },
-        "message": {
-          "label": "Poruka",
-          "placeholder": "Napišite vašu poruku ovdje..."
-        },
-        "submit": "Pošalji",
-        "submitting": "Slanje..."
-      },
-      "successMessage": "Vaša poruka je uspješno poslana! Kontaktirat ćemo vas što je prije moguće. 🎉",
-      "errorMessage": "Nešto je pošlo po zlu. Molimo pokušajte ponovo."
+      "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći."
     }
   }
 }

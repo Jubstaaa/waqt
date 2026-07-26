@@ -42,6 +42,6 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: "en",
 
-  // Don't prefix default locale in URL (e.g., /about instead of /tr/about)
-  localePrefix: "as-needed",
+  // Static export has no middleware, so every locale needs an explicit prefix.
+  localePrefix: "always",
 });

@@ -179,23 +179,7 @@
       "privacy": "የግላዊነት ፖሊሲ",
       "terms": "ውሎች እና ሁኔታዎች"
     },
-    "newsletter": {
-      "title": "ዘመናዊ ይሁኑ",
-      "description": "WAQT በመድረክዎ ላይ ሲጀመር ማሳወቂያ ያግኙ",
-      "placeholder": "your@email.com",
-      "submit": "አሳውቀኝ",
-      "subscribing": "በመመዝገብ ላይ...",
-      "successMessage": "በተሳካ ሁኔታ ተመዝግቧል! 🎉",
-      "errorMessage": "አንድ ነገር ተሳስቷል"
-    },
     "copyright": "© {year} WAQT. በ ❤️ ተሰርቷል"
-  },
-  "actions": {
-    "emailRequired": "ኢሜይል ያስፈልጋል",
-    "nameRequired": "ስም ያስፈልጋል",
-    "messageRequired": "መልእክት ያስፈልጋል",
-    "somethingWrong": "አንድ ነገር ተሳስቷል",
-    "connectionError": "የግንኙነት ስህተት ተፈጥሯል"
   },
   "privacy": {
     "title": "የግላዊነት ፖሊሲ",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "ያግኙን",
-      "description": "ለማንኛውም ጥያቄ፣ ሀሳብ ወይም አስተያየት ያግኙን አትዘገዩ። እርስዎን ለመርዳት ደስተኞች ነን።",
-      "form": {
-        "name": {
-          "label": "ስም",
-          "placeholder": "የእርስዎ ስም"
-        },
-        "email": {
-          "label": "ኢሜይል",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "ርዕስ",
-          "placeholder": "የመልእክትዎ ርዕስ (አማራጭ)"
-        },
-        "message": {
-          "label": "መልእክት",
-          "placeholder": "መልእክትዎን እዚህ ይጻፉ..."
-        },
-        "submit": "ላክ",
-        "submitting": "በመላክ ላይ..."
-      },
-      "successMessage": "መልእክትዎ በተሳካ ሁኔታ ተልኳል! በተቻለ ፍጥነት እንመለስልዎታለን። 🎉",
-      "errorMessage": "አንድ ነገር ተሳስቷል። እባክዎ እንደገና ይሞክሩ።"
+      "description": "ለማንኛውም ጥያቄ፣ ሀሳብ ወይም አስተያየት ያግኙን አትዘገዩ። እርስዎን ለመርዳት ደስተኞች ነን።"
     }
   }
 }

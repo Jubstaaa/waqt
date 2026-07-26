@@ -11,7 +11,6 @@ import { routing } from "@/i18n/routing";
 import Footer from "../components/Footer";
 import { Nunito } from "next/font/google";
 import type { Metadata } from "next";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import "../globals.css";
 import LanguageSwitcher from "../components/LanguageSwitcher";
 import { generateCanonicalUrl } from "@/lib/hreflang";
@@ -99,7 +98,6 @@ export default async function LocaleLayout({ children, params }: Props) {
             <Footer />
           </React.Suspense>
         </NextIntlClientProvider>
-        <GoogleAnalytics gaId="G-V6TC9TR2MZ" />
       </body>
     </html>
   );

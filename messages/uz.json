@@ -179,23 +179,7 @@
       "privacy": "Maxfiylik Siyosati",
       "terms": "Shartlar va Qoidalar"
     },
-    "newsletter": {
-      "title": "Yangilanishlarda Qoling",
-      "description": "WAQT platformangizda ishga tushganda xabar oling",
-      "placeholder": "your@email.com",
-      "submit": "Menga Xabar Bering",
-      "subscribing": "Obuna bo'lish...",
-      "successMessage": "Muvaffaqiyatli obuna bo'ldingiz! 🎉",
-      "errorMessage": "Nimadir noto'g'ri ketdi"
-    },
     "copyright": "© {year} WAQT. ❤️ bilan yaratilgan"
-  },
-  "actions": {
-    "emailRequired": "Email talab qilinadi",
-    "nameRequired": "Ism talab qilinadi",
-    "messageRequired": "Xabar talab qilinadi",
-    "somethingWrong": "Nimadir noto'g'ri ketdi",
-    "connectionError": "Ulanish xatosi yuz berdi"
   },
   "privacy": {
     "title": "Maxfiylik Siyosati",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Biz bilan Bog'laning",
-      "description": "Har qanday savol, taklif yoki fikr-mulohaza uchun biz bilan bog'lanishdan tortinmang. Sizga yordam berishdan xursandmiz.",
-      "form": {
-        "name": {
-          "label": "Ism",
-          "placeholder": "Ismingiz"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Mavzu",
-          "placeholder": "Xabaringizning mavzusi (ixtiyoriy)"
-        },
-        "message": {
-          "label": "Xabar",
-          "placeholder": "Xabaringizni bu yerga yozing..."
-        },
-        "submit": "Yuborish",
-        "submitting": "Yuborilmoqda..."
-      },
-      "successMessage": "Xabaringiz muvaffaqiyatli yuborildi! Biz sizga imkon qadar tezroq javob beramiz. 🎉",
-      "errorMessage": "Nimadir noto'g'ri ketdi. Iltimos, qayta urinib ko'ring."
+      "description": "Har qanday savol, taklif yoki fikr-mulohaza uchun biz bilan bog'lanishdan tortinmang. Sizga yordam berishdan xursandmiz."
     }
   }
 }
