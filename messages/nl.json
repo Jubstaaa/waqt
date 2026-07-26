@@ -179,23 +179,7 @@
       "privacy": "Privacybeleid",
       "terms": "Voorwaarden"
     },
-    "newsletter": {
-      "title": "Blijf Op de Hoogte",
-      "description": "Krijg een melding wanneer WAQT wordt gelanceerd op je platform",
-      "placeholder": "your@email.com",
-      "submit": "Laat Me Weten",
-      "subscribing": "Abonneren...",
-      "successMessage": "Succesvol geabonneerd! 🎉",
-      "errorMessage": "Er is iets misgegaan"
-    },
     "copyright": "© {year} WAQT. Gemaakt met ❤️ door"
-  },
-  "actions": {
-    "emailRequired": "E-mail is verplicht",
-    "nameRequired": "Naam is verplicht",
-    "messageRequired": "Bericht is verplicht",
-    "somethingWrong": "Er is iets misgegaan",
-    "connectionError": "Er is een verbindingsfout opgetreden"
   },
   "privacy": {
     "title": "Privacybeleid",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Neem Contact Op",
-      "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag.",
-      "form": {
-        "name": {
-          "label": "Naam",
-          "placeholder": "Uw naam"
-        },
-        "email": {
-          "label": "E-mail",
-          "placeholder": "uw@email.com"
-        },
-        "subject": {
-          "label": "Onderwerp",
-          "placeholder": "Onderwerp van uw bericht (optioneel)"
-        },
-        "message": {
-          "label": "Bericht",
-          "placeholder": "Schrijf uw bericht hier..."
-        },
-        "submit": "Verzenden",
-        "submitting": "Verzenden..."
-      },
-      "successMessage": "Uw bericht is succesvol verzonden! We nemen zo spoedig mogelijk contact met u op. 🎉",
-      "errorMessage": "Er is iets misgegaan. Probeer het opnieuw."
+      "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag."
     }
   }
 }

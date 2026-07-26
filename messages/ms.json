@@ -179,23 +179,7 @@
       "privacy": "Dasar Privasi",
       "terms": "Terma & Syarat"
     },
-    "newsletter": {
-      "title": "Kekal Dikemaskini",
-      "description": "Dapatkan pemberitahuan apabila WAQT dilancarkan di platform anda",
-      "placeholder": "your@email.com",
-      "submit": "Beritahu Saya",
-      "subscribing": "Melanggan...",
-      "successMessage": "Berjaya melanggan! 🎉",
-      "errorMessage": "Sesuatu telah berlaku"
-    },
     "copyright": "© {year} WAQT. Dibuat dengan ❤️ oleh"
-  },
-  "actions": {
-    "emailRequired": "E-mel diperlukan",
-    "nameRequired": "Nama diperlukan",
-    "messageRequired": "Mesej diperlukan",
-    "somethingWrong": "Sesuatu telah berlaku",
-    "connectionError": "Ralat sambungan berlaku"
   },
   "privacy": {
     "title": "Dasar Privasi",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Hubungi Kami",
-      "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda.",
-      "form": {
-        "name": {
-          "label": "Nama",
-          "placeholder": "Nama anda"
-        },
-        "email": {
-          "label": "E-mel",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Subjek",
-          "placeholder": "Subjek mesej anda (pilihan)"
-        },
-        "message": {
-          "label": "Mesej",
-          "placeholder": "Tulis mesej anda di sini..."
-        },
-        "submit": "Hantar",
-        "submitting": "Menghantar..."
-      },
-      "successMessage": "Mesej anda berjaya dihantar! Kami akan menghubungi anda secepat mungkin. 🎉",
-      "errorMessage": "Sesuatu telah berlaku. Sila cuba lagi."
+      "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda."
     }
   }
 }

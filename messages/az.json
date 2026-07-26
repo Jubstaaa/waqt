@@ -179,23 +179,7 @@
       "privacy": "Məxfilik Siyasəti",
       "terms": "Şərtlər və Qaydalar"
     },
-    "newsletter": {
-      "title": "Güncel Qalın",
-      "description": "WAQT platformunuzda buraxıldıqda bildiriş alın",
-      "placeholder": "sizin@email.com",
-      "submit": "Mənə Xəbər Ver",
-      "subscribing": "Abunə olunur...",
-      "successMessage": "Uğurla abunə olundu! 🎉",
-      "errorMessage": "Nəsə səhv getdi"
-    },
     "copyright": "© {year} WAQT. ❤️ ilə hazırlanıb"
-  },
-  "actions": {
-    "emailRequired": "E-poçt tələb olunur",
-    "nameRequired": "Ad tələb olunur",
-    "messageRequired": "Mesaj tələb olunur",
-    "somethingWrong": "Nəsə səhv getdi",
-    "connectionError": "Bağlantı xətası baş verdi"
   },
   "privacy": {
     "title": "Məxfilik Siyasəti",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Bizimlə Əlaqə",
-      "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq.",
-      "form": {
-        "name": {
-          "label": "Ad",
-          "placeholder": "Adınız"
-        },
-        "email": {
-          "label": "E-poçt",
-          "placeholder": "sizin@email.com"
-        },
-        "subject": {
-          "label": "Mövzu",
-          "placeholder": "Mesajınızın mövzusu (istəyə bağlı)"
-        },
-        "message": {
-          "label": "Mesaj",
-          "placeholder": "Mesajınızı buraya yazın..."
-        },
-        "submit": "Göndər",
-        "submitting": "Göndərilir..."
-      },
-      "successMessage": "Mesajınız uğurla göndərildi! Mümkün qədər tez sizə cavab verəcəyik. 🎉",
-      "errorMessage": "Nəsə səhv getdi. Zəhmət olmasa yenidən cəhd edin."
+      "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq."
     }
   }
 }

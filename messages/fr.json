@@ -179,23 +179,7 @@
       "privacy": "Politique de Confidentialité",
       "terms": "Conditions Générales"
     },
-    "newsletter": {
-      "title": "Restez Informé",
-      "description": "Soyez notifié lorsque WAQT sera lancé sur votre plateforme",
-      "placeholder": "votre@email.com",
-      "submit": "Me Notifier",
-      "subscribing": "Abonnement...",
-      "successMessage": "Abonnement réussi ! 🎉",
-      "errorMessage": "Quelque chose s'est mal passé"
-    },
     "copyright": "© {year} WAQT. Fait avec ❤️ par"
-  },
-  "actions": {
-    "emailRequired": "L'email est requis",
-    "nameRequired": "Le nom est requis",
-    "messageRequired": "Le message est requis",
-    "somethingWrong": "Quelque chose s'est mal passé",
-    "connectionError": "Une erreur de connexion s'est produite"
   },
   "privacy": {
     "title": "Politique de Confidentialité",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Contactez-Nous",
-      "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider.",
-      "form": {
-        "name": {
-          "label": "Nom",
-          "placeholder": "Votre nom"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "votre@email.com"
-        },
-        "subject": {
-          "label": "Sujet",
-          "placeholder": "Sujet de votre message (optionnel)"
-        },
-        "message": {
-          "label": "Message",
-          "placeholder": "Écrivez votre message ici..."
-        },
-        "submit": "Envoyer",
-        "submitting": "Envoi en cours..."
-      },
-      "successMessage": "Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais. 🎉",
-      "errorMessage": "Quelque chose s'est mal passé. Veuillez réessayer."
+      "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider."
     }
   }
 }

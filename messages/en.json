@@ -179,23 +179,7 @@
       "privacy": "Privacy Policy",
       "terms": "Terms & Conditions"
     },
-    "newsletter": {
-      "title": "Stay Updated",
-      "description": "Subscribe to get the latest updates and features from WAQT",
-      "placeholder": "your@email.com",
-      "submit": "Subscribe",
-      "subscribing": "Subscribing...",
-      "successMessage": "Successfully subscribed! 🎉",
-      "errorMessage": "Something went wrong"
-    },
     "copyright": "© {year} WAQT. Made with ❤️ by"
-  },
-  "actions": {
-    "emailRequired": "Email is required",
-    "nameRequired": "Name is required",
-    "messageRequired": "Message is required",
-    "somethingWrong": "Something went wrong",
-    "connectionError": "Connection error occurred"
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Contact Us",
-      "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you.",
-      "form": {
-        "name": {
-          "label": "Name",
-          "placeholder": "Your name"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Subject",
-          "placeholder": "Subject of your message (optional)"
-        },
-        "message": {
-          "label": "Message",
-          "placeholder": "Write your message here..."
-        },
-        "submit": "Send",
-        "submitting": "Sending..."
-      },
-      "successMessage": "Your message has been sent successfully! We'll get back to you as soon as possible. 🎉",
-      "errorMessage": "Something went wrong. Please try again."
+      "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you."
     }
   }
 }

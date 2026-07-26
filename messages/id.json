@@ -179,23 +179,7 @@
       "privacy": "Kebijakan Privasi",
       "terms": "Syarat & Ketentuan"
     },
-    "newsletter": {
-      "title": "Tetap Terbarui",
-      "description": "Dapatkan notifikasi ketika WAQT diluncurkan di platform Anda",
-      "placeholder": "your@email.com",
-      "submit": "Beri Tahu Saya",
-      "subscribing": "Berlangganan...",
-      "successMessage": "Berhasil berlangganan! 🎉",
-      "errorMessage": "Terjadi kesalahan"
-    },
     "copyright": "© {year} WAQT. Dibuat dengan ❤️ oleh"
-  },
-  "actions": {
-    "emailRequired": "Email diperlukan",
-    "nameRequired": "Nama diperlukan",
-    "messageRequired": "Pesan diperlukan",
-    "somethingWrong": "Terjadi kesalahan",
-    "connectionError": "Terjadi kesalahan koneksi"
   },
   "privacy": {
     "title": "Kebijakan Privasi",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Hubungi Kami",
-      "description": "Jangan ragu untuk menghubungi kami untuk pertanyaan, saran, atau umpan balik. Kami senang membantu Anda.",
-      "form": {
-        "name": {
-          "label": "Nama",
-          "placeholder": "Nama Anda"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Subjek",
-          "placeholder": "Subjek pesan Anda (opsional)"
-        },
-        "message": {
-          "label": "Pesan",
-          "placeholder": "Tulis pesan Anda di sini..."
-        },
-        "submit": "Kirim",
-        "submitting": "Mengirim..."
-      },
-      "successMessage": "Pesan Anda berhasil dikirim! Kami akan menghubungi Anda sesegera mungkin. 🎉",
-      "errorMessage": "Terjadi kesalahan. Silakan coba lagi."
+      "description": "Jangan ragu untuk menghubungi kami untuk pertanyaan, saran, atau umpan balik. Kami senang membantu Anda."
     }
   }
 }

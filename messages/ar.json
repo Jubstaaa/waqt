@@ -178,23 +178,7 @@
       "privacy": "سياسة الخصوصية",
       "terms": "الشروط والأحكام"
     },
-    "newsletter": {
-      "title": "ابق محدثاً",
-      "description": "احصل على إشعار عند إطلاق WAQT على منصتك",
-      "placeholder": "بريدك@الإلكتروني.com",
-      "submit": "أخبرني",
-      "subscribing": "جاري الاشتراك...",
-      "successMessage": "تم الاشتراك بنجاح! 🎉",
-      "errorMessage": "حدث خطأ ما"
-    },
     "copyright": "© {year} WAQT. صنع بـ ❤️ بواسطة"
-  },
-  "actions": {
-    "emailRequired": "البريد الإلكتروني مطلوب",
-    "nameRequired": "الاسم مطلوب",
-    "messageRequired": "الرسالة مطلوبة",
-    "somethingWrong": "حدث خطأ ما",
-    "connectionError": "حدث خطأ في الاتصال"
   },
   "privacy": {
     "title": "سياسة الخصوصية",
@@ -255,29 +239,7 @@
     },
     "contact": {
       "title": "اتصل بنا",
-      "description": "لا تتردد في الاتصال بنا لأي أسئلة أو اقتراحات أو ملاحظات. يسعدنا مساعدتك.",
-      "form": {
-        "name": {
-          "label": "الاسم",
-          "placeholder": "اسمك"
-        },
-        "email": {
-          "label": "البريد الإلكتروني",
-          "placeholder": "بريدك@الإلكتروني.com"
-        },
-        "subject": {
-          "label": "الموضوع",
-          "placeholder": "موضوع رسالتك (اختياري)"
-        },
-        "message": {
-          "label": "الرسالة",
-          "placeholder": "اكتب رسالتك هنا..."
-        },
-        "submit": "إرسال",
-        "submitting": "جاري الإرسال..."
-      },
-      "successMessage": "تم إرسال رسالتك بنجاح! سنعود إليك في أقرب وقت ممكن. 🎉",
-      "errorMessage": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+      "description": "لا تتردد في الاتصال بنا لأي أسئلة أو اقتراحات أو ملاحظات. يسعدنا مساعدتك."
     }
   }
 }

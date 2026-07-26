@@ -179,23 +179,7 @@
       "privacy": "Datenschutzrichtlinie",
       "terms": "Allgemeine Geschäftsbedingungen"
     },
-    "newsletter": {
-      "title": "Auf dem Laufenden Bleiben",
-      "description": "Erhalten Sie eine Benachrichtigung, wenn WAQT auf Ihrer Plattform veröffentlicht wird",
-      "placeholder": "ihre@email.com",
-      "submit": "Mich Benachrichtigen",
-      "subscribing": "Abonnieren...",
-      "successMessage": "Erfolgreich abonniert! 🎉",
-      "errorMessage": "Etwas ist schief gelaufen"
-    },
     "copyright": "© {year} WAQT. Mit ❤️ gemacht von"
-  },
-  "actions": {
-    "emailRequired": "E-Mail ist erforderlich",
-    "nameRequired": "Name ist erforderlich",
-    "messageRequired": "Nachricht ist erforderlich",
-    "somethingWrong": "Etwas ist schief gelaufen",
-    "connectionError": "Ein Verbindungsfehler ist aufgetreten"
   },
   "privacy": {
     "title": "Datenschutzrichtlinie",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Kontaktieren Sie Uns",
-      "description": "Zögern Sie nicht, uns bei Fragen, Vorschlägen oder Feedback zu kontaktieren. Wir helfen Ihnen gerne.",
-      "form": {
-        "name": {
-          "label": "Name",
-          "placeholder": "Ihr Name"
-        },
-        "email": {
-          "label": "E-Mail",
-          "placeholder": "ihre@email.com"
-        },
-        "subject": {
-          "label": "Betreff",
-          "placeholder": "Betreff Ihrer Nachricht (optional)"
-        },
-        "message": {
-          "label": "Nachricht",
-          "placeholder": "Schreiben Sie Ihre Nachricht hier..."
-        },
-        "submit": "Senden",
-        "submitting": "Wird gesendet..."
-      },
-      "successMessage": "Ihre Nachricht wurde erfolgreich gesendet! Wir werden uns so schnell wie möglich bei Ihnen melden. 🎉",
-      "errorMessage": "Etwas ist schief gelaufen. Bitte versuchen Sie es erneut."
+      "description": "Zögern Sie nicht, uns bei Fragen, Vorschlägen oder Feedback zu kontaktieren. Wir helfen Ihnen gerne."
     }
   }
 }

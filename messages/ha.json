@@ -179,23 +179,7 @@
       "privacy": "Manufar Sirri",
       "terms": "Sharuɗɗa da Sharuɗɗa"
     },
-    "newsletter": {
-      "title": "Kasance da Sabuntawa",
-      "description": "Samu sanarwa lokacin da WAQT ya fara a dandamalinku",
-      "placeholder": "your@email.com",
-      "submit": "Sanar da Ni",
-      "subscribing": "Ana yin rajista...",
-      "successMessage": "An yi rajista cikin nasara! 🎉",
-      "errorMessage": "Wani abu ya ɓace"
-    },
     "copyright": "© {year} WAQT. An yi shi da ❤️ ta"
-  },
-  "actions": {
-    "emailRequired": "Ana buƙatar imel",
-    "nameRequired": "Ana buƙatar suna",
-    "messageRequired": "Ana buƙatar saƙo",
-    "somethingWrong": "Wani abu ya ɓace",
-    "connectionError": "An sami kuskuren haɗi"
   },
   "privacy": {
     "title": "Manufar Sirri",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Tuntube Mu",
-      "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku.",
-      "form": {
-        "name": {
-          "label": "Suna",
-          "placeholder": "Sunanku"
-        },
-        "email": {
-          "label": "Imel",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Jigo",
-          "placeholder": "Jigon saƙonku (na zaɓi)"
-        },
-        "message": {
-          "label": "Saƙo",
-          "placeholder": "Rubuta saƙonku a nan..."
-        },
-        "submit": "Aika",
-        "submitting": "Ana aikawa..."
-      },
-      "successMessage": "An aika saƙonku cikin nasara! Za mu dawo muku da wuri-wuri. 🎉",
-      "errorMessage": "Wani abu ya ɓace. Don Allah sake gwadawa."
+      "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku."
     }
   }
 }

@@ -179,23 +179,7 @@
       "privacy": "Siyaasadda Qarsoodiga",
       "terms": "Shuruudaha iyo Xuduudaha"
     },
-    "newsletter": {
-      "title": "Si Cusub U Joog",
-      "description": "Ogeysiis hel marka WAQT uu banaankaaga ku soo baxo",
-      "placeholder": "your@email.com",
-      "submit": "I Ogeysii",
-      "subscribing": "Waa la diiwaan gelinayaa...",
-      "successMessage": "Si guul leh ayaa loo diiwaan geliyay! 🎉",
-      "errorMessage": "Wax qalad ah ayaa dhacay"
-    },
     "copyright": "© {year} WAQT. Waxaa la sameeyay ❤️"
-  },
-  "actions": {
-    "emailRequired": "Email ayaa loo baahan yahay",
-    "nameRequired": "Magaca ayaa loo baahan yahay",
-    "messageRequired": "Fariinta ayaa loo baahan yahay",
-    "somethingWrong": "Wax qalad ah ayaa dhacay",
-    "connectionError": "Qalad xidhiidh ayaa dhacay"
   },
   "privacy": {
     "title": "Siyaasadda Qarsoodiga",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Nala Soo Xidhiidh",
-      "description": "Ha ka cabbi su'aal, talo, ama jawaab celin. Waxaan ku faraxsanahay inaan kaa caawino.",
-      "form": {
-        "name": {
-          "label": "Magaca",
-          "placeholder": "Magacaaga"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Mawduuca",
-          "placeholder": "Mawduuca fariintaada (ikhtiyaari ah)"
-        },
-        "message": {
-          "label": "Fariin",
-          "placeholder": "Halkan ku qor fariintaada..."
-        },
-        "submit": "Dir",
-        "submitting": "Waa la dirinayaa..."
-      },
-      "successMessage": "Fariintaada si guul leh ayaa loo diray! Waxaan dhowaan kuu soo celin doonaa. 🎉",
-      "errorMessage": "Wax qalad ah ayaa dhacay. Fadlan mar kale isku day."
+      "description": "Ha ka cabbi su'aal, talo, ama jawaab celin. Waxaan ku faraxsanahay inaan kaa caawino."
     }
   }
 }

@@ -179,23 +179,7 @@
       "privacy": "Informativa sulla Privacy",
       "terms": "Termini e Condizioni"
     },
-    "newsletter": {
-      "title": "Resta Aggiornato",
-      "description": "Ricevi una notifica quando WAQT viene lanciato sulla tua piattaforma",
-      "placeholder": "tua@email.com",
-      "submit": "Notificami",
-      "subscribing": "Iscrizione in corso...",
-      "successMessage": "Iscrizione completata con successo! 🎉",
-      "errorMessage": "Qualcosa è andato storto"
-    },
     "copyright": "© {year} WAQT. Realizzato con ❤️ da"
-  },
-  "actions": {
-    "emailRequired": "L'email è obbligatoria",
-    "nameRequired": "Il nome è obbligatorio",
-    "messageRequired": "Il messaggio è obbligatorio",
-    "somethingWrong": "Qualcosa è andato storto",
-    "connectionError": "Si è verificato un errore di connessione"
   },
   "privacy": {
     "title": "Informativa sulla Privacy",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Contattaci",
-      "description": "Non esitare a contattarci per qualsiasi domanda, suggerimento o feedback. Siamo felici di aiutarti.",
-      "form": {
-        "name": {
-          "label": "Nome",
-          "placeholder": "Il tuo nome"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "tua@email.com"
-        },
-        "subject": {
-          "label": "Oggetto",
-          "placeholder": "Oggetto del tuo messaggio (opzionale)"
-        },
-        "message": {
-          "label": "Messaggio",
-          "placeholder": "Scrivi il tuo messaggio qui..."
-        },
-        "submit": "Invia",
-        "submitting": "Invio in corso..."
-      },
-      "successMessage": "Il tuo messaggio è stato inviato con successo! Ti risponderemo il prima possibile. 🎉",
-      "errorMessage": "Qualcosa è andato storto. Per favore riprova."
+      "description": "Non esitare a contattarci per qualsiasi domanda, suggerimento o feedback. Siamo felici di aiutarti."
     }
   }
 }

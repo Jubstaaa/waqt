@@ -179,23 +179,7 @@
       "privacy": "Politika e Privatësisë",
       "terms": "Kushtet dhe Termat"
     },
-    "newsletter": {
-      "title": "Qëndroni të Përditësuar",
-      "description": "Merrni një njoftim kur WAQT niset në platformën tuaj",
-      "placeholder": "your@email.com",
-      "submit": "Më Njoftoni",
-      "subscribing": "Duke u abonuar...",
-      "successMessage": "U abonua me sukses! 🎉",
-      "errorMessage": "Diçka shkoi keq"
-    },
     "copyright": "© {year} WAQT. Bërë me ❤️ nga"
-  },
-  "actions": {
-    "emailRequired": "Emaili kërkohet",
-    "nameRequired": "Emri kërkohet",
-    "messageRequired": "Mesazhi kërkohet",
-    "somethingWrong": "Diçka shkoi keq",
-    "connectionError": "Ndodhi një gabim lidhjeje"
   },
   "privacy": {
     "title": "Politika e Privatësisë",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Na Kontaktoni",
-      "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë.",
-      "form": {
-        "name": {
-          "label": "Emri",
-          "placeholder": "Emri juaj"
-        },
-        "email": {
-          "label": "Emaili",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "Subjekti",
-          "placeholder": "Subjekti i mesazhit tuaj (opsional)"
-        },
-        "message": {
-          "label": "Mesazhi",
-          "placeholder": "Shkruani mesazhin tuaj këtu..."
-        },
-        "submit": "Dërgoni",
-        "submitting": "Duke dërguar..."
-      },
-      "successMessage": "Mesazhi juaj u dërgua me sukses! Ne do t'ju kontaktojmë sa më shpejt që është e mundur. 🎉",
-      "errorMessage": "Diçka shkoi keq. Ju lutemi provoni përsëri."
+      "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë."
     }
   }
 }

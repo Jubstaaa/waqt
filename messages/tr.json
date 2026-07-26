@@ -179,23 +179,7 @@
       "privacy": "Gizlilik Politikası",
       "terms": "Şartlar ve Koşullar"
     },
-    "newsletter": {
-      "title": "Güncel Kalın",
-      "description": "WAQT platformunuzda yayınlandığında bildirim alın",
-      "placeholder": "sizin@email.com",
-      "submit": "Beni Bilgilendir",
-      "subscribing": "Kaydediliyor...",
-      "successMessage": "Başarıyla kaydedildi! 🎉",
-      "errorMessage": "Bir şeyler yanlış gitti"
-    },
     "copyright": "© {year} WAQT. ❤️ ile yapıldı"
-  },
-  "actions": {
-    "emailRequired": "E-posta gereklidir",
-    "nameRequired": "İsim gereklidir",
-    "messageRequired": "Mesaj gereklidir",
-    "somethingWrong": "Bir şeyler yanlış gitti",
-    "connectionError": "Bağlantı hatası oluştu"
   },
   "privacy": {
     "title": "Gizlilik Politikası",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "Bizimle İletişime Geçin",
-      "description": "Sorularınız, önerileriniz veya geri bildirimleriniz için bizimle iletişime geçmekten çekinmeyin. Size yardımcı olmaktan mutluluk duyarız.",
-      "form": {
-        "name": {
-          "label": "İsim",
-          "placeholder": "Adınız"
-        },
-        "email": {
-          "label": "E-posta",
-          "placeholder": "sizin@email.com"
-        },
-        "subject": {
-          "label": "Konu",
-          "placeholder": "Mesajınızın konusu (isteğe bağlı)"
-        },
-        "message": {
-          "label": "Mesaj",
-          "placeholder": "Mesajınızı buraya yazın..."
-        },
-        "submit": "Gönder",
-        "submitting": "Gönderiliyor..."
-      },
-      "successMessage": "Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız. 🎉",
-      "errorMessage": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
+      "description": "Sorularınız, önerileriniz veya geri bildirimleriniz için bizimle iletişime geçmekten çekinmeyin. Size yardımcı olmaktan mutluluk duyarız."
     }
   }
 }

@@ -1,0 +1,70 @@
+name: CI / Deploy
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+        branches: [main]
+    workflow_dispatch:
+
+concurrency:
+    group: deploy-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - uses: oven-sh/setup-bun@v2
+              with:
+                  bun-version: latest
+
+            # --ignore-scripts because husky/sharp postinstalls are not needed to
+            # produce a static export and only slow the job down.
+            - run: bun install --frozen-lockfile --ignore-scripts
+            # `output: "export"` means this writes plain files to out/ — there is
+            # no server to run and nothing to containerise.
+            - run: bun run build
+
+            # Guards before rsync --delete: an empty or half-written export would
+            # otherwise wipe the live site. There is no out/index.html because
+            # every locale is prefixed, so /en/ is the real entry point. The page
+            # count check catches a build that silently drops locales — there are
+            # 34 locales × 4 routes, plus 404 and _not-found.
+            - name: Sanity-check the export
+              run: |
+                  test -s out/en/index.html
+                  test -s out/tr/index.html
+                  test -s out/en/support/index.html
+                  test "$(find out -name index.html | wc -l)" -ge 136
+                  grep -q 'WAQT' out/en/index.html
+
+            # Served straight off disk by the shared Caddy — no container, so there
+            # is nothing to restart. New files are live the moment rsync finishes.
+            - name: Deploy to droplet
+              if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+              env:
+                  DO_SSH_KEY: ${{ secrets.DO_SSH_KEY }}
+                  DO_HOST: ${{ secrets.DO_HOST }}
+                  DO_USER: ${{ secrets.DO_USER }}
+              run: |
+                  mkdir -p ~/.ssh
+                  echo "$DO_SSH_KEY" > ~/.ssh/id_ed25519
+                  chmod 600 ~/.ssh/id_ed25519
+                  ssh-keyscan -H "$DO_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+                  rsync -az --delete -e "ssh -i ~/.ssh/id_ed25519" \
+                    out/ "$DO_USER@$DO_HOST:/opt/proxy/sites/waqt/"
+
+            # Asks the origin directly, bypassing Cloudflare, so a cached edge
+            # response cannot make a failed deploy look successful. -k because the
+            # origin presents a Cloudflare origin certificate, which is deliberately
+            # not trusted by the public PKI; --resolve pins the IP.
+            - name: Verify the origin is serving the new build
+              if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+              env:
+                  DO_HOST: ${{ secrets.DO_HOST }}
+              run: |
+                  curl -sfk --resolve "waqt.haccoo.dev:443:$DO_HOST" \
+                    https://waqt.haccoo.dev/en/ -o /tmp/deployed.html
+                  grep -q 'WAQT' /tmp/deployed.html

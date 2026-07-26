@@ -179,23 +179,7 @@
       "privacy": "رازداری کی پالیسی",
       "terms": "شرائط و ضوابط"
     },
-    "newsletter": {
-      "title": "اپ ڈیٹ رہیں",
-      "description": "جب WAQT آپ کے پلیٹ فارم پر لانچ ہو تو مطلع کریں",
-      "placeholder": "your@email.com",
-      "submit": "مجھے مطلع کریں",
-      "subscribing": "سبسکرائب کر رہے ہیں...",
-      "successMessage": "کامیابی سے سبسکرائب ہو گیا! 🎉",
-      "errorMessage": "کچھ غلط ہو گیا"
-    },
     "copyright": "© {year} WAQT. ❤️ کے ساتھ بنایا گیا"
-  },
-  "actions": {
-    "emailRequired": "ای میل درکار ہے",
-    "nameRequired": "نام درکار ہے",
-    "messageRequired": "پیغام درکار ہے",
-    "somethingWrong": "کچھ غلط ہو گیا",
-    "connectionError": "کنکشن کی خرابی ہوئی"
   },
   "privacy": {
     "title": "رازداری کی پالیسی",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "ہم سے رابطہ کریں",
-      "description": "کسی بھی سوال، تجویز یا فیڈ بیک کے لیے ہم سے رابطہ کرنے میں دریغ نہ کریں۔ ہم آپ کی مدد کرنے میں خوش ہوں گے۔",
-      "form": {
-        "name": {
-          "label": "نام",
-          "placeholder": "آپ کا نام"
-        },
-        "email": {
-          "label": "ای میل",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "موضوع",
-          "placeholder": "آپ کے پیغام کا موضوع (اختیاری)"
-        },
-        "message": {
-          "label": "پیغام",
-          "placeholder": "اپنا پیغام یہاں لکھیں..."
-        },
-        "submit": "بھیجیں",
-        "submitting": "بھیجا جا رہا ہے..."
-      },
-      "successMessage": "آپ کا پیغام کامیابی سے بھیج دیا گیا ہے! ہم جلد از جلد آپ سے رابطہ کریں گے۔ 🎉",
-      "errorMessage": "کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔"
+      "description": "کسی بھی سوال، تجویز یا فیڈ بیک کے لیے ہم سے رابطہ کرنے میں دریغ نہ کریں۔ ہم آپ کی مدد کرنے میں خوش ہوں گے۔"
     }
   }
 }

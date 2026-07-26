@@ -179,23 +179,7 @@
       "privacy": "隐私政策",
       "terms": "条款和条件"
     },
-    "newsletter": {
-      "title": "保持更新",
-      "description": "当 WAQT 在您的平台上推出时收到通知",
-      "placeholder": "your@email.com",
-      "submit": "通知我",
-      "subscribing": "订阅中...",
-      "successMessage": "成功订阅！🎉",
-      "errorMessage": "出了点问题"
-    },
     "copyright": "© {year} WAQT. 由 ❤️ 制作"
-  },
-  "actions": {
-    "emailRequired": "需要电子邮件",
-    "nameRequired": "需要姓名",
-    "messageRequired": "需要消息",
-    "somethingWrong": "出了点问题",
-    "connectionError": "发生连接错误"
   },
   "privacy": {
     "title": "隐私政策",
@@ -256,29 +240,7 @@
     },
     "contact": {
       "title": "联系我们",
-      "description": "如有任何问题、建议或反馈，请随时与我们联系。我们很乐意为您提供帮助。",
-      "form": {
-        "name": {
-          "label": "姓名",
-          "placeholder": "您的姓名"
-        },
-        "email": {
-          "label": "电子邮件",
-          "placeholder": "your@email.com"
-        },
-        "subject": {
-          "label": "主题",
-          "placeholder": "您的消息主题（可选）"
-        },
-        "message": {
-          "label": "消息",
-          "placeholder": "在此写下您的消息..."
-        },
-        "submit": "发送",
-        "submitting": "发送中..."
-      },
-      "successMessage": "您的消息已成功发送！我们会尽快与您联系。🎉",
-      "errorMessage": "出了点问题。请重试。"
+      "description": "如有任何问题、建议或反馈，请随时与我们联系。我们很乐意为您提供帮助。"
     }
   }
 }
