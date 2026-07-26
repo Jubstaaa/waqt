@@ -6,6 +6,7 @@ import { useTranslations } from "next-intl";
 import AnimatedBackground from "./ui/AnimatedBackground";
 import DownloadButtons from "./ui/DownloadButtons";
 import StatsGrid from "./ui/StatsGrid";
+import { CDN_BASE_URL } from "@/lib/utils";
 
 export default function CTA() {
   const t = useTranslations("cta");
@@ -25,7 +26,7 @@ export default function CTA() {
           {/* Logo */}
           <div className="inline-flex items-center justify-center w-32 h-32 bg-white rounded-3xl shadow-2xl mb-8 p-6">
             <Image
-              src="/logo.png"
+              src={`${CDN_BASE_URL}/logo.png`}
               alt="WAQT"
               width={96}
               height={96}

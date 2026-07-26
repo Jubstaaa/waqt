@@ -5,6 +5,7 @@ import { FaArrowLeft } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { Link } from "@/i18n/navigation";
+import { CDN_BASE_URL } from "@/lib/utils";
 
 interface LegalPageHeaderProps {
   title: string;
@@ -37,7 +38,7 @@ export default function LegalPageHeader({
           <div className="flex items-center gap-3 md:gap-4 mb-4">
             <div className="w-12 h-12 md:w-16 md:h-16 lg:w-20 lg:h-20 bg-surface rounded-2xl md:rounded-3xl flex items-center justify-center p-2 md:p-3 shadow-xl">
               <Image
-                src="/logo.png"
+                src={`${CDN_BASE_URL}/logo.png`}
                 alt="WAQT Logo"
                 width={64}
                 height={64}

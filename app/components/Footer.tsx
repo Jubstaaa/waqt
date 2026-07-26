@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { FaEnvelope, FaTiktok, FaInstagram } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { CDN_BASE_URL } from "@/lib/utils";
 
 export default function Footer() {
   const searchParams = useSearchParams();
@@ -26,7 +27,7 @@ export default function Footer() {
             <div className="flex items-center gap-4 mb-6">
               <div className="w-16 h-16 bg-white rounded-2xl shadow-lg p-3">
                 <Image
-                  src="/logo.png"
+                  src={`${CDN_BASE_URL}/logo.png`}
                   alt="WAQT"
                   width={48}
                   height={48}
