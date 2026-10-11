@@ -3,6 +3,7 @@
 import * as React from "react";
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
+import { rtlLocales } from "@/i18n/routing";
 import { useSearchParams } from "next/navigation";
 import { FaGlobe } from "react-icons/fa";
 
@@ -35,6 +36,12 @@ const languages = [
   { code: "am", name: "አማርኛ" },
   { code: "ha", name: "Hausa" },
   { code: "so", name: "Soomaali" },
+  { code: "ko", name: "한국어" },
+  { code: "ja", name: "日本語" },
+  { code: "nb", name: "Norsk bokmål" },
+  { code: "ps", name: "پښتو" },
+  { code: "sv", name: "Svenska" },
+  { code: "th", name: "ไทย" },
 ];
 
 export default function LanguageSwitcher() {
@@ -54,8 +61,6 @@ export default function LanguageSwitcher() {
     return null;
   }
 
-  // RTL languages
-  const rtlLocales = ["ar", "fa", "ur", "ckb"];
   const isRTL = rtlLocales.includes(locale);
 
   const switchLanguage = (newLocale: string) => {

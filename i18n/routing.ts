@@ -51,3 +51,5 @@ export const routing = defineRouting({
     maxAge: 60 * 60 * 24 * 365,
   },
 });
+
+export const rtlLocales: string[] = ["ar", "fa", "ur", "ckb", "ps"];

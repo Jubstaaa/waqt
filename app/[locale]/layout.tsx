@@ -7,7 +7,7 @@ import {
 } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
-import { routing } from "@/i18n/routing";
+import { routing, rtlLocales } from "@/i18n/routing";
 import Footer from "../components/Footer";
 import { Nunito } from "next/font/google";
 import type { Metadata } from "next";
@@ -81,8 +81,6 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   const messages = await getMessages();
 
-  // RTL languages
-  const rtlLocales = ["ar", "fa", "ur", "ckb"];
   const dir = rtlLocales.includes(locale) ? "rtl" : "ltr";
 
   return (
