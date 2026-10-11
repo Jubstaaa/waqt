@@ -44,4 +44,10 @@ export const routing = defineRouting({
 
   // Static export has no middleware, so every locale needs an explicit prefix.
   localePrefix: "always",
+
+  // Caddy reads this on / to send a returning visitor back to their language;
+  // next-intl's default is a session cookie, which forgets it on restart.
+  localeCookie: {
+    maxAge: 60 * 60 * 24 * 365,
+  },
 });
