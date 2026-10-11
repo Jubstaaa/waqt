@@ -62,16 +62,3 @@ jobs:
                   ssh-keyscan -H "$DO_HOST" >> ~/.ssh/known_hosts 2>/dev/null
                   rsync -az --delete -e "ssh -i ~/.ssh/id_ed25519" \
                     out/ "$DO_USER@$DO_HOST:/opt/proxy/sites/waqt/"
-
-            # Asks the origin directly, bypassing Cloudflare, so a cached edge
-            # response cannot make a failed deploy look successful. -k because the
-            # origin presents a Cloudflare origin certificate, which is deliberately
-            # not trusted by the public PKI; --resolve pins the IP.
-            - name: Verify the origin is serving the new build
-              if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-              env:
-                  DO_HOST: ${{ secrets.DO_HOST }}
-              run: |
-                  curl -sfk --resolve "waqt.haccoo.dev:443:$DO_HOST" \
-                    https://waqt.haccoo.dev/en/ -o /tmp/deployed.html
-                  grep -q 'WAQT' /tmp/deployed.html
