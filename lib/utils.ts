@@ -20,6 +20,38 @@ export function cn(...inputs: ClassValue[]) {
  */
 export const CDN_BASE_URL = "https://waqt.fra1.cdn.digitaloceanspaces.com";
 
+// ko, ja, nb, ps, sv and th have translations but no screenshots yet.
+const SCREENSHOT_LOCALES: string[] = [
+  "ar",
+  "az",
+  "bn",
+  "bs",
+  "en",
+  "zh",
+  "fr",
+  "de",
+  "es",
+  "fa",
+  "hi",
+  "id",
+  "ckb",
+  "ml",
+  "ms",
+  "nl",
+  "pt",
+  "ru",
+  "sq",
+  "sw",
+  "ta",
+  "tr",
+  "ur",
+  "uz",
+  "it",
+  "am",
+  "ha",
+  "so",
+];
+
 /**
  * Gets the localized image URL for a given locale and filename.
  * Falls back to default locale (en) if the locale doesn't have images.
@@ -32,10 +64,7 @@ export function getLocalizedImagePath(
   locale: string,
   filename: string
 ): string {
-  // Check if locale has images, otherwise use default
-  const imageLocale = routing.locales.includes(
-    locale as (typeof routing.locales)[number]
-  )
+  const imageLocale = SCREENSHOT_LOCALES.includes(locale)
     ? locale
     : routing.defaultLocale;
 
