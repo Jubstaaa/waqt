@@ -43,3 +43,4 @@ next-env.d.ts
 # Screenshots and the logo live in the waqt Space, not here — see lib/utils.ts.
 /public/images/
 /public/logo.png
+.wrangler

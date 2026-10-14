@@ -9,11 +9,11 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   images: {
-    // A static export has no image optimizer; Caddy serves the files as-is.
+    // A static export has no image optimizer; Workers serves the files as-is.
     unoptimized: true,
   },
   // Security headers used to live in `headers()`, which a static export cannot
-  // emit. They are set on the Caddy block for waqt.haccoo.dev instead.
+  // emit. They live in public/_headers, which Workers static assets applies.
   experimental: {
     optimizeCss: true,
   },

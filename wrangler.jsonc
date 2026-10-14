@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "waqt",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-10-14",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/", "/support", "/support/", "/privacy", "/privacy/", "/terms", "/terms/"]
+  },
+  "workers_dev": false,
+  "routes": [{ "pattern": "waqt-saas.webgooh.tech/*", "zone_name": "webgooh.tech" }]
+}
