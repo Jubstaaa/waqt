@@ -10,7 +10,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 /**
- * The screenshots live in the waqt Space rather than public/, the same way the
+ * The screenshots live in the waqt R2 bucket rather than public/, the same way the
  * other migrated sites hold their media. They are ~21MB across 34 locales, which
  * is most of what a deploy would otherwise rsync to the droplet on every push.
  *
@@ -18,7 +18,7 @@ export function cn(...inputs: ClassValue[]) {
  * baked in at build time, so a wrong one only shows up after a deploy. As a
  * constant it lands in the bundle where CI can grep for it before shipping.
  */
-export const CDN_BASE_URL = "https://waqt.fra1.cdn.digitaloceanspaces.com";
+export const CDN_BASE_URL = "https://cdn.waqt.webgooh.tech";
 
 // ko, ja, nb, ps, sv and th have translations but no screenshots yet.
 const SCREENSHOT_LOCALES: string[] = [

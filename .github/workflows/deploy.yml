@@ -33,7 +33,7 @@ jobs:
             # count check catches a build that silently drops locales — there are
             # 34 locales × 4 routes, plus 404 and _not-found.
             #
-            # The CDN grep matters most. Screenshots live in the waqt Space, so if
+            # The CDN grep matters most. Screenshots live in the waqt R2 bucket, so if
             # that base ever falls out of the bundle every image on the page 404s
             # while the build still looks perfectly healthy. The second grep is
             # its mirror: nothing should be requesting /images/ locally any more.
@@ -44,7 +44,7 @@ jobs:
                   test -s out/en/support/index.html
                   test "$(find out -name index.html | wc -l)" -ge 136
                   grep -q 'WAQT' out/en/index.html
-                  grep -q 'waqt.fra1.cdn.digitaloceanspaces.com' out/en/index.html
+                  grep -q 'cdn.waqt.webgooh.tech' out/en/index.html
                   ! grep -rq 'src="/images/' out/
 
             # Served straight off disk by the shared Caddy — no container, so there
