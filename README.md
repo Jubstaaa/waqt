@@ -23,4 +23,6 @@ No environment variables are needed to build the site.
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds the export on every push to `main`, sanity-checks the output, and rsyncs `out/` to a server over SSH. The workflow reads the `DO_SSH_KEY`, `DO_HOST` and `DO_USER` repository secrets.
+The site is served by Cloudflare Workers static assets (`wrangler.jsonc`) on the `waqt.haccoo.dev` custom domain. `worker/index.ts` only handles the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; everything else is a file from `out/`, with headers from `public/_headers`.
+
+Deploy with `bun run deploy` (builds, then `wrangler deploy`). `.github/workflows/ci.yml` builds and sanity-checks the export on every push and pull request, but does not deploy: that needs a `CLOUDFLARE_API_TOKEN` repository secret.
