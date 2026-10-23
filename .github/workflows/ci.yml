@@ -27,6 +27,7 @@ jobs:
             # no server to run and nothing to containerise.
             - run: bun run build
             - run: bunx tsc -p worker/tsconfig.json
+            - run: bunx tsc -p app-links/tsconfig.json
 
             # Guards before `bun run deploy`: an empty or half-written export would
             # otherwise replace the live site. There is no out/index.html because

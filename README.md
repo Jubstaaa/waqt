@@ -25,4 +25,16 @@ No environment variables are needed to build the site.
 
 The site is served by Cloudflare Workers static assets (`wrangler.jsonc`) on the `waqt.haccoo.dev` custom domain. `worker/index.ts` only handles the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; everything else is a file from `out/`, with headers from `public/_headers`.
 
-Deploy with `bun run deploy` (builds, then `wrangler deploy`). `.github/workflows/ci.yml` builds and sanity-checks the export on every push and pull request, but does not deploy: that needs a `CLOUDFLARE_API_TOKEN` repository secret.
+Deploys happen automatically through Cloudflare Workers Builds on every push to `main`, so no GitHub secret is needed. `.github/workflows/ci.yml` only builds and sanity-checks the export on every push and pull request. As a fallback, deploy by hand with:
+
+```sh
+CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy
+```
+
+### App links
+
+`app-links/` is a separate Worker, `waqtapp`, on the `waqtapp.haccoo.dev` custom domain. It serves the iOS Universal Links and Android App Links documents for `com.haccoo.waqt` from `app-links/public/.well-known/` (`apple-app-site-association` with `Content-Type: application/json` set in `app-links/public/_headers`, and `assetlinks.json`), and answers every other path with a 307 to `https://waqt.haccoo.dev/`. Apple requires the association file to be served with a 200 and no redirect. Deploy it by hand with:
+
+```sh
+CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy:app-links
+```
