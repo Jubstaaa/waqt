@@ -11,10 +11,13 @@ function localeUrl(locale: string, path: string) {
   return `${baseUrl}/${locale}${suffix}`;
 }
 
-export function generateHreflangAlternates(path: string) {
+export function generateHreflangAlternates(
+  path: string,
+  locales: readonly string[] = routing.locales
+) {
   const languages: Record<string, string> = {};
 
-  routing.locales.forEach((locale) => {
+  locales.forEach((locale) => {
     languages[locale] = localeUrl(locale, path);
   });
 

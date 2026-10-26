@@ -242,5 +242,64 @@
       "title": "Kontaktieren Sie Uns",
       "description": "Zögern Sie nicht, uns bei Fragen, Vorschlägen oder Feedback zu kontaktieren. Wir helfen Ihnen gerne."
     }
+  },
+  "prayerTimes": {
+    "nav": "Gebetszeiten",
+    "home": "Startseite",
+    "prayers": {
+      "fajr": "Fajr",
+      "sunrise": "Sonnenaufgang",
+      "dhuhr": "Dhuhr",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "Norden",
+      "ne": "Nordosten",
+      "e": "Osten",
+      "se": "Südosten",
+      "s": "Süden",
+      "sw": "Südwesten",
+      "w": "Westen",
+      "nw": "Nordwesten"
+    },
+    "index": {
+      "metaTitle": "Gebetszeiten für {count} Städte weltweit | WAQT",
+      "metaDescription": "Genaue Gebetszeiten für Fajr, Dhuhr, Asr, Maghrib und Isha in {count} Städten – mit Monatskalender und Qibla-Richtung für jede Stadt.",
+      "title": "Gebetszeiten weltweit",
+      "description": "Wählen Sie Ihre Stadt für die heutigen Gebetszeiten, den Monatskalender und die Qibla-Richtung."
+    },
+    "country": {
+      "metaTitle": "Gebetszeiten {country} | WAQT",
+      "metaDescription": "Gebetszeiten heute, Monatskalender und Qibla-Richtung für Städte in {country}.",
+      "title": "Gebetszeiten in {country}",
+      "description": "Wählen Sie eine Stadt in {country} für die heutigen Gebetszeiten und den Monatskalender."
+    },
+    "city": {
+      "metaTitle": "Gebetszeiten {city} heute | WAQT",
+      "metaDescription": "Gebetszeiten {city}, {country} heute: Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Monatskalender und Qibla-Richtung.",
+      "title": "Gebetszeiten in {city}",
+      "today": "Heute",
+      "nextPrayer": "Nächstes Gebet: {prayer}",
+      "remaining": "noch {hours} Std. {minutes} Min.",
+      "hijriDate": "Hidschri-Datum",
+      "monthlyTitle": "Gebetszeiten {city} – {month}",
+      "date": "Datum",
+      "qiblaTitle": "Qibla-Richtung in {city}",
+      "qiblaText": "Von {city} aus liegt die Qibla bei {degrees}° von geografisch Nord, Richtung {direction}. Die Kaaba in Mekka ist etwa {distance} km entfernt.",
+      "methodTitle": "So werden die Zeiten berechnet",
+      "methodText": "Die Zeiten für {city} werden mit der Methode {method} berechnet, die WAQT in {country} standardmäßig verwendet. In der App können Sie aus 25 Methoden wählen und jedes Gebet minutengenau anpassen.",
+      "nearbyTitle": "Gebetszeiten in Städten in der Nähe",
+      "faqTitle": "Häufig gestellte Fragen",
+      "faqFajrQuestion": "Wann ist Fajr heute in {city}?",
+      "faqFajrAnswer": "Fajr ist heute in {city} um {time} Uhr, Sonnenaufgang um {sunrise} Uhr.",
+      "faqMaghribQuestion": "Wann ist Maghrib (Iftar) heute in {city}?",
+      "faqMaghribAnswer": "Maghrib ist heute in {city} um {time} Uhr. Im Ramadan ist das die Zeit zum Fastenbrechen.",
+      "faqQiblaQuestion": "In welcher Richtung liegt die Qibla in {city}?",
+      "faqQiblaAnswer": "Die Qibla liegt in {city} bei {degrees}° von geografisch Nord, Richtung {direction}.",
+      "ctaTitle": "Verpassen Sie kein Gebet mehr in {city}",
+      "ctaDescription": "WAQT spielt zu jeder Gebetszeit den Adhan ab, findet die Qibla mit einem Live-Kompass und funktioniert auch offline."
+    }
   }
 }

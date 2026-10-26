@@ -242,5 +242,64 @@
       "title": "Kontaktirajte Nas",
       "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći."
     }
+  },
+  "prayerTimes": {
+    "nav": "Vaktija",
+    "home": "Početna",
+    "prayers": {
+      "fajr": "Zora",
+      "sunrise": "Izlazak sunca",
+      "dhuhr": "Podne",
+      "asr": "Ikindija",
+      "maghrib": "Akšam",
+      "isha": "Jacija"
+    },
+    "directions": {
+      "n": "sjevera",
+      "ne": "sjeveroistoka",
+      "e": "istoka",
+      "se": "jugoistoka",
+      "s": "juga",
+      "sw": "jugozapada",
+      "w": "zapada",
+      "nw": "sjeverozapada"
+    },
+    "index": {
+      "metaTitle": "Vaktija za {count} gradova širom svijeta | WAQT",
+      "metaDescription": "Tačna vremena za zoru, podne, ikindiju, akšam i jaciju u {count} gradova, s mjesečnom vaktijom i smjerom kible za svaki grad.",
+      "title": "Vaktija širom svijeta",
+      "description": "Odaberite svoj grad za današnju vaktiju, mjesečni pregled i smjer kible."
+    },
+    "country": {
+      "metaTitle": "Vaktija {country} | WAQT",
+      "metaDescription": "Današnja vaktija, mjesečni pregled namaskih vremena i smjer kible za gradove: {country}.",
+      "title": "Vaktija: {country}",
+      "description": "Odaberite grad ({country}) za današnju vaktiju i mjesečni pregled."
+    },
+    "city": {
+      "metaTitle": "Vaktija {city} danas | WAQT",
+      "metaDescription": "Vaktija {city}, {country} danas: Zora {fajr}, Podne {dhuhr}, Ikindija {asr}, Akšam {maghrib}, Jacija {isha}. Mjesečna vaktija i smjer kible.",
+      "title": "Vaktija {city}",
+      "today": "Danas",
+      "nextPrayer": "Sljedeći namaz: {prayer}",
+      "remaining": "još {hours} h {minutes} min",
+      "hijriDate": "Hidžretski datum",
+      "monthlyTitle": "Vaktija za {month}: {city}",
+      "date": "Datum",
+      "qiblaTitle": "Smjer kible: {city}",
+      "qiblaText": "Iz mjesta {city} kibla je {degrees}° od geografskog sjevera, u smjeru {direction}. Kaba u Mekki udaljena je oko {distance} km.",
+      "methodTitle": "Kako se računaju vremena",
+      "methodText": "Vremena za {city} računaju se metodom {method}, koju WAQT podrazumijevano koristi za državu {country}. U aplikaciji možete birati između 25 metoda i svaki namaz pomjeriti za po minutu.",
+      "nearbyTitle": "Vaktija u obližnjim gradovima",
+      "faqTitle": "Često postavljana pitanja",
+      "faqFajrQuestion": "Kada je zora danas ({city})?",
+      "faqFajrAnswer": "Zora je danas ({city}) u {time}, a izlazak sunca u {sunrise}.",
+      "faqMaghribQuestion": "Kada je akšam (iftar) danas ({city})?",
+      "faqMaghribAnswer": "Akšam je danas ({city}) u {time}. U ramazanu je to vrijeme iftara.",
+      "faqQiblaQuestion": "U kojem je smjeru kibla ({city})?",
+      "faqQiblaAnswer": "Kibla je ({city}) {degrees}° od geografskog sjevera, u smjeru {direction}.",
+      "ctaTitle": "Ne propustite nijedan namaz ({city})",
+      "ctaDescription": "WAQT uči ezan u svako namasko vrijeme, pronalazi kiblu živim kompasom i radi bez interneta."
+    }
   }
 }

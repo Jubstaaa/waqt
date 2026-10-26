@@ -242,5 +242,64 @@
       "title": "Bizimlə Əlaqə",
       "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq."
     }
+  },
+  "prayerTimes": {
+    "nav": "Namaz vaxtları",
+    "home": "Ana səhifə",
+    "prayers": {
+      "fajr": "Sübh",
+      "sunrise": "Günəş",
+      "dhuhr": "Zöhr",
+      "asr": "Əsr",
+      "maghrib": "Məğrib",
+      "isha": "İşa"
+    },
+    "directions": {
+      "n": "şimal",
+      "ne": "şimal-şərq",
+      "e": "şərq",
+      "se": "cənub-şərq",
+      "s": "cənub",
+      "sw": "cənub-qərb",
+      "w": "qərb",
+      "nw": "şimal-qərb"
+    },
+    "index": {
+      "metaTitle": "Dünyanın {count} şəhəri üçün namaz vaxtları | WAQT",
+      "metaDescription": "{count} şəhər üçün dəqiq sübh, zöhr, əsr, məğrib və işa namaz vaxtları, aylıq cədvəl və hər şəhər üçün Qiblə istiqaməti.",
+      "title": "Dünya üzrə namaz vaxtları",
+      "description": "Bu günün namaz vaxtlarını, aylıq cədvəli və Qiblə istiqamətini görmək üçün şəhərinizi seçin."
+    },
+    "country": {
+      "metaTitle": "{country} namaz vaxtları | WAQT",
+      "metaDescription": "{country} şəhərləri üçün bu günün namaz vaxtları, aylıq cədvəllər və Qiblə istiqaməti.",
+      "title": "{country} üzrə namaz vaxtları",
+      "description": "Bu günün namaz vaxtları və aylıq cədvəl üçün {country} ərazisində bir şəhər seçin."
+    },
+    "city": {
+      "metaTitle": "{city} namaz vaxtları bu gün | WAQT",
+      "metaDescription": "Bu gün {city}, {country} üçün namaz vaxtları: Sübh {fajr}, Zöhr {dhuhr}, Əsr {asr}, Məğrib {maghrib}, İşa {isha}. Aylıq cədvəl və Qiblə istiqaməti.",
+      "title": "{city} namaz vaxtları",
+      "today": "Bu gün",
+      "nextPrayer": "Növbəti namaz: {prayer}",
+      "remaining": "{hours} saat {minutes} dəq qaldı",
+      "hijriDate": "Hicri tarix",
+      "monthlyTitle": "{city} üçün {month} namaz cədvəli",
+      "date": "Tarix",
+      "qiblaTitle": "{city} üçün Qiblə istiqaməti",
+      "qiblaText": "{city} şəhərindən Qiblə həqiqi şimaldan {degrees}° bucaq altında, {direction} istiqamətindədir. Məkkədəki Kəbəyə məsafə təxminən {distance} km təşkil edir.",
+      "methodTitle": "Bu vaxtlar necə hesablanır",
+      "methodText": "{city} üçün vaxtlar {method} metodu ilə hesablanır; WAQT {country} üçün standart olaraq bu metoddan istifadə edir. Tətbiqdə 25 metod arasından seçim edə və hər namazın vaxtını dəqiqəbədəqiqə tənzimləyə bilərsiniz.",
+      "nearbyTitle": "Yaxın şəhərlərdə namaz vaxtları",
+      "faqTitle": "Tez-tez verilən suallar",
+      "faqFajrQuestion": "Bu gün {city} şəhərində sübh namazı saat neçədədir?",
+      "faqFajrAnswer": "Bu gün {city} şəhərində sübh namazının vaxtı: {time}. Günəşin çıxma vaxtı: {sunrise}.",
+      "faqMaghribQuestion": "Bu gün {city} şəhərində məğrib (iftar) saat neçədədir?",
+      "faqMaghribAnswer": "Bu gün {city} şəhərində məğrib namazının vaxtı: {time}. Ramazan ayında bu, iftar vaxtıdır.",
+      "faqQiblaQuestion": "{city} şəhərində Qiblə hansı istiqamətdədir?",
+      "faqQiblaAnswer": "{city} şəhərində Qiblə həqiqi şimaldan {degrees}° bucaq altında, {direction} istiqamətindədir.",
+      "ctaTitle": "{city} şəhərində heç bir namazı qaçırmayın",
+      "ctaDescription": "WAQT hər namaz vaxtı azan oxuyur, canlı kompasla Qibləni tapır və internetsiz işləyir."
+    }
   }
 }

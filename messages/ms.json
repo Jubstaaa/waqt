@@ -242,5 +242,64 @@
       "title": "Hubungi Kami",
       "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda."
     }
+  },
+  "prayerTimes": {
+    "nav": "Waktu Solat",
+    "home": "Laman Utama",
+    "prayers": {
+      "fajr": "Subuh",
+      "sunrise": "Syuruk",
+      "dhuhr": "Zohor",
+      "asr": "Asar",
+      "maghrib": "Maghrib",
+      "isha": "Isyak"
+    },
+    "directions": {
+      "n": "utara",
+      "ne": "timur laut",
+      "e": "timur",
+      "se": "tenggara",
+      "s": "selatan",
+      "sw": "barat daya",
+      "w": "barat",
+      "nw": "barat laut"
+    },
+    "index": {
+      "metaTitle": "Waktu Solat di {count} Bandar Seluruh Dunia | WAQT",
+      "metaDescription": "Waktu solat Subuh, Zohor, Asar, Maghrib dan Isyak yang tepat untuk {count} bandar, dengan jadual bulanan dan arah kiblat setiap bandar.",
+      "title": "Waktu solat seluruh dunia",
+      "description": "Pilih bandar anda untuk waktu solat hari ini, jadual bulanan dan arah kiblat."
+    },
+    "country": {
+      "metaTitle": "Waktu Solat {country} Hari Ini | WAQT",
+      "metaDescription": "Waktu solat hari ini, jadual bulanan dan arah kiblat untuk bandar-bandar di {country}.",
+      "title": "Waktu solat di {country}",
+      "description": "Pilih bandar di {country} untuk waktu solat hari ini dan jadual bulanan."
+    },
+    "city": {
+      "metaTitle": "Waktu Solat {city} Hari Ini | WAQT",
+      "metaDescription": "Waktu solat {city}, {country} hari ini: Subuh {fajr}, Zohor {dhuhr}, Asar {asr}, Maghrib {maghrib}, Isyak {isha}. Jadual bulanan dan arah kiblat.",
+      "title": "Waktu solat {city}",
+      "today": "Hari ini",
+      "nextPrayer": "Solat seterusnya: {prayer}",
+      "remaining": "{hours}j {minutes}m lagi",
+      "hijriDate": "Tarikh Hijrah",
+      "monthlyTitle": "Jadual waktu solat {city} bagi bulan {month}",
+      "date": "Tarikh",
+      "qiblaTitle": "Arah kiblat di {city}",
+      "qiblaText": "Dari {city}, arah kiblat ialah {degrees}° dari utara benar, menghala ke {direction}. Kaabah di Mekah terletak kira-kira {distance} km jauhnya.",
+      "methodTitle": "Cara waktu ini dikira",
+      "methodText": "Waktu solat bagi {city} dikira menggunakan kaedah {method}, iaitu kaedah lalai WAQT di {country}. Dalam aplikasi, anda boleh memilih antara 25 kaedah dan melaraskan setiap waktu solat mengikut minit.",
+      "nearbyTitle": "Waktu solat di bandar berdekatan",
+      "faqTitle": "Soalan lazim",
+      "faqFajrQuestion": "Pukul berapa waktu Subuh di {city} hari ini?",
+      "faqFajrAnswer": "Waktu Subuh di {city} hari ini ialah pukul {time}, dan waktu syuruk pukul {sunrise}.",
+      "faqMaghribQuestion": "Pukul berapa waktu Maghrib (berbuka puasa) di {city} hari ini?",
+      "faqMaghribAnswer": "Waktu Maghrib di {city} hari ini ialah pukul {time}. Pada bulan Ramadan, inilah waktu berbuka puasa.",
+      "faqQiblaQuestion": "Ke arah manakah kiblat di {city}?",
+      "faqQiblaAnswer": "Kiblat di {city} ialah {degrees}° dari utara benar, menghala ke {direction}.",
+      "ctaTitle": "Jangan terlepas solat di {city}",
+      "ctaDescription": "WAQT memainkan azan pada setiap waktu solat, mencari arah kiblat dengan kompas langsung dan boleh digunakan tanpa internet."
+    }
   }
 }

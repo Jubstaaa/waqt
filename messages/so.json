@@ -242,5 +242,64 @@
       "title": "Nala Soo Xidhiidh",
       "description": "Ha ka cabbi su'aal, talo, ama jawaab celin. Waxaan ku faraxsanahay inaan kaa caawino."
     }
+  },
+  "prayerTimes": {
+    "nav": "Waqtiyada Salaadda",
+    "home": "Bogga hore",
+    "prayers": {
+      "fajr": "Subax",
+      "sunrise": "Qorrax ka soo bax",
+      "dhuhr": "Duhur",
+      "asr": "Casar",
+      "maghrib": "Maqrib",
+      "isha": "Cishaa"
+    },
+    "directions": {
+      "n": "waqooyi",
+      "ne": "waqooyi-bari",
+      "e": "bari",
+      "se": "koonfur-bari",
+      "s": "koonfur",
+      "sw": "koonfur-galbeed",
+      "w": "galbeed",
+      "nw": "waqooyi-galbeed"
+    },
+    "index": {
+      "metaTitle": "Waqtiyada Salaadda {count} Magaalo oo Adduunka ah | WAQT",
+      "metaDescription": "Waqtiyada saxda ah ee Subax, Duhur, Casar, Maqrib iyo Cishaa ee {count} magaalo, oo leh jadwal bille ah iyo jihada Qiblada magaalo kasta.",
+      "title": "Waqtiyada salaadda adduunka oo dhan",
+      "description": "Dooro magaaladaada si aad u hesho waqtiyada salaadda maanta, jadwalka bisha iyo jihada Qiblada."
+    },
+    "country": {
+      "metaTitle": "Waqtiyada Salaadda {country} | WAQT",
+      "metaDescription": "Waqtiyada salaadda maanta, jadwalka bisha iyo jihada Qiblada ee magaalooyinka {country}.",
+      "title": "Waqtiyada salaadda {country}",
+      "description": "Dooro magaalo ku taal {country} si aad u hesho waqtiyada salaadda maanta iyo jadwalka bisha."
+    },
+    "city": {
+      "metaTitle": "Waqtiga Salaadda {city} Maanta | WAQT",
+      "metaDescription": "Waqtiyada salaadda {city}, {country} maanta: Subax {fajr}, Duhur {dhuhr}, Casar {asr}, Maqrib {maghrib}, Cishaa {isha}. Jadwalka bisha iyo Qiblada.",
+      "title": "Waqtiyada salaadda {city}",
+      "today": "Maanta",
+      "nextPrayer": "Salaadda xigta: {prayer}",
+      "remaining": "waxaa haray {hours} saac {minutes} daqiiqo",
+      "hijriDate": "Taariikhda Hijriga",
+      "monthlyTitle": "Jadwalka salaadda {month} ee {city}",
+      "date": "Taariikh",
+      "qiblaTitle": "Jihada Qiblada {city}",
+      "qiblaText": "Laga bilaabo {city}, Qibladu waxay ka xigtaa {degrees}° waqooyiga dhabta ah, dhanka {direction}. Kacbada Maka waxay u jirtaa qiyaastii {distance} km.",
+      "methodTitle": "Sida waqtiyadan loo xisaabiyo",
+      "methodText": "Waqtiyada {city} waxaa lagu xisaabiyaa habka {method}, oo WAQT si caadi ah ugu isticmaasho {country}. App-ka waxaad kaga dooran kartaa 25 hab, waxaadna salaad kasta ku hagaajin kartaa daqiiqad ahaan.",
+      "nearbyTitle": "Waqtiyada salaadda magaalooyinka u dhow",
+      "faqTitle": "Su'aalaha inta badan la is weydiiyo",
+      "faqFajrQuestion": "Goorma ayuu yahay Subaxa {city} maanta?",
+      "faqFajrAnswer": "Subaxa {city} maanta waa {time}, qorraxduna waxay soo baxaysaa {sunrise}.",
+      "faqMaghribQuestion": "Goorma ayuu yahay Maqribka (afurka) {city} maanta?",
+      "faqMaghribAnswer": "Maqribka {city} maanta waa {time}. Bisha Ramadaan, kani waa waqtiga afurka.",
+      "faqQiblaQuestion": "Qibladu xaggee bay ka xigtaa {city}?",
+      "faqQiblaAnswer": "Qiblada {city} waxay ka xigtaa {degrees}° waqooyiga dhabta ah, dhanka {direction}.",
+      "ctaTitle": "Ha seegin salaad {city}",
+      "ctaDescription": "WAQT waxay aadaanta ku dhawaaqdaa waqti salaad kasta, waxay Qiblada ku helaysaa jihayn toos ah, waxayna shaqeysaa internet la'aan."
+    }
   }
 }

@@ -242,5 +242,64 @@
       "title": "Wasiliana Nasi",
       "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia."
     }
+  },
+  "prayerTimes": {
+    "nav": "Nyakati za Swala",
+    "home": "Nyumbani",
+    "prayers": {
+      "fajr": "Alfajiri",
+      "sunrise": "Macheo",
+      "dhuhr": "Adhuhuri",
+      "asr": "Alasiri",
+      "maghrib": "Magharibi",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "kaskazini",
+      "ne": "kaskazini mashariki",
+      "e": "mashariki",
+      "se": "kusini mashariki",
+      "s": "kusini",
+      "sw": "kusini magharibi",
+      "w": "magharibi",
+      "nw": "kaskazini magharibi"
+    },
+    "index": {
+      "metaTitle": "Nyakati za Swala katika Miji {count} Duniani | WAQT",
+      "metaDescription": "Nyakati sahihi za Alfajiri, Adhuhuri, Alasiri, Magharibi na Isha kwa miji {count}, pamoja na ratiba ya mwezi na mwelekeo wa Qibla kwa kila mji.",
+      "title": "Nyakati za swala duniani kote",
+      "description": "Chagua mji wako upate nyakati za swala za leo, ratiba ya mwezi na mwelekeo wa Qibla."
+    },
+    "country": {
+      "metaTitle": "Nyakati za Swala {country} | WAQT",
+      "metaDescription": "Nyakati za swala za leo, ratiba za mwezi na mwelekeo wa Qibla kwa miji ya {country}.",
+      "title": "Nyakati za swala {country}",
+      "description": "Chagua mji wa {country} upate nyakati za swala za leo na ratiba ya mwezi."
+    },
+    "city": {
+      "metaTitle": "Nyakati za Swala {city} Leo | WAQT",
+      "metaDescription": "Nyakati za swala {city}, {country} leo: Alfajiri {fajr}, Adhuhuri {dhuhr}, Alasiri {asr}, Magharibi {maghrib}, Isha {isha}. Ratiba ya mwezi na Qibla.",
+      "title": "Nyakati za swala {city}",
+      "today": "Leo",
+      "nextPrayer": "Swala inayofuata: {prayer}",
+      "remaining": "zimebaki saa {hours} dakika {minutes}",
+      "hijriDate": "Tarehe ya Hijria",
+      "monthlyTitle": "Ratiba ya swala ya {month} kwa {city}",
+      "date": "Tarehe",
+      "qiblaTitle": "Mwelekeo wa Qibla {city}",
+      "qiblaText": "Ukiwa {city}, Qibla iko {degrees}° kutoka kaskazini halisi, kuelekea {direction}. Al-Kaaba iliyoko Makka iko umbali wa takriban km {distance}.",
+      "methodTitle": "Jinsi nyakati hizi zinavyohesabiwa",
+      "methodText": "Nyakati za {city} zinahesabiwa kwa njia ya {method}, ambayo WAQT huitumia kwa chaguo-msingi nchini {country}. Katika programu unaweza kuchagua kati ya njia 25 na kurekebisha kila swala kwa dakika.",
+      "nearbyTitle": "Nyakati za swala katika miji ya karibu",
+      "faqTitle": "Maswali yanayoulizwa mara kwa mara",
+      "faqFajrQuestion": "Alfajiri ni saa ngapi {city} leo?",
+      "faqFajrAnswer": "Alfajiri {city} leo ni saa {time}, na jua linachomoza saa {sunrise}.",
+      "faqMaghribQuestion": "Magharibi (futari) ni saa ngapi {city} leo?",
+      "faqMaghribAnswer": "Magharibi {city} leo ni saa {time}. Katika Ramadhani, huu ndio wakati wa kufuturu.",
+      "faqQiblaQuestion": "Qibla iko upande gani {city}?",
+      "faqQiblaAnswer": "Qibla {city} iko {degrees}° kutoka kaskazini halisi, kuelekea {direction}.",
+      "ctaTitle": "Usikose swala yoyote {city}",
+      "ctaDescription": "WAQT inaadhini kila wakati wa swala, inapata Qibla kwa dira hai na inafanya kazi bila mtandao."
+    }
   }
 }
