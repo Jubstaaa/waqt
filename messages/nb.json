@@ -242,5 +242,64 @@
       "title": "Kontakt oss",
       "description": "Ikke nøl med å kontakte oss for spørsmål, forslag eller tilbakemeldinger. Vi hjelper deg gjerne."
     }
+  },
+  "prayerTimes": {
+    "nav": "Bønnetider",
+    "home": "Hjem",
+    "prayers": {
+      "fajr": "Fajr",
+      "sunrise": "Soloppgang",
+      "dhuhr": "Dhuhr",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "nord",
+      "ne": "nordøst",
+      "e": "øst",
+      "se": "sørøst",
+      "s": "sør",
+      "sw": "sørvest",
+      "w": "vest",
+      "nw": "nordvest"
+    },
+    "index": {
+      "metaTitle": "Bønnetider i {count} byer over hele verden | WAQT",
+      "metaDescription": "Nøyaktige tider for Fajr, Dhuhr, Asr, Maghrib og Isha i {count} byer, med månedsoversikt og Qibla-retning for hver by.",
+      "title": "Bønnetider over hele verden",
+      "description": "Velg byen din for dagens bønnetider, månedsoversikten og Qibla-retningen."
+    },
+    "country": {
+      "metaTitle": "Bønnetider {country} | WAQT",
+      "metaDescription": "Dagens bønnetider, månedsoversikter og Qibla-retning for byer i {country}.",
+      "title": "Bønnetider i {country}",
+      "description": "Velg en by i {country} for dagens bønnetider og månedsoversikten."
+    },
+    "city": {
+      "metaTitle": "Bønnetider {city} i dag | WAQT",
+      "metaDescription": "Bønnetider i {city}, {country} i dag: Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Månedsoversikt og Qibla-retning.",
+      "title": "Bønnetider i {city}",
+      "today": "I dag",
+      "nextPrayer": "Neste bønn: {prayer}",
+      "remaining": "{hours} t {minutes} min igjen",
+      "hijriDate": "Hijri-dato",
+      "monthlyTitle": "Bønnetider i {city} – {month}",
+      "date": "Dato",
+      "qiblaTitle": "Qibla-retning i {city}",
+      "qiblaText": "Fra {city} ligger Qibla {degrees}° fra geografisk nord, mot {direction}. Kaba i Mekka er omtrent {distance} km unna.",
+      "methodTitle": "Slik beregnes tidene",
+      "methodText": "Tidene for {city} beregnes med metoden {method}, som WAQT bruker som standard i {country}. I appen kan du velge mellom 25 metoder og justere hver bønn ned på minuttet.",
+      "nearbyTitle": "Bønnetider i byer i nærheten",
+      "faqTitle": "Ofte stilte spørsmål",
+      "faqFajrQuestion": "Når er Fajr i {city} i dag?",
+      "faqFajrAnswer": "Fajr i {city} er kl. {time} i dag, og soloppgang er kl. {sunrise}.",
+      "faqMaghribQuestion": "Når er Maghrib (iftar) i {city} i dag?",
+      "faqMaghribAnswer": "Maghrib i {city} er kl. {time} i dag. I ramadan er dette tiden for å bryte fasten.",
+      "faqQiblaQuestion": "Hvilken retning er Qibla i {city}?",
+      "faqQiblaAnswer": "I {city} ligger Qibla {degrees}° fra geografisk nord, mot {direction}.",
+      "ctaTitle": "Gå aldri glipp av en bønn i {city}",
+      "ctaDescription": "WAQT spiller adhan ved hver bønnetid, finner Qibla med et live kompass og fungerer offline."
+    }
   }
 }

@@ -242,5 +242,64 @@
       "title": "ያግኙን",
       "description": "ለማንኛውም ጥያቄ፣ ሀሳብ ወይም አስተያየት ያግኙን አትዘገዩ። እርስዎን ለመርዳት ደስተኞች ነን።"
     }
+  },
+  "prayerTimes": {
+    "nav": "የሶላት ሰዓቶች",
+    "home": "መነሻ",
+    "prayers": {
+      "fajr": "ፋጅር",
+      "sunrise": "ፀሐይ መውጫ",
+      "dhuhr": "ዙህር",
+      "asr": "አስር",
+      "maghrib": "ማግሪብ",
+      "isha": "ኢሻ"
+    },
+    "directions": {
+      "n": "ሰሜን",
+      "ne": "ሰሜን ምሥራቅ",
+      "e": "ምሥራቅ",
+      "se": "ደቡብ ምሥራቅ",
+      "s": "ደቡብ",
+      "sw": "ደቡብ ምዕራብ",
+      "w": "ምዕራብ",
+      "nw": "ሰሜን ምዕራብ"
+    },
+    "index": {
+      "metaTitle": "በዓለም ዙሪያ በ{count} ከተሞች የሶላት ሰዓቶች | WAQT",
+      "metaDescription": "ለ{count} ከተሞች ትክክለኛ የፋጅር፣ ዙህር፣ አስር፣ ማግሪብ እና ኢሻ ሰዓቶች፣ ከወርሃዊ መርሐ ግብር እና የእያንዳንዱ ከተማ የቂብላ አቅጣጫ ጋር።",
+      "title": "በዓለም ዙሪያ የሶላት ሰዓቶች",
+      "description": "የዛሬውን የሶላት ሰዓቶች፣ ወርሃዊ መርሐ ግብር እና የቂብላ አቅጣጫ ለማግኘት ከተማዎን ይምረጡ።"
+    },
+    "country": {
+      "metaTitle": "የሶላት ሰዓቶች በ{country} | WAQT",
+      "metaDescription": "በ{country} ላሉ ከተሞች የዛሬ የሶላት ሰዓቶች፣ ወርሃዊ መርሐ ግብር እና የቂብላ አቅጣጫ።",
+      "title": "የሶላት ሰዓቶች በ{country}",
+      "description": "የዛሬውን የሶላት ሰዓቶች እና ወርሃዊ መርሐ ግብር ለማግኘት በ{country} ያለ ከተማ ይምረጡ።"
+    },
+    "city": {
+      "metaTitle": "የ{city} የሶላት ሰዓቶች ዛሬ | WAQT",
+      "metaDescription": "የ{city}፣ {country} የዛሬ የሶላት ሰዓቶች፦ ፋጅር {fajr}፣ ዙህር {dhuhr}፣ አስር {asr}፣ ማግሪብ {maghrib}፣ ኢሻ {isha}። ወርሃዊ መርሐ ግብር እና የቂብላ አቅጣጫ።",
+      "title": "የሶላት ሰዓቶች በ{city}",
+      "today": "ዛሬ",
+      "nextPrayer": "ቀጣይ ሶላት፦ {prayer}",
+      "remaining": "{hours} ሰዓት {minutes} ደቂቃ ቀርቷል",
+      "hijriDate": "የሂጅራ ቀን",
+      "monthlyTitle": "የ{city} የ{month} የሶላት መርሐ ግብር",
+      "date": "ቀን",
+      "qiblaTitle": "የቂብላ አቅጣጫ በ{city}",
+      "qiblaText": "ከ{city} ቂብላ ከእውነተኛው ሰሜን {degrees}° ላይ፣ ወደ {direction} ነው። በመካ የሚገኘው ካዕባ በግምት {distance} ኪ.ሜ ይርቃል።",
+      "methodTitle": "እነዚህ ሰዓቶች እንዴት ይሰላሉ",
+      "methodText": "የ{city} ሰዓቶች WAQT በ{country} በነባሪነት በሚጠቀምበት በ{method} ዘዴ ይሰላሉ። በመተግበሪያው ውስጥ ከ25 ዘዴዎች መምረጥ እና እያንዳንዱን ሶላት በደቂቃ ማስተካከል ይችላሉ።",
+      "nearbyTitle": "በአቅራቢያ ባሉ ከተሞች የሶላት ሰዓቶች",
+      "faqTitle": "ተደጋግመው የሚጠየቁ ጥያቄዎች",
+      "faqFajrQuestion": "ዛሬ በ{city} ፋጅር ስንት ሰዓት ነው?",
+      "faqFajrAnswer": "ዛሬ በ{city} ፋጅር {time} ላይ ሲሆን ፀሐይ የምትወጣው {sunrise} ላይ ነው።",
+      "faqMaghribQuestion": "ዛሬ በ{city} ማግሪብ (ኢፍጣር) ስንት ሰዓት ነው?",
+      "faqMaghribAnswer": "ዛሬ በ{city} ማግሪብ {time} ላይ ነው። በረመዳን ይህ ጾም የሚፈታበት ሰዓት ነው።",
+      "faqQiblaQuestion": "በ{city} ቂብላ በየትኛው አቅጣጫ ነው?",
+      "faqQiblaAnswer": "በ{city} ቂብላ ከእውነተኛው ሰሜን {degrees}° ላይ፣ ወደ {direction} ነው።",
+      "ctaTitle": "በ{city} አንድም ሶላት አያምልጥዎ",
+      "ctaDescription": "WAQT በእያንዳንዱ የሶላት ሰዓት አዛን ያሰማል፣ በቀጥታ ኮምፓስ ቂብላን ያገኛል እና ያለ ኢንተርኔት ይሰራል።"
+    }
   }
 }

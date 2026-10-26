@@ -242,5 +242,64 @@
       "title": "Hubungi Kami",
       "description": "Jangan ragu untuk menghubungi kami untuk pertanyaan, saran, atau umpan balik. Kami senang membantu Anda."
     }
+  },
+  "prayerTimes": {
+    "nav": "Jadwal Sholat",
+    "home": "Beranda",
+    "prayers": {
+      "fajr": "Subuh",
+      "sunrise": "Terbit",
+      "dhuhr": "Dzuhur",
+      "asr": "Ashar",
+      "maghrib": "Maghrib",
+      "isha": "Isya"
+    },
+    "directions": {
+      "n": "utara",
+      "ne": "timur laut",
+      "e": "timur",
+      "se": "tenggara",
+      "s": "selatan",
+      "sw": "barat daya",
+      "w": "barat",
+      "nw": "barat laut"
+    },
+    "index": {
+      "metaTitle": "Jadwal Sholat di {count} Kota Seluruh Dunia | WAQT",
+      "metaDescription": "Jadwal sholat Subuh, Dzuhur, Ashar, Maghrib dan Isya yang akurat untuk {count} kota, lengkap dengan jadwal bulanan dan arah kiblat.",
+      "title": "Jadwal sholat di seluruh dunia",
+      "description": "Pilih kota Anda untuk melihat jadwal sholat hari ini, jadwal bulanan, dan arah kiblat."
+    },
+    "country": {
+      "metaTitle": "Jadwal Sholat {country} Hari Ini | WAQT",
+      "metaDescription": "Jadwal sholat hari ini, jadwal bulanan, dan arah kiblat untuk kota-kota di {country}.",
+      "title": "Jadwal sholat di {country}",
+      "description": "Pilih kota di {country} untuk melihat jadwal sholat hari ini dan jadwal bulanan."
+    },
+    "city": {
+      "metaTitle": "Jadwal Sholat {city} Hari Ini | WAQT",
+      "metaDescription": "Jadwal sholat {city}, {country} hari ini: Subuh {fajr}, Dzuhur {dhuhr}, Ashar {asr}, Maghrib {maghrib}, Isya {isha}. Jadwal bulanan dan arah kiblat.",
+      "title": "Jadwal sholat {city}",
+      "today": "Hari ini",
+      "nextPrayer": "Sholat berikutnya: {prayer}",
+      "remaining": "{hours}j {minutes}m lagi",
+      "hijriDate": "Tanggal Hijriah",
+      "monthlyTitle": "Jadwal sholat {city} bulan {month}",
+      "date": "Tanggal",
+      "qiblaTitle": "Arah kiblat di {city}",
+      "qiblaText": "Dari {city}, arah kiblat adalah {degrees}° dari utara sejati, ke arah {direction}. Ka'bah di Makkah berjarak sekitar {distance} km.",
+      "methodTitle": "Cara menghitung waktu sholat ini",
+      "methodText": "Waktu sholat untuk {city} dihitung dengan metode {method}, yang digunakan WAQT secara default di {country}. Di aplikasi, Anda dapat memilih dari 25 metode dan menyesuaikan setiap waktu sholat per menit.",
+      "nearbyTitle": "Jadwal sholat di kota terdekat",
+      "faqTitle": "Pertanyaan yang sering diajukan",
+      "faqFajrQuestion": "Jam berapa waktu Subuh di {city} hari ini?",
+      "faqFajrAnswer": "Waktu Subuh di {city} hari ini pukul {time}, dan matahari terbit pukul {sunrise}.",
+      "faqMaghribQuestion": "Jam berapa waktu Maghrib (buka puasa) di {city} hari ini?",
+      "faqMaghribAnswer": "Waktu Maghrib di {city} hari ini pukul {time}. Selama Ramadan, ini adalah waktu berbuka puasa.",
+      "faqQiblaQuestion": "Ke arah mana kiblat di {city}?",
+      "faqQiblaAnswer": "Kiblat di {city} berada {degrees}° dari utara sejati, ke arah {direction}.",
+      "ctaTitle": "Jangan lewatkan sholat di {city}",
+      "ctaDescription": "WAQT mengumandangkan azan di setiap waktu sholat, menemukan arah kiblat dengan kompas langsung, dan bisa digunakan secara offline."
+    }
   }
 }

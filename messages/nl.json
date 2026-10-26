@@ -242,5 +242,64 @@
       "title": "Neem Contact Op",
       "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag."
     }
+  },
+  "prayerTimes": {
+    "nav": "Gebedstijden",
+    "home": "Home",
+    "prayers": {
+      "fajr": "Fajr",
+      "sunrise": "Zonsopkomst",
+      "dhuhr": "Dhuhr",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "het noorden",
+      "ne": "het noordoosten",
+      "e": "het oosten",
+      "se": "het zuidoosten",
+      "s": "het zuiden",
+      "sw": "het zuidwesten",
+      "w": "het westen",
+      "nw": "het noordwesten"
+    },
+    "index": {
+      "metaTitle": "Gebedstijden in {count} steden wereldwijd | WAQT",
+      "metaDescription": "Nauwkeurige tijden voor Fajr, Dhuhr, Asr, Maghrib en Isha in {count} steden, met maandoverzicht en Qibla-richting voor elke stad.",
+      "title": "Gebedstijden wereldwijd",
+      "description": "Kies je stad voor de gebedstijden van vandaag, het maandoverzicht en de Qibla-richting."
+    },
+    "country": {
+      "metaTitle": "Gebedstijden {country} | WAQT",
+      "metaDescription": "Gebedstijden van vandaag, maandoverzichten en de Qibla-richting voor steden in {country}.",
+      "title": "Gebedstijden in {country}",
+      "description": "Kies een stad in {country} voor de gebedstijden van vandaag en het maandoverzicht."
+    },
+    "city": {
+      "metaTitle": "Gebedstijden {city} vandaag | WAQT",
+      "metaDescription": "Gebedstijden {city}, {country} vandaag: Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Maandoverzicht en Qibla-richting.",
+      "title": "Gebedstijden in {city}",
+      "today": "Vandaag",
+      "nextPrayer": "Volgend gebed: {prayer}",
+      "remaining": "nog {hours} u {minutes} min",
+      "hijriDate": "Hijri-datum",
+      "monthlyTitle": "Gebedstijden {city} – {month}",
+      "date": "Datum",
+      "qiblaTitle": "Qibla-richting in {city}",
+      "qiblaText": "Vanuit {city} ligt de Qibla op {degrees}° vanaf het geografische noorden, richting {direction}. De Kaaba in Mekka ligt op ongeveer {distance} km afstand.",
+      "methodTitle": "Hoe deze tijden worden berekend",
+      "methodText": "De tijden voor {city} worden berekend met de methode {method}, die WAQT standaard gebruikt in {country}. In de app kun je kiezen uit 25 methodes en elk gebed per minuut aanpassen.",
+      "nearbyTitle": "Gebedstijden in steden in de buurt",
+      "faqTitle": "Veelgestelde vragen",
+      "faqFajrQuestion": "Hoe laat is Fajr vandaag in {city}?",
+      "faqFajrAnswer": "Fajr is vandaag in {city} om {time} en de zon komt op om {sunrise}.",
+      "faqMaghribQuestion": "Hoe laat is Maghrib (iftar) vandaag in {city}?",
+      "faqMaghribAnswer": "Maghrib is vandaag in {city} om {time}. Tijdens de ramadan is dit het moment om het vasten te verbreken.",
+      "faqQiblaQuestion": "In welke richting ligt de Qibla in {city}?",
+      "faqQiblaAnswer": "In {city} ligt de Qibla op {degrees}° vanaf het geografische noorden, richting {direction}.",
+      "ctaTitle": "Mis nooit meer een gebed in {city}",
+      "ctaDescription": "WAQT speelt de adhan af bij elke gebedstijd, vindt de Qibla met een live kompas en werkt ook offline."
+    }
   }
 }

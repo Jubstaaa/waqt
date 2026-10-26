@@ -242,5 +242,64 @@
       "title": "Tuntube Mu",
       "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku."
     }
+  },
+  "prayerTimes": {
+    "nav": "Lokutan Salla",
+    "home": "Gida",
+    "prayers": {
+      "fajr": "Asuba",
+      "sunrise": "Fitowar rana",
+      "dhuhr": "Azahar",
+      "asr": "La'asar",
+      "maghrib": "Magariba",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "arewa",
+      "ne": "arewa maso gabas",
+      "e": "gabas",
+      "se": "kudu maso gabas",
+      "s": "kudu",
+      "sw": "kudu maso yamma",
+      "w": "yamma",
+      "nw": "arewa maso yamma"
+    },
+    "index": {
+      "metaTitle": "Lokutan Salla a Birane {count} na Duniya | WAQT",
+      "metaDescription": "Sahihan lokutan Asuba, Azahar, La'asar, Magariba da Isha na birane {count}, tare da jadawalin wata da alƙiblar kowane birni.",
+      "title": "Lokutan salla a duk duniya",
+      "description": "Zaɓi garinku don ganin lokutan salla na yau, jadawalin wata da alƙibla."
+    },
+    "country": {
+      "metaTitle": "Lokutan Salla a {country} | WAQT",
+      "metaDescription": "Lokutan salla na yau, jadawalin wata da alƙibla na biranen {country}.",
+      "title": "Lokutan salla a {country}",
+      "description": "Zaɓi birni a {country} don ganin lokutan salla na yau da jadawalin wata."
+    },
+    "city": {
+      "metaTitle": "Lokutan Salla {city} Yau | WAQT",
+      "metaDescription": "Lokutan salla a {city}, {country} yau: Asuba {fajr}, Azahar {dhuhr}, La'asar {asr}, Magariba {maghrib}, Isha {isha}. Jadawalin wata da alƙibla.",
+      "title": "Lokutan salla a {city}",
+      "today": "Yau",
+      "nextPrayer": "Salla ta gaba: {prayer}",
+      "remaining": "saura awa {hours} da minti {minutes}",
+      "hijriDate": "Kwanan watan Hijira",
+      "monthlyTitle": "Jadawalin salla na {month} a {city}",
+      "date": "Kwanan wata",
+      "qiblaTitle": "Alƙibla a {city}",
+      "qiblaText": "Daga {city}, alƙibla tana a {degrees}° daga ainihin arewa, zuwa {direction}. Ka'aba da ke Makka tana da nisan kimanin kilomita {distance}.",
+      "methodTitle": "Yadda ake lissafin waɗannan lokuta",
+      "methodText": "Ana lissafin lokutan {city} da hanyar {method}, wadda WAQT ke amfani da ita a {country} kai tsaye. A cikin app za ka iya zaɓa daga hanyoyi 25 kuma ka daidaita kowace salla da minti.",
+      "nearbyTitle": "Lokutan salla a biranen da ke kusa",
+      "faqTitle": "Tambayoyin da ake yawan yi",
+      "faqFajrQuestion": "Wane lokaci ne Asuba a {city} yau?",
+      "faqFajrAnswer": "Asuba a {city} yau ƙarfe {time} ne, kuma rana za ta fito ƙarfe {sunrise}.",
+      "faqMaghribQuestion": "Wane lokaci ne Magariba (buɗa baki) a {city} yau?",
+      "faqMaghribAnswer": "Magariba a {city} yau ƙarfe {time} ne. A watan Ramadan, wannan shi ne lokacin buɗa baki.",
+      "faqQiblaQuestion": "Ina alƙibla take a {city}?",
+      "faqQiblaAnswer": "Alƙibla a {city} tana a {degrees}° daga ainihin arewa, zuwa {direction}.",
+      "ctaTitle": "Kada ka rasa wata salla a {city}",
+      "ctaDescription": "WAQT na kiran sallah a kowane lokacin salla, tana nemo alƙibla da kamfas kai tsaye kuma tana aiki ba tare da intanet ba."
+    }
   }
 }

@@ -242,5 +242,64 @@
       "title": "Contactez-Nous",
       "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider."
     }
+  },
+  "prayerTimes": {
+    "nav": "Horaires de prière",
+    "home": "Accueil",
+    "prayers": {
+      "fajr": "Fajr",
+      "sunrise": "Lever du soleil",
+      "dhuhr": "Dhuhr",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    },
+    "directions": {
+      "n": "le nord",
+      "ne": "le nord-est",
+      "e": "l'est",
+      "se": "le sud-est",
+      "s": "le sud",
+      "sw": "le sud-ouest",
+      "w": "l'ouest",
+      "nw": "le nord-ouest"
+    },
+    "index": {
+      "metaTitle": "Horaires de prière dans {count} villes du monde | WAQT",
+      "metaDescription": "Horaires précis de Fajr, Dhuhr, Asr, Maghrib et Isha pour {count} villes, avec calendrier mensuel et direction de la Qibla pour chaque ville.",
+      "title": "Horaires de prière dans le monde",
+      "description": "Choisissez votre ville pour les horaires de prière du jour, le calendrier mensuel et la direction de la Qibla."
+    },
+    "country": {
+      "metaTitle": "Horaires de prière {country} | WAQT",
+      "metaDescription": "Horaires de prière du jour, calendriers mensuels et direction de la Qibla pour les villes de {country}.",
+      "title": "Horaires de prière : {country}",
+      "description": "Choisissez une ville ({country}) pour les horaires de prière du jour et le calendrier mensuel."
+    },
+    "city": {
+      "metaTitle": "Horaires de prière {city} aujourd'hui | WAQT",
+      "metaDescription": "Horaires de prière à {city} ({country}) aujourd'hui : Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Calendrier mensuel et Qibla.",
+      "title": "Horaires de prière à {city}",
+      "today": "Aujourd'hui",
+      "nextPrayer": "Prochaine prière : {prayer}",
+      "remaining": "encore {hours} h {minutes} min",
+      "hijriDate": "Date de l'Hégire",
+      "monthlyTitle": "Horaires de prière à {city} – {month}",
+      "date": "Date",
+      "qiblaTitle": "Direction de la Qibla à {city}",
+      "qiblaText": "Depuis {city}, la Qibla se trouve à {degrees}° du nord géographique, vers {direction}. La Kaaba à La Mecque est à environ {distance} km.",
+      "methodTitle": "Comment ces horaires sont calculés",
+      "methodText": "Les horaires de {city} sont calculés avec la méthode {method}, utilisée par défaut par WAQT pour ce pays ({country}). Dans l'application, vous pouvez choisir parmi 25 méthodes et ajuster chaque prière à la minute près.",
+      "nearbyTitle": "Horaires de prière dans les villes voisines",
+      "faqTitle": "Questions fréquentes",
+      "faqFajrQuestion": "À quelle heure est Fajr à {city} aujourd'hui ?",
+      "faqFajrAnswer": "Aujourd'hui à {city}, Fajr est à {time} et le lever du soleil à {sunrise}.",
+      "faqMaghribQuestion": "À quelle heure est Maghrib (iftar) à {city} aujourd'hui ?",
+      "faqMaghribAnswer": "Aujourd'hui à {city}, Maghrib est à {time}. Pendant le Ramadan, c'est l'heure de la rupture du jeûne.",
+      "faqQiblaQuestion": "Quelle est la direction de la Qibla à {city} ?",
+      "faqQiblaAnswer": "À {city}, la Qibla se trouve à {degrees}° du nord géographique, vers {direction}.",
+      "ctaTitle": "Ne manquez plus aucune prière à {city}",
+      "ctaDescription": "WAQT diffuse l'adhan à chaque heure de prière, trouve la Qibla avec une boussole en temps réel et fonctionne hors ligne."
+    }
   }
 }

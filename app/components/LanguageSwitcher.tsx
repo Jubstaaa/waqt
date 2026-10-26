@@ -69,6 +69,19 @@ export default function LanguageSwitcher() {
       return;
     }
 
+    // Country and city prayer pages exist only in some locales and ship without
+    // RSC payloads, so they switch with a full load to the page's own hreflang
+    // alternate, or to that locale's prayer times directory when there is none.
+    if (pathname.startsWith("/prayer-times/")) {
+      const alternate = document.querySelector<HTMLLinkElement>(
+        `link[rel="alternate"][hreflang="${newLocale}"]`
+      );
+      window.location.assign(
+        alternate ? new URL(alternate.href).pathname : `/${newLocale}/prayer-times/`
+      );
+      return;
+    }
+
     // Use next-intl's router which handles locale switching automatically
     router.push(pathname, { locale: newLocale });
     setIsOpen(false);

@@ -13,6 +13,7 @@ export default function Footer() {
 
   const currentYear = new Date().getFullYear();
   const t = useTranslations("footer");
+  const tPrayerTimes = useTranslations("prayerTimes");
 
   if (isEmbedded) {
     return null;
@@ -82,6 +83,14 @@ export default function Footer() {
               {t("quickLinks.title")}
             </h3>
             <ul className="space-y-3">
+              <li>
+                <Link
+                  href="/prayer-times"
+                  className="text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current"
+                >
+                  {tPrayerTimes("nav")}
+                </Link>
+              </li>
               <li>
                 <Link
                   href="/support"
