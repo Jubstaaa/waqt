@@ -242,5 +242,16 @@
       "title": "Entre em Contato",
       "description": "Não hesite em nos contatar para qualquer dúvida, sugestão ou feedback. Ficaremos felizes em ajudá-lo."
     }
+  },
+  "guides": {
+    "nav": "Guias",
+    "home": "Início",
+    "title": "Guias de oração",
+    "description": "Respostas claras para as perguntas que os muçulmanos fazem sobre horários de oração, a Qibla e o Ramadã.",
+    "metaTitle": "Guias de horários de oração, Qibla e Ramadã | WAQT",
+    "metaDescription": "Por que os horários de oração variam, como encontrar a Qibla, rezar em altas latitudes e os horários de imsak, suhur e iftar explicados.",
+    "readingTime": "{minutes} min de leitura",
+    "ctaTitle": "Horários de oração confiáveis, onde quer que você esteja",
+    "ctaDescription": "O WAQT calcula cada oração para sua localização com 25 métodos, toca o adhan na hora certa e encontra a Qibla com uma bússola ao vivo."
   }
 }

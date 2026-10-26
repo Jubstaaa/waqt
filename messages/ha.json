@@ -242,5 +242,16 @@
       "title": "Tuntube Mu",
       "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku."
     }
+  },
+  "guides": {
+    "nav": "Jagorori",
+    "home": "Gida",
+    "title": "Jagororin salla",
+    "description": "Amsoshi bayyanannu ga tambayoyin da Musulmi ke yi game da lokutan salla, Alƙibla da Ramadan.",
+    "metaTitle": "Jagororin Lokutan Salla, Alƙibla da Ramadan | WAQT",
+    "metaDescription": "Dalilin da lokutan salla ke bambanta, yadda ake gano Alƙibla, salla a manyan latitudes, da bayanin lokutan imsak, sahur da buɗa baki.",
+    "readingTime": "Karatun minti {minutes}",
+    "ctaTitle": "Lokutan salla da za ku amince da su, a duk inda kuke",
+    "ctaDescription": "WAQT na lissafin kowace salla don wurinku da hanyoyi 25, yana kunna kiran salla a kan lokaci kuma yana nuna Alƙibla da kamfas kai tsaye."
   }
 }

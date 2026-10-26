@@ -242,5 +242,16 @@
       "title": "Hubungi Kami",
       "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda."
     }
+  },
+  "guides": {
+    "nav": "Panduan",
+    "home": "Laman utama",
+    "title": "Panduan solat",
+    "description": "Jawapan jelas kepada soalan umat Islam tentang waktu solat, arah kiblat dan Ramadan.",
+    "metaTitle": "Panduan Waktu Solat, Arah Kiblat dan Ramadan | WAQT",
+    "metaDescription": "Mengapa waktu solat berbeza, cara mencari arah kiblat, solat di latitud tinggi, serta waktu imsak, sahur dan berbuka puasa dijelaskan.",
+    "readingTime": "{minutes} minit bacaan",
+    "ctaTitle": "Waktu solat yang boleh anda percayai, di mana jua anda berada",
+    "ctaDescription": "WAQT mengira setiap waktu solat untuk lokasi anda dengan 25 kaedah, memainkan azan tepat pada waktunya dan mencari kiblat dengan kompas langsung."
   }
 }

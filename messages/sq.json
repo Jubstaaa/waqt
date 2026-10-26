@@ -242,5 +242,16 @@
       "title": "Na Kontaktoni",
       "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë."
     }
+  },
+  "guides": {
+    "nav": "Udhëzues",
+    "home": "Kreu",
+    "title": "Udhëzues për namazin",
+    "description": "Përgjigje të qarta për pyetjet që bëjnë myslimanët për kohët e namazit, kiblen dhe Ramazanin.",
+    "metaTitle": "Udhëzues për kohët e namazit, kiblen dhe Ramazanin | WAQT",
+    "metaDescription": "Pse ndryshojnë kohët e namazit, si ta gjeni kiblen, namazi në gjerësi të larta gjeografike dhe kohët e imsakut, syfyrit dhe iftarit të shpjeguara.",
+    "readingTime": "{minutes} min lexim",
+    "ctaTitle": "Kohë namazi që mund t'u besoni, kudo që të jeni",
+    "ctaDescription": "WAQT llogarit çdo namaz për vendndodhjen tuaj me 25 metoda, lëshon ezanin në kohë dhe gjen kiblen me busull të drejtpërdrejtë."
   }
 }

@@ -242,5 +242,16 @@
       "title": "Wasiliana Nasi",
       "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia."
     }
+  },
+  "guides": {
+    "nav": "Miongozo",
+    "home": "Nyumbani",
+    "title": "Miongozo ya swala",
+    "description": "Majibu wazi kwa maswali ambayo Waislamu huuliza kuhusu nyakati za swala, Qibla na Ramadhani.",
+    "metaTitle": "Miongozo ya Nyakati za Swala, Qibla na Ramadhani | WAQT",
+    "metaDescription": "Kwa nini nyakati za swala hutofautiana, jinsi ya kupata Qibla, kuswali katika latitudo za juu, na nyakati za imsak, daku na futari zimeelezwa.",
+    "readingTime": "Dakika {minutes} za kusoma",
+    "ctaTitle": "Nyakati za swala unazoweza kuamini, popote ulipo",
+    "ctaDescription": "WAQT hukokotoa kila swala kwa eneo lako kwa njia 25, hucheza adhana kwa wakati na hupata Qibla kwa dira ya moja kwa moja."
   }
 }

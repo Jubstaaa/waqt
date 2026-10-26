@@ -242,5 +242,16 @@
       "title": "Nala Soo Xidhiidh",
       "description": "Ha ka cabbi su'aal, talo, ama jawaab celin. Waxaan ku faraxsanahay inaan kaa caawino."
     }
+  },
+  "guides": {
+    "nav": "Hagayaal",
+    "home": "Bogga hore",
+    "title": "Hagayaasha salaadda",
+    "description": "Jawaabo cad oo ku saabsan su'aalaha Muslimiintu ka qabaan waqtiyada salaadda, Qiblada iyo Ramadaanka.",
+    "metaTitle": "Hagayaasha Waqtiyada Salaadda, Qiblada iyo Ramadaanka | WAQT",
+    "metaDescription": "Sababta waqtiyada salaaddu u kala duwan yihiin, sida loo helo Qiblada, salaadda meelaha waqooyi ee fog, iyo waqtiyada imsaakka, suxuurka iyo afurka.",
+    "readingTime": "{minutes} daqiiqo akhris",
+    "ctaTitle": "Waqtiyo salaadeed aad ku kalsoonaan karto, meel kasta oo aad joogto",
+    "ctaDescription": "WAQT wuxuu xisaabiyaa salaad kasta goobtaada isagoo adeegsanaya 25 hab, wuxuu ku dhawaaqaa aadaanka waqtigiisa, wuxuuna ku helaa Qiblada kombaas toos ah."
   }
 }

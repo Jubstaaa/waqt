@@ -242,5 +242,16 @@
       "title": "Kontaktieren Sie Uns",
       "description": "Zögern Sie nicht, uns bei Fragen, Vorschlägen oder Feedback zu kontaktieren. Wir helfen Ihnen gerne."
     }
+  },
+  "guides": {
+    "nav": "Ratgeber",
+    "home": "Startseite",
+    "title": "Gebets-Ratgeber",
+    "description": "Klare Antworten auf die Fragen, die Muslime zu Gebetszeiten, Qibla und Ramadan stellen.",
+    "metaTitle": "Ratgeber zu Gebetszeiten, Qibla und Ramadan | WAQT",
+    "metaDescription": "Warum Gebetszeiten abweichen, wie Sie die Qibla finden, Beten in hohen Breitengraden sowie Imsak, Sahur und Iftar erklärt.",
+    "readingTime": "{minutes} Min. Lesezeit",
+    "ctaTitle": "Gebetszeiten, auf die Sie sich verlassen können – wo immer Sie sind",
+    "ctaDescription": "WAQT berechnet jedes Gebet für Ihren Standort mit 25 Methoden, spielt den Adhan pünktlich ab und findet die Qibla mit einem Live-Kompass."
   }
 }

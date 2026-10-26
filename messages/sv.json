@@ -242,5 +242,16 @@
       "title": "Kontakta oss",
       "description": "Tveka inte att kontakta oss för frågor, förslag eller feedback. Vi hjälper dig gärna."
     }
+  },
+  "guides": {
+    "nav": "Guider",
+    "home": "Hem",
+    "title": "Bönguider",
+    "description": "Tydliga svar på frågorna muslimer ställer om bönetider, qibla och ramadan.",
+    "metaTitle": "Guider om bönetider, qibla och ramadan | WAQT",
+    "metaDescription": "Varför bönetiderna skiljer sig åt, hur du hittar qibla, bön på höga breddgrader och imsak, suhur och iftar förklarat.",
+    "readingTime": "{minutes} min läsning",
+    "ctaTitle": "Bönetider du kan lita på, var du än är",
+    "ctaDescription": "WAQT beräknar varje bön för din plats med 25 metoder, spelar adhan i tid och hittar qibla med en livekompass."
   }
 }
