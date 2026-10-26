@@ -1,8 +1,12 @@
-import { Link } from "@/i18n/navigation";
+import { getLocale } from "next-intl/server";
+
+import { localePath } from "@/lib/hreflang";
 
 import type { PrayerTimesHeaderProps } from "./prayer-times.types";
 
-export default function PrayerTimesHeader({ title, description, breadcrumbs }: PrayerTimesHeaderProps) {
+export default async function PrayerTimesHeader({ title, description, breadcrumbs }: PrayerTimesHeaderProps) {
+  const locale = await getLocale();
+
   return (
     <header className="container mx-auto px-4 md:px-6 pt-20 md:pt-24 pb-8">
       <nav aria-label="Breadcrumb" className="mb-6">
@@ -11,9 +15,9 @@ export default function PrayerTimesHeader({ title, description, breadcrumbs }: P
             <li key={item.label} className="flex items-center gap-2">
               {index > 0 && <span aria-hidden="true">/</span>}
               {item.href ? (
-                <Link href={item.href} className="hover:text-waqt-primary transition-colors">
+                <a href={localePath(locale, item.href)} className="hover:text-waqt-primary transition-colors">
                   {item.label}
-                </Link>
+                </a>
               ) : (
                 <span aria-current="page" className="text-foreground">
                   {item.label}

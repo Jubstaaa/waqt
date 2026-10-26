@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/prune-rsc-payloads.mjs",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "next build && wrangler deploy",
+    "deploy": "bun run build && wrangler deploy",
     "deploy:app-links": "wrangler deploy -c app-links/wrangler.jsonc"
   },
   "dependencies": {

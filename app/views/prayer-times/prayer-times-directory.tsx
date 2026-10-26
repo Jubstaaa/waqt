@@ -1,7 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 
-import { Link } from "@/i18n/navigation";
-import { getCitiesForLocale, getCountries, getCountryName, getCountryPath } from "@/lib/prayer-times/cities";
+import { getCitiesForLocale, getCountries, getCountryHref, getCountryName } from "@/lib/prayer-times/cities";
 
 import CityLinks from "./city-links";
 import PrayerTimesHeader from "./prayer-times-header";
@@ -14,7 +13,7 @@ export default async function PrayerTimesDirectory() {
 
   const localCities = getCitiesForLocale(locale).filter((city) => locale !== "en" || city.population >= 3_000_000);
   const countries = getCountries()
-    .map(({ country, cc }) => ({ country, name: getCountryName(cc, locale), ...getCountryPath(country, locale) }))
+    .map(({ country, cc }) => ({ country, name: getCountryName(cc, locale), href: getCountryHref(country, locale) }))
     .sort((a, b) => a.name.localeCompare(b.name, locale));
 
   return (
@@ -27,15 +26,11 @@ export default async function PrayerTimesDirectory() {
       <div className="container mx-auto flex flex-col gap-12 px-4 pb-20 md:px-6">
         <CityLinks cities={localCities.slice(0, 48)} />
         <ul className="columns-2 gap-6 sm:columns-3 lg:columns-4">
-          {countries.map(({ country, name, locale: pageLocale, path }) => (
+          {countries.map(({ country, name, href }) => (
             <li key={country} className="mb-2 break-inside-avoid">
-              <Link
-                href={path}
-                locale={pageLocale}
-                className="text-foreground-secondary hover:text-waqt-primary transition-colors"
-              >
+              <a href={href} className="text-foreground-secondary hover:text-waqt-primary transition-colors">
                 {name}
-              </Link>
+              </a>
             </li>
           ))}
         </ul>

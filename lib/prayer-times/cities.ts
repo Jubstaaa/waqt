@@ -1,4 +1,5 @@
 import { routing } from "@/i18n/routing";
+import { localePath } from "@/lib/hreflang";
 
 import citiesData from "./cities.json";
 import { COUNTRY_LOCALES, INDIA_STATE_LOCALES } from "./prayer-times.constants";
@@ -59,16 +60,16 @@ export function getCountryName(cc: string, locale: string) {
   return new Intl.DisplayNames([locale, routing.defaultLocale], { type: "region" }).of(cc) ?? cc;
 }
 
-export function getCountryPath(country: string, locale: string) {
+export function getCountryHref(country: string, locale: string) {
   const pageLocale = getCountryLocales(country).includes(locale) ? locale : routing.defaultLocale;
 
-  return { locale: pageLocale, path: `/prayer-times/${country}` };
+  return localePath(pageLocale, `/prayer-times/${country}`);
 }
 
 // A city link in a locale that has no page for that city points at the
 // English page instead, so a directory in e.g. Malayalam is never empty.
-export function getCityPath(city: City, locale: string) {
+export function getCityHref(city: City, locale: string) {
   const pageLocale = hasCityPage(city, locale) ? locale : routing.defaultLocale;
 
-  return { locale: pageLocale, path: `/prayer-times/${city.country}/${city.slug}` };
+  return localePath(pageLocale, `/prayer-times/${city.country}/${city.slug}`);
 }
