@@ -6,6 +6,9 @@ on:
     pull_request:
         branches: [main]
     workflow_dispatch:
+    # Prayer time pages carry today's times, so the site is rebuilt daily.
+    schedule:
+        - cron: "15 0 * * *"
 
 concurrency:
     group: ci-${{ github.ref }}
@@ -33,7 +36,7 @@ jobs:
             # otherwise replace the live site. There is no out/index.html because
             # every locale is prefixed, so /en/ is the real entry point. The page
             # count check catches a build that silently drops locales — there are
-            # 34 locales × 4 routes, plus 404 and _not-found.
+            # 34 locales × 4 routes plus the prayer time pages (~2,500).
             #
             # The CDN grep matters most. Screenshots live in the haccoo-waqt R2 bucket, so if
             # that base ever falls out of the bundle every image on the page 404s
@@ -44,7 +47,8 @@ jobs:
                   test -s out/en/index.html
                   test -s out/tr/index.html
                   test -s out/en/support/index.html
-                  test "$(find out -name index.html | wc -l)" -ge 136
+                  test "$(find out -name index.html | wc -l)" -ge 2000
+                  test -s out/tr/prayer-times/turkiye/istanbul/index.html
                   grep -q 'WAQT' out/en/index.html
                   grep -q 'cdn.haccoo.dev' out/en/index.html
                   ! grep -rq 'src="/images/' out/
