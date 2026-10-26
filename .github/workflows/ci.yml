@@ -17,6 +17,11 @@ concurrency:
 jobs:
     build:
         runs-on: ubuntu-latest
+        # The deploy step only runs once these secrets exist; until then main is
+        # deployed by hand with `bun run deploy`.
+        env:
+            CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+            CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         steps:
             - uses: actions/checkout@v7
             - uses: oven-sh/setup-bun@v2
@@ -54,9 +59,8 @@ jobs:
                   grep -q 'cdn.haccoo.dev' out/en/index.html
                   ! grep -rq 'src="/images/' out/
 
-            # Cloudflare Workers Builds deploys main on every push, but nothing
-            # pushes on a quiet day. The scheduled run calls the worker's deploy
-            # hook so the prayer time pages are rebuilt with that day's times.
-            - name: Trigger the daily Cloudflare deploy
-              if: github.event_name == 'schedule'
-              run: curl -fsS -X POST "${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}"
+            # Prayer time pages carry today's times, so the scheduled run has to
+            # deploy for the daily rebuild to reach the site.
+            - name: Deploy to Cloudflare Workers
+              if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && env.CLOUDFLARE_API_TOKEN != ''
+              run: bunx wrangler deploy
