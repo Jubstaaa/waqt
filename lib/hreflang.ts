@@ -4,24 +4,17 @@ const baseUrl = "https://waqt.haccoo.dev";
 
 // Every URL carries a locale prefix and a trailing slash, matching
 // `localePrefix: 'always'` and `trailingSlash: true`.
-export function localePath(locale: string, path: string) {
+function localeUrl(locale: string, path: string) {
   const cleanPath = path.startsWith("/") ? path : `/${path}`;
   const suffix = cleanPath === "/" ? "/" : `${cleanPath}/`;
 
-  return `/${locale}${suffix}`;
+  return `${baseUrl}/${locale}${suffix}`;
 }
 
-function localeUrl(locale: string, path: string) {
-  return `${baseUrl}${localePath(locale, path)}`;
-}
-
-export function generateHreflangAlternates(
-  path: string,
-  locales: readonly string[] = routing.locales
-) {
+export function generateHreflangAlternates(path: string) {
   const languages: Record<string, string> = {};
 
-  locales.forEach((locale) => {
+  routing.locales.forEach((locale) => {
     languages[locale] = localeUrl(locale, path);
   });
 

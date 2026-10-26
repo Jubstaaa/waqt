@@ -4,15 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/prune-rsc-payloads.mjs",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "bun run build && wrangler deploy",
+    "deploy": "next build && wrangler deploy",
     "deploy:app-links": "wrangler deploy -c app-links/wrangler.jsonc"
   },
   "dependencies": {
     "@next/third-parties": "^16.1.3",
-    "adhan": "^4.4.6",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lodash": "^4.17.21",
