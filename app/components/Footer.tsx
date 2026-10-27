@@ -13,6 +13,7 @@ export default function Footer() {
 
   const currentYear = new Date().getFullYear();
   const t = useTranslations("footer");
+  const tGuides = useTranslations("guides");
 
   if (isEmbedded) {
     return null;
@@ -82,6 +83,14 @@ export default function Footer() {
               {t("quickLinks.title")}
             </h3>
             <ul className="space-y-3">
+              <li>
+                <Link
+                  href="/guides"
+                  className="text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current"
+                >
+                  {tGuides("nav")}
+                </Link>
+              </li>
               <li>
                 <Link
                   href="/support"

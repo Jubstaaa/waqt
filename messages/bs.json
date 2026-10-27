@@ -242,5 +242,16 @@
       "title": "Kontaktirajte Nas",
       "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći."
     }
+  },
+  "guides": {
+    "nav": "Vodiči",
+    "home": "Početna",
+    "title": "Vodiči za namaz",
+    "description": "Jasni odgovori na pitanja muslimana o vaktovima namaza, kibli i ramazanu.",
+    "metaTitle": "Vodiči o vaktovima namaza, kibli i ramazanu | WAQT",
+    "metaDescription": "Zašto se vaktovi namaza razlikuju, kako pronaći kiblu, namaz na visokim geografskim širinama te objašnjenje imsaka, sehura i iftara.",
+    "readingTime": "{minutes} min čitanja",
+    "ctaTitle": "Vaktovi namaza na koje se možete osloniti, gdje god da ste",
+    "ctaDescription": "WAQT računa svaki namaz za vašu lokaciju sa 25 metoda, uči ezan na vrijeme i pronalazi kiblu živim kompasom."
   }
 }

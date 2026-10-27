@@ -242,5 +242,16 @@
       "title": "Bizimlə Əlaqə",
       "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq."
     }
+  },
+  "guides": {
+    "nav": "Bələdçilər",
+    "home": "Ana səhifə",
+    "title": "Namaz bələdçiləri",
+    "description": "Müsəlmanların namaz vaxtları, qiblə və Ramazan haqqında verdiyi suallara aydın cavablar.",
+    "metaTitle": "Namaz vaxtları, qiblə və Ramazan bələdçiləri | WAQT",
+    "metaDescription": "Namaz vaxtları niyə fərqlənir, qibləni necə tapmaq olar, şimal enliklərində namaz, imsak, sahur və iftar vaxtları izahı.",
+    "readingTime": "{minutes} dəq oxuma",
+    "ctaTitle": "Harada olursunuzsa olun, etibar edə biləcəyiniz namaz vaxtları",
+    "ctaDescription": "WAQT məkanınız üçün hər namazı 25 üsulla hesablayır, azanı vaxtında oxudur və canlı kompasla qibləni tapır."
   }
 }

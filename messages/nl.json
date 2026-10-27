@@ -242,5 +242,16 @@
       "title": "Neem Contact Op",
       "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag."
     }
+  },
+  "guides": {
+    "nav": "Gidsen",
+    "home": "Home",
+    "title": "Gebedsgidsen",
+    "description": "Duidelijke antwoorden op de vragen die moslims stellen over gebedstijden, de qibla en ramadan.",
+    "metaTitle": "Gidsen over gebedstijden, qibla en ramadan | WAQT",
+    "metaDescription": "Waarom gebedstijden verschillen, hoe je de qibla vindt, bidden op hoge breedtegraden en imsak, suhoor en iftar uitgelegd.",
+    "readingTime": "{minutes} min lezen",
+    "ctaTitle": "Gebedstijden waarop je kunt vertrouwen, waar je ook bent",
+    "ctaDescription": "WAQT berekent elk gebed voor jouw locatie met 25 methodes, speelt de adhan op tijd af en vindt de qibla met een live kompas."
   }
 }

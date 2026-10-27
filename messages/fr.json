@@ -242,5 +242,16 @@
       "title": "Contactez-Nous",
       "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider."
     }
+  },
+  "guides": {
+    "nav": "Guides",
+    "home": "Accueil",
+    "title": "Guides de la prière",
+    "description": "Des réponses claires aux questions que se posent les musulmans sur les horaires de prière, la Qibla et le Ramadan.",
+    "metaTitle": "Guides horaires de prière, Qibla et Ramadan | WAQT",
+    "metaDescription": "Pourquoi les horaires de prière varient, comment trouver la Qibla, prier aux hautes latitudes, et les horaires d'imsak, de suhoor et d'iftar expliqués.",
+    "readingTime": "{minutes} min de lecture",
+    "ctaTitle": "Des horaires de prière fiables, où que vous soyez",
+    "ctaDescription": "WAQT calcule chaque prière pour votre position avec 25 méthodes, joue l'adhan à l'heure et trouve la Qibla grâce à une boussole en direct."
   }
 }

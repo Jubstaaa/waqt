@@ -242,5 +242,16 @@
       "title": "Contact Us",
       "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you."
     }
+  },
+  "guides": {
+    "nav": "Guides",
+    "home": "Home",
+    "title": "Prayer guides",
+    "description": "Clear answers to the questions Muslims ask about prayer times, the Qibla and Ramadan.",
+    "metaTitle": "Prayer Times, Qibla and Ramadan Guides | WAQT",
+    "metaDescription": "Why prayer times differ, how to find the Qibla, praying at high latitudes and imsak, suhoor and iftar times explained.",
+    "readingTime": "{minutes} min read",
+    "ctaTitle": "Prayer times you can trust, wherever you are",
+    "ctaDescription": "WAQT calculates every prayer for your location with 25 methods, plays the adhan on time and finds the Qibla with a live compass."
   }
 }

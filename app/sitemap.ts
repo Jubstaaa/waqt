@@ -1,8 +1,10 @@
 import { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { generateCanonicalUrl } from "@/lib/hreflang";
+import { GUIDE_LOCALES, GUIDE_SLUGS } from "@/lib/guides/guides";
 
 const lastModifiedDate = new Date("2025-05-01");
+const guidesModifiedDate = new Date("2026-10-26");
 
 export const dynamic = "force-static";
 
@@ -25,7 +27,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     legalPages.forEach((route) => {
       sitemapEntries.push({
         url: generateCanonicalUrl(locale, route),
-        lastModified: lastModifiedDate,
+        lastModified: guidesModifiedDate,
+        changeFrequency: "monthly",
+        priority: 0.8,
+      });
+    });
+  });
+
+  // Only locales with their own copy of the guides; the rest are noindex.
+  GUIDE_LOCALES.forEach((locale) => {
+    ["/guides", ...GUIDE_SLUGS.map((slug) => `/guides/${slug}`)].forEach((route) => {
+      sitemapEntries.push({
+        url: generateCanonicalUrl(locale, route),
+        lastModified: guidesModifiedDate,
         changeFrequency: "monthly",
         priority: 0.8,
       });

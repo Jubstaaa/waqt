@@ -242,5 +242,16 @@
       "title": "Hubungi Kami",
       "description": "Jangan ragu untuk menghubungi kami untuk pertanyaan, saran, atau umpan balik. Kami senang membantu Anda."
     }
+  },
+  "guides": {
+    "nav": "Panduan",
+    "home": "Beranda",
+    "title": "Panduan sholat",
+    "description": "Jawaban jelas atas pertanyaan umat Muslim tentang waktu sholat, arah kiblat, dan Ramadhan.",
+    "metaTitle": "Panduan Waktu Sholat, Arah Kiblat, dan Ramadhan | WAQT",
+    "metaDescription": "Kenapa jadwal sholat bisa berbeda, cara menentukan arah kiblat, sholat di lintang tinggi, serta waktu imsak, sahur, dan buka puasa.",
+    "readingTime": "{minutes} menit baca",
+    "ctaTitle": "Jadwal sholat yang bisa Anda andalkan, di mana pun Anda berada",
+    "ctaDescription": "WAQT menghitung setiap waktu sholat untuk lokasi Anda dengan 25 metode, memutar azan tepat waktu, dan menunjukkan arah kiblat dengan kompas langsung."
   }
 }

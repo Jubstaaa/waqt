@@ -242,5 +242,16 @@
       "title": "Biz bilan Bog'laning",
       "description": "Har qanday savol, taklif yoki fikr-mulohaza uchun biz bilan bog'lanishdan tortinmang. Sizga yordam berishdan xursandmiz."
     }
+  },
+  "guides": {
+    "nav": "Qo'llanmalar",
+    "home": "Bosh sahifa",
+    "title": "Namoz qo'llanmalari",
+    "description": "Musulmonlarning namoz vaqtlari, qibla va Ramazon haqidagi savollariga aniq javoblar.",
+    "metaTitle": "Namoz vaqtlari, qibla va Ramazon qo'llanmalari | WAQT",
+    "metaDescription": "Namoz vaqtlari nega farq qiladi, qiblani qanday topish mumkin, shimoliy kengliklarda namoz, saharlik, iftorlik va imsok vaqtlari tushuntirilgan.",
+    "readingTime": "{minutes} daqiqa o'qish",
+    "ctaTitle": "Qayerda bo'lmang, ishonsa bo'ladigan namoz vaqtlari",
+    "ctaDescription": "WAQT joylashuvingiz uchun har bir namozni 25 usulda hisoblaydi, azonni o'z vaqtida eshittiradi va jonli kompas bilan qiblani topadi."
   }
 }

@@ -242,5 +242,16 @@
       "title": "Bizimle İletişime Geçin",
       "description": "Sorularınız, önerileriniz veya geri bildirimleriniz için bizimle iletişime geçmekten çekinmeyin. Size yardımcı olmaktan mutluluk duyarız."
     }
+  },
+  "guides": {
+    "nav": "Rehberler",
+    "home": "Ana sayfa",
+    "title": "Namaz rehberleri",
+    "description": "Müslümanların namaz vakitleri, kıble ve Ramazan hakkında sorduğu sorulara net cevaplar.",
+    "metaTitle": "Namaz Vakitleri, Kıble ve Ramazan Rehberleri | WAQT",
+    "metaDescription": "Namaz vakitleri neden farklı çıkar, kıble nasıl bulunur, yüksek enlemlerde namaz ve imsak, sahur ve iftar vakitleri açıklaması.",
+    "readingTime": "{minutes} dk okuma",
+    "ctaTitle": "Nerede olursanız olun güvenebileceğiniz namaz vakitleri",
+    "ctaDescription": "WAQT her namazı konumunuz için 25 yöntemle hesaplar, ezanı vaktinde okutur ve canlı pusulayla kıbleyi bulur."
   }
 }
