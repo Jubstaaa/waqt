@@ -1,3 +1,4 @@
+import { match } from "@formatjs/intl-localematcher";
 import { routing } from "../i18n/routing";
 
 interface Env {
@@ -11,10 +12,25 @@ function preferredLocale(request: Request): string {
   const cookie = request.headers.get("Cookie")?.match(/(?:^|;\s*)NEXT_LOCALE=([a-z]+)(?:;|$)/)?.[1];
   if (cookie && LOCALES.has(cookie)) return cookie;
 
-  const language = request.headers.get("Accept-Language")?.match(/^([a-z]+)\b/)?.[1];
-  if (language && LOCALES.has(language)) return language;
+  const languages = acceptedLanguages(request.headers.get("Accept-Language") ?? "");
+  try {
+    return match(languages, routing.locales, routing.defaultLocale);
+  } catch {
+    return routing.defaultLocale;
+  }
+}
 
-  return routing.defaultLocale;
+function acceptedLanguages(header: string): string[] {
+  return header
+    .split(",")
+    .map((entry) => {
+      const [tag, ...params] = entry.split(";").map((part) => part.trim());
+      const q = params.find((param) => param.startsWith("q="));
+      return { tag, q: q ? Number(q.slice(2)) : 1 };
+    })
+    .filter(({ tag, q }) => tag && tag !== "*" && q > 0)
+    .sort((a, b) => b.q - a.q)
+    .map(({ tag }) => tag);
 }
 
 export default {
