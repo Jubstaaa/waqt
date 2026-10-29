@@ -1,4 +1,6 @@
 import { match } from "@formatjs/intl-localematcher";
+import { parseCookie } from "cookie";
+import Negotiator from "negotiator";
 import { routing } from "../i18n/routing";
 
 interface Env {
@@ -9,28 +11,19 @@ const LOCALES = new Set<string>(routing.locales);
 const LEGACY_PAGE = /^\/(support|privacy|terms)\/?$/;
 
 function preferredLocale(request: Request): string {
-  const cookie = request.headers.get("Cookie")?.match(/(?:^|;\s*)NEXT_LOCALE=([a-z]+)(?:;|$)/)?.[1];
+  const cookie = parseCookie(request.headers.get("Cookie") ?? "").NEXT_LOCALE;
   if (cookie && LOCALES.has(cookie)) return cookie;
 
-  const languages = acceptedLanguages(request.headers.get("Accept-Language") ?? "");
+  const languages = new Negotiator({
+    headers: { "accept-language": request.headers.get("Accept-Language") ?? "" },
+  })
+    .languages()
+    .filter((tag) => tag !== "*");
   try {
     return match(languages, routing.locales, routing.defaultLocale);
   } catch {
     return routing.defaultLocale;
   }
-}
-
-function acceptedLanguages(header: string): string[] {
-  return header
-    .split(",")
-    .map((entry) => {
-      const [tag, ...params] = entry.split(";").map((part) => part.trim());
-      const q = params.find((param) => param.startsWith("q="));
-      return { tag, q: q ? Number(q.slice(2)) : 1 };
-    })
-    .filter(({ tag, q }) => tag && tag !== "*" && q > 0)
-    .sort((a, b) => b.q - a.q)
-    .map(({ tag }) => tag);
 }
 
 export default {
