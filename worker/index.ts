@@ -1,3 +1,6 @@
+import { match } from "@formatjs/intl-localematcher";
+import { parseCookie } from "cookie";
+import Negotiator from "negotiator";
 import { routing } from "../i18n/routing";
 
 interface Env {
@@ -8,13 +11,19 @@ const LOCALES = new Set<string>(routing.locales);
 const LEGACY_PAGE = /^\/(support|privacy|terms)\/?$/;
 
 function preferredLocale(request: Request): string {
-  const cookie = request.headers.get("Cookie")?.match(/(?:^|;\s*)NEXT_LOCALE=([a-z]+)(?:;|$)/)?.[1];
+  const cookie = parseCookie(request.headers.get("Cookie") ?? "").NEXT_LOCALE;
   if (cookie && LOCALES.has(cookie)) return cookie;
 
-  const language = request.headers.get("Accept-Language")?.match(/^([a-z]+)\b/)?.[1];
-  if (language && LOCALES.has(language)) return language;
-
-  return routing.defaultLocale;
+  const languages = new Negotiator({
+    headers: { "accept-language": request.headers.get("Accept-Language") ?? "" },
+  })
+    .languages()
+    .filter((tag) => tag !== "*");
+  try {
+    return match(languages, routing.locales, routing.defaultLocale);
+  } catch {
+    return routing.defaultLocale;
+  }
 }
 
 export default {
