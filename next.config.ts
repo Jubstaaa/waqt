@@ -1,22 +1,20 @@
-import type { NextConfig } from "next";
-import createNextIntlPlugin from "next-intl/plugin";
+import type { NextConfig } from 'next'
 
-const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
+import createNextIntlPlugin from 'next-intl/plugin'
 
-// TODO: Don't forget to add images for ja, ko, nb, ps, sv, th
+const withNextIntl = createNextIntlPlugin('./i18n/request.ts')
+
 const nextConfig: NextConfig = {
-  output: "export",
-  trailingSlash: true,
-  poweredByHeader: false,
-  images: {
-    // A static export has no image optimizer; Workers serves the files as-is.
-    unoptimized: true,
-  },
-  // Security headers used to live in `headers()`, which a static export cannot
-  // emit. They live in public/_headers, which Workers static assets applies.
-  experimental: {
-    optimizeCss: true,
-  },
-};
+    experimental: {
+        optimizeCss: true,
+    },
+    images: {
+        unoptimized: true,
+    },
+    output: 'export',
+    poweredByHeader: false,
 
-export default withNextIntl(nextConfig);
+    trailingSlash: true,
+}
+
+export default withNextIntl(nextConfig)

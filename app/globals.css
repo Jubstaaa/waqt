@@ -1,260 +1,260 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @plugin "@tailwindcss/typography";
 
 :root {
-  /* Waqt Brand Colors */
-  --waqt-primary: #11d493;
-  --waqt-green-accent: #34b234;
+    /* Waqt Brand Colors */
+    --waqt-primary: #11d493;
+    --waqt-green-accent: #34b234;
 
-  /* Base Colors - Dark Theme */
-  --background: #0b110f;
-  --surface: #161f1c;
-  --foreground: #ecf0ee;
-  --foreground-secondary: #a0a8a4;
-  --border: #3f4945;
-  --border-light: #2a332f;
+    /* Base Colors - Dark Theme */
+    --background: #0b110f;
+    --surface: #161f1c;
+    --foreground: #ecf0ee;
+    --foreground-secondary: #a0a8a4;
+    --border: #3f4945;
+    --border-light: #2a332f;
 
-  /* Feature Accent Colors */
-  --qibla-primary: #135bec;
+    /* Feature Accent Colors */
+    --qibla-primary: #135bec;
 
-  /* Feature Gradient Colors */
-  --gradient-emerald-from: #10b981;
-  --gradient-emerald-to: #14b8a6;
-  --gradient-blue-from: #3b82f6;
-  --gradient-blue-to: #06b6d4;
-  --gradient-purple-from: #a855f7;
-  --gradient-purple-to: #ec4899;
-  --gradient-orange-from: #f97316;
-  --gradient-orange-to: #ef4444;
-  --gradient-indigo-from: #6366f1;
-  --gradient-indigo-to: #a855f7;
-  --gradient-green-from: #22c55e;
-  --gradient-green-to: #10b981;
-  --gradient-yellow-from: #eab308;
-  --gradient-yellow-to: #f97316;
-  --gradient-teal-from: #14b8a6;
-  --gradient-teal-to: #06b6d4;
+    /* Feature Gradient Colors */
+    --gradient-emerald-from: #10b981;
+    --gradient-emerald-to: #14b8a6;
+    --gradient-blue-from: #3b82f6;
+    --gradient-blue-to: #06b6d4;
+    --gradient-purple-from: #a855f7;
+    --gradient-purple-to: #ec4899;
+    --gradient-orange-from: #f97316;
+    --gradient-orange-to: #ef4444;
+    --gradient-indigo-from: #6366f1;
+    --gradient-indigo-to: #a855f7;
+    --gradient-green-from: #22c55e;
+    --gradient-green-to: #10b981;
+    --gradient-yellow-from: #eab308;
+    --gradient-yellow-to: #f97316;
+    --gradient-teal-from: #14b8a6;
+    --gradient-teal-to: #06b6d4;
 
-  /* Neutral Colors for Footer */
-  --neutral-900: #111827;
-  --neutral-800: #1f2937;
-  --neutral-700: #374151;
-  --neutral-600: #4b5563;
-  --neutral-400: #9ca3af;
-  --neutral-300: #d1d5db;
-  --neutral-50: #f9fafb;
-  --white: #ffffff;
+    /* Neutral Colors for Footer */
+    --neutral-900: #111827;
+    --neutral-800: #1f2937;
+    --neutral-700: #374151;
+    --neutral-600: #4b5563;
+    --neutral-400: #9ca3af;
+    --neutral-300: #d1d5db;
+    --neutral-50: #f9fafb;
+    --white: #ffffff;
 
-  /* Prose Colors */
-  --prose-text: #d1d5db;
-  --prose-heading: #ecf0ee;
+    /* Prose Colors */
+    --prose-text: #d1d5db;
+    --prose-heading: #ecf0ee;
 }
 
 @theme inline {
-  /* Color System */
-  --color-waqt-primary: var(--waqt-primary);
-  --color-waqt-green-accent: var(--waqt-green-accent);
+    /* Color System */
+    --color-waqt-primary: var(--waqt-primary);
+    --color-waqt-green-accent: var(--waqt-green-accent);
 
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-foreground: var(--foreground);
-  --color-foreground-secondary: var(--foreground-secondary);
-  --color-border: var(--border);
-  --color-border-light: var(--border-light);
+    --color-background: var(--background);
+    --color-surface: var(--surface);
+    --color-foreground: var(--foreground);
+    --color-foreground-secondary: var(--foreground-secondary);
+    --color-border: var(--border);
+    --color-border-light: var(--border-light);
 
-  --color-qibla-primary: var(--qibla-primary);
+    --color-qibla-primary: var(--qibla-primary);
 
-  /* Feature Gradients */
-  --color-gradient-emerald-from: var(--gradient-emerald-from);
-  --color-gradient-emerald-to: var(--gradient-emerald-to);
-  --color-gradient-blue-from: var(--gradient-blue-from);
-  --color-gradient-blue-to: var(--gradient-blue-to);
-  --color-gradient-purple-from: var(--gradient-purple-from);
-  --color-gradient-purple-to: var(--gradient-purple-to);
-  --color-gradient-orange-from: var(--gradient-orange-from);
-  --color-gradient-orange-to: var(--gradient-orange-to);
-  --color-gradient-indigo-from: var(--gradient-indigo-from);
-  --color-gradient-indigo-to: var(--gradient-indigo-to);
-  --color-gradient-green-from: var(--gradient-green-from);
-  --color-gradient-green-to: var(--gradient-green-to);
-  --color-gradient-yellow-from: var(--gradient-yellow-from);
-  --color-gradient-yellow-to: var(--gradient-yellow-to);
-  --color-gradient-teal-from: var(--gradient-teal-from);
-  --color-gradient-teal-to: var(--gradient-teal-to);
+    /* Feature Gradients */
+    --color-gradient-emerald-from: var(--gradient-emerald-from);
+    --color-gradient-emerald-to: var(--gradient-emerald-to);
+    --color-gradient-blue-from: var(--gradient-blue-from);
+    --color-gradient-blue-to: var(--gradient-blue-to);
+    --color-gradient-purple-from: var(--gradient-purple-from);
+    --color-gradient-purple-to: var(--gradient-purple-to);
+    --color-gradient-orange-from: var(--gradient-orange-from);
+    --color-gradient-orange-to: var(--gradient-orange-to);
+    --color-gradient-indigo-from: var(--gradient-indigo-from);
+    --color-gradient-indigo-to: var(--gradient-indigo-to);
+    --color-gradient-green-from: var(--gradient-green-from);
+    --color-gradient-green-to: var(--gradient-green-to);
+    --color-gradient-yellow-from: var(--gradient-yellow-from);
+    --color-gradient-yellow-to: var(--gradient-yellow-to);
+    --color-gradient-teal-from: var(--gradient-teal-from);
+    --color-gradient-teal-to: var(--gradient-teal-to);
 
-  /* Neutral Colors */
-  --color-neutral-900: var(--neutral-900);
-  --color-neutral-800: var(--neutral-800);
-  --color-neutral-700: var(--neutral-700);
-  --color-neutral-600: var(--neutral-600);
-  --color-neutral-400: var(--neutral-400);
-  --color-neutral-300: var(--neutral-300);
-  --color-neutral-50: var(--neutral-50);
-  --color-white: var(--white);
+    /* Neutral Colors */
+    --color-neutral-900: var(--neutral-900);
+    --color-neutral-800: var(--neutral-800);
+    --color-neutral-700: var(--neutral-700);
+    --color-neutral-600: var(--neutral-600);
+    --color-neutral-400: var(--neutral-400);
+    --color-neutral-300: var(--neutral-300);
+    --color-neutral-50: var(--neutral-50);
+    --color-white: var(--white);
 
-  /* Border Radius - Waqt Design System */
-  --radius-page: 30px;
-  --radius-dialog: 30px;
-  --radius-button: 30px;
-  --radius-tile: 20px;
-  --radius-field: 10px;
+    /* Border Radius - Waqt Design System */
+    --radius-page: 30px;
+    --radius-dialog: 30px;
+    --radius-button: 30px;
+    --radius-tile: 20px;
+    --radius-field: 10px;
 
-  /* Spacing - Waqt Design System */
-  --spacing-page-x: 20px;
-  --spacing-page-y: 10px;
-  --spacing-section: 60px;
+    /* Spacing - Waqt Design System */
+    --spacing-page-x: 20px;
+    --spacing-page-y: 10px;
+    --spacing-section: 60px;
 
-  /* Fonts */
-  --font-sans: var(--font-nunito);
+    /* Fonts */
+    --font-sans: var(--font-nunito);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-nunito), "Nunito", system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-nunito), 'Nunito', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 /* Smooth Scrolling */
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 10px;
+    width: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--background);
+    background: var(--background);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 5px;
+    background: var(--border);
+    border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--waqt-primary);
+    background: var(--waqt-primary);
 }
 
 /* Prose Typography Styles - Dark Theme */
 .prose {
-  color: var(--prose-text);
+    color: var(--prose-text);
 }
 
 .prose p {
-  font-size: 1.125rem;
-  line-height: 1.75rem;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
-  color: var(--prose-text);
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--prose-text);
 }
 
 .prose p:first-child {
-  margin-top: 0;
+    margin-top: 0;
 }
 
 .prose h1 {
-  font-size: 1.875rem;
-  font-weight: 900;
-  line-height: 2.25rem;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
-  color: var(--prose-heading);
+    font-size: 1.875rem;
+    font-weight: 900;
+    line-height: 2.25rem;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    color: var(--prose-heading);
 }
 
 .prose h2 {
-  font-size: 1.875rem;
-  font-weight: 900;
-  line-height: 2.25rem;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
-  color: var(--prose-heading);
+    font-size: 1.875rem;
+    font-weight: 900;
+    line-height: 2.25rem;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    color: var(--prose-heading);
 }
 
 .prose h3 {
-  font-size: 1.5rem;
-  font-weight: 800;
-  line-height: 2rem;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
-  color: var(--prose-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--prose-heading);
 }
 
 .prose ul {
-  list-style-type: disc;
-  list-style-position: outside;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
-  padding-inline-start: 1.5rem;
+    list-style-type: disc;
+    list-style-position: outside;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-inline-start: 1.5rem;
 }
 
 .prose ul li {
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  font-size: 1.125rem;
-  line-height: 1.75rem;
-  color: var(--prose-text);
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    color: var(--prose-text);
 }
 
 .prose a {
-  color: var(--waqt-primary);
-  text-decoration: underline;
-  font-weight: 600;
-  transition: color 0.2s;
+    color: var(--waqt-primary);
+    text-decoration: underline;
+    font-weight: 600;
+    transition: color 0.2s;
 }
 
 .prose a:hover {
-  color: var(--waqt-green-accent);
+    color: var(--waqt-green-accent);
 }
 
 .prose strong {
-  font-weight: 700;
-  color: var(--prose-heading);
+    font-weight: 700;
+    color: var(--prose-heading);
 }
 
 .prose ol {
-  list-style-type: decimal;
-  list-style-position: outside;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
-  padding-inline-start: 1.5rem;
+    list-style-type: decimal;
+    list-style-position: outside;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-inline-start: 1.5rem;
 }
 
 .prose ol li {
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  font-size: 1.125rem;
-  line-height: 1.75rem;
-  color: var(--prose-text);
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    color: var(--prose-text);
 }
 
 .prose blockquote {
-  border-inline-start: 4px solid var(--waqt-primary);
-  padding-inline-start: 1rem;
-  margin: 1.5rem 0;
-  font-style: italic;
+    border-inline-start: 4px solid var(--waqt-primary);
+    padding-inline-start: 1rem;
+    margin: 1.5rem 0;
+    font-style: italic;
 }
 
 .prose table {
-  width: 100%;
-  margin: 1.5rem 0;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-  display: block;
-  overflow-x: auto;
+    width: 100%;
+    margin: 1.5rem 0;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    display: block;
+    overflow-x: auto;
 }
 
 .prose th,
 .prose td {
-  border: 1px solid var(--border-light);
-  padding: 0.5rem 0.75rem;
-  text-align: start;
+    border: 1px solid var(--border-light);
+    padding: 0.5rem 0.75rem;
+    text-align: start;
 }
 
 .prose th {
-  background: var(--surface);
-  color: var(--prose-heading);
+    background: var(--surface);
+    color: var(--prose-heading);
 }

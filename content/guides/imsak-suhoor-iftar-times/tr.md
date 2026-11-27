@@ -14,13 +14,13 @@ Pratikte bunun anlamı şudur:
 - **Oruç, sabah sadık ile başlar.** Doğu ufkunda yatay bir aydınlığın yayılmaya başladığı andır. Aynı zamanda sabah namazı vaktinin başlangıcıdır.
 - **Oruç, güneş batınca sona erer.** Güneşin üst kenarı ufkun altına indiğinde akşam namazı vakti girer ve iftar edilir.
 
-Sabah sadıktan önce görülen, dikey ve kısa süre sonra kaybolan soluk aydınlığa *sabah kâzip* (yalancı şafak) denir. Oruç sabah kâzibe değil, sabah sadığa bağlıdır.
+Sabah sadıktan önce görülen, dikey ve kısa süre sonra kaybolan soluk aydınlığa _sabah kâzip_ (yalancı şafak) denir. Oruç sabah kâzibe değil, sabah sadığa bağlıdır.
 
 Bugün kimse her sabah ufku gözlemediği için imsak vakti, güneşin ufkun kaç derece altında olduğuna göre hesaplanır. Diyanet 18 derece kullanır; Endonezya'nın Din İşleri Bakanlığı (Kemenag) ise 20 derece. Derece büyüdükçe imsak öne gelir. Bu yüzden farklı yöntem kullanan takvimler arasında imsak birkaç dakika değişebilir.
 
 ## "İmsak" her ülkede aynı anlama gelmiyor
 
-*İmsak* kelimesi "kendini tutmak, el çekmek" demektir. Kelime her yerde kullanılır ama her ülkede aynı dakikayı göstermez.
+_İmsak_ kelimesi "kendini tutmak, el çekmek" demektir. Kelime her yerde kullanılır ama her ülkede aynı dakikayı göstermez.
 
 ### Türkiye ve yurt dışındaki Türk toplulukları
 
@@ -32,12 +32,12 @@ Güneydoğu Asya'da **"Imsak", Subuh (sabah) vaktinden yaklaşık 10 dakika önc
 
 ### Bu fark neden önemli?
 
-İki gelenek arasında gidip gelen biri için "imsak" kelimesi yaklaşık 10 dakikalık bir yanılgıya yol açabilir. Endonezya imsakiyesine alışmış bir öğrenci İstanbul'da 10 dakika fazladan yiyebileceğini sanabilir; tersi de olabilir. Takviminizdeki imsakın sabah vaktinin *kendisi* mi, yoksa *öncesi* mi olduğunu mutlaka kontrol edin.
+İki gelenek arasında gidip gelen biri için "imsak" kelimesi yaklaşık 10 dakikalık bir yanılgıya yol açabilir. Endonezya imsakiyesine alışmış bir öğrenci İstanbul'da 10 dakika fazladan yiyebileceğini sanabilir; tersi de olabilir. Takviminizdeki imsakın sabah vaktinin _kendisi_ mi, yoksa _öncesi_ mi olduğunu mutlaka kontrol edin.
 
-| Uygulama | "İmsak" neyi gösterir? | Oruç ne zaman başlar? |
-|---|---|---|
-| Diyanet (Türkiye) | Sabah vaktinin başlangıcı | İmsakta |
-| Kemenag (Endonezya), Malezya, Singapur | Subuh'tan yaklaşık 10 dk önce | Subuh'ta |
+| Uygulama                               | "İmsak" neyi gösterir?        | Oruç ne zaman başlar? |
+| -------------------------------------- | ----------------------------- | --------------------- |
+| Diyanet (Türkiye)                      | Sabah vaktinin başlangıcı     | İmsakta               |
+| Kemenag (Endonezya), Malezya, Singapur | Subuh'tan yaklaşık 10 dk önce | Subuh'ta              |
 
 ## Sahur: kalkın ve acele etmeyin
 
@@ -68,7 +68,7 @@ Hesaplar genellikle deniz seviyesinde, düz bir ufuk varsayar. Yüksek bir binad
 
 ### Temkin payı
 
-Diyanet, hesaplanan vakitlere *temkin* denen ihtiyat dakikaları ekler; böylece şehrin hiçbir noktasında oruç vaktinden önce açılmamış olur. Endonezya'da Kemenag da yaklaşık iki dakikalık bir *ihtiyat* uygular. Temkin uygulamayan bir takvim, iftarı uygulayana göre daha erken gösterir.
+Diyanet, hesaplanan vakitlere _temkin_ denen ihtiyat dakikaları ekler; böylece şehrin hiçbir noktasında oruç vaktinden önce açılmamış olur. Endonezya'da Kemenag da yaklaşık iki dakikalık bir _ihtiyat_ uygular. Temkin uygulamayan bir takvim, iftarı uygulayana göre daha erken gösterir.
 
 ### Şehir sınırları ve yuvarlama
 

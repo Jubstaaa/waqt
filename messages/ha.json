@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - App na Lokutan Salla da Jagorar Musulunci",
-    "description": "Sarrafa lokutan sallarku tare da Waqt. Madaidaicin lokutan salla, shugaban Qibla, Tasbih na dijital, cikakken Alkur'ani, da ƙari. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
-    "keywords": [
-      "lokutan salla",
-      "salah",
-      "namaz",
-      "qibla",
-      "app na musulunci",
-      "app na musulmi",
-      "kur'ani",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "kalandar hijri"
-    ],
-    "openGraph": {
-      "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
-      "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci.",
-      "type": "website",
-      "locale": "ha_NG"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
-      "description": "Sarrafa lokutan sallarku tare da Waqt. Ana samuwa nan ba da jimawa ba akan iOS da Android."
-    }
-  },
-  "hero": {
-    "badge": "Abokin Sallarku na Aminci",
-    "title": {
-      "part1": "Kada Ka Rasa",
-      "highlight": "Salla",
-      "part2": "Kuma"
-    },
-    "description": "Madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci duk a cikin kyakkyawan app na kyauta.",
-    "imageAlt": "App na Lokutan Salla na WAQT",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Harsuna"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Hanyoyi"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Kyauta"
-      }
-    }
-  },
-  "features": {
-    "title": "Duk Abin da Kuke Bukuwa",
-    "description": "Abokin musulunci mai cikakke wanda aka tsara don musulmai na zamani",
-    "items": {
-      "prayerTimes": {
-        "title": "Lokutan Salla da Kalandar",
-        "description": "Samu madaidaicin lokutan salla tare da masu ƙididdigar lokaci da cikakkiyar kalandar. Bi diddigin kwanakin Gregorian da Hijri tare da jadawalin salla.",
-        "highlights": [
-          "Ƙididdigar lokaci na ainihi",
-          "Hanyoyin lissafi 25",
-          "Duban kalandar biyu",
-          "Lokutan da suka dogara da wuri"
-        ]
-      },
-      "qibla": {
-        "title": "Mai Nemo Qibla da ƙari",
-        "description": "Nemo shugaban zuwa Makka nan take tare da kompas ɗinmu na ci gaba. Samu lokutan salla, mai diddigin sallolin da suka ɓace, da duk fasali a wuri ɗaya.",
-        "highlights": [
-          "Kompas na ainihi",
-          "Nisa zuwa Makka",
-          "Dashboard na lokutan salla",
-          "Mai diddigin sallolin da suka ɓace"
-        ]
-      },
-      "quran": {
-        "title": "Cikakken Alkur'ani",
-        "description": "Karanta Alkur'ani Mai Tsarki tare da kyakkyawan rubutu, fassarori, da alamomin aya. Yi tafiya cikin sauƙi ta Juz da Surori.",
-        "highlights": [
-          "Cikakken rubutun Alkur'ani",
-          "Alamomin aya",
-          "Tafiya ta Juz",
-          "Kyakkyawan zane"
-        ]
-      },
-      "tracker": {
-        "title": "Mai Diddigin Salla",
-        "description": "Bi diddigin sallolinku da suka ɓace (Qada) tare da interface mai sauƙi. Bi diddigin sallolin Fajr, Dhuhr, Asr, Maghrib, Isha, da Witr.",
-        "highlights": [
-          "Duk nau'ikan salla",
-          "Ƙara/ragewa mai sauƙi",
-          "Diddigin gani",
-          "Kasance daidai"
-        ]
-      },
-      "share": {
-        "title": "Raba da Ƙarfafawa",
-        "description": "Ƙirƙiri labarai da rubutun musulunci masu kyau tare da ayoyin Alkur'ani. Raba imaninku tare da bangon baya da zane-zane masu daidaitawa.",
-        "highlights": [
-          "Mai ƙirƙirar labari",
-          "Ayoyin Alkur'ani",
-          "Bangon baya masu kyau",
-          "Raba mai sauƙi"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Kuma Akwai",
-    "titleHighlight": "Ƙari",
-    "description": "Abokin musulunci mai cikakke wanda ke da fasali don tallafawa tafiyarku ta ruhaniya",
-    "items": {
-      "quran": {
-        "title": "Cikakken Alkur'ani",
-        "description": "Karanta tare da fassara, alamar shafi, da jigogi da yawa"
-      },
-      "calendar": {
-        "title": "Kalandar Hijri",
-        "description": "Bi diddigin kwanakin musulunci da abubuwan musamman"
-      },
-      "mosques": {
-        "title": "Masallatai na Kusa",
-        "description": "Nemo masallatai da wuraren halal a kusa da ku"
-      },
-      "notifications": {
-        "title": "Sanarwa Mai Hikima",
-        "description": "Sautuna 5 na Adhan daban-daban tare da faɗakarwa na musamman"
-      },
-      "tracker": {
-        "title": "Mai Diddigin Salla",
-        "description": "Bi diddigin sallolin da suka ɓace (Qada) kuma kasance daidai"
-      },
-      "ramadan": {
-        "title": "Yanayin Ramadan",
-        "description": "Fasali na musamman don wata mai albarka"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Zazzage daga"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Samu daga"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Samu daga",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Shirye Kuke don Fara Tafiyarku?",
-    "description": "Haɗa da dubban musulmai waɗanda suka amince da WAQT don sallolinsu na yau da kullum da haɓakar ruhaniya. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Harsunan da Ake Taimakawa"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Kyauta don Amfani"
-      },
-      "offline": {
-        "value": "Banda Intanet",
-        "label": "Yana Aiki Ko'ina"
-      }
-    }
-  },
-  "footer": {
-    "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci. Kyauta, kyakkyawa, kuma an tsara don musulmai na zamani.",
-    "quickLinks": {
-      "title": "Hanyoyin Hanyoyi",
-      "support": "Taimako",
-      "privacy": "Manufar Sirri",
-      "terms": "Sharuɗɗa da Sharuɗɗa"
-    },
-    "copyright": "© {year} WAQT. An yi shi da ❤️ ta"
-  },
-  "privacy": {
-    "title": "Manufar Sirri",
-    "backToHome": "Koma Gida",
     "metadata": {
-      "title": "Manufar Sirri - WAQT",
-      "description": "Karanta Manufar Sirri don app na WAQT. Koyi yadda muke tattara, amfani, da kare bayanan ku na sirri da bayanan wuri."
-    }
-  },
-  "terms": {
-    "title": "Sharuɗɗa da Sharuɗɗa",
-    "backToHome": "Koma Gida",
-    "metadata": {
-      "title": "Sharuɗɗa da Sharuɗɗa - WAQT",
-      "description": "Karanta Sharuɗɗa da Sharuɗɗa don app na WAQT. Koyi game da dukiyar hankali, gyare-gyaren sabis, tsaron bayanai, da alhakin mai amfani."
-    }
-  },
-  "support": {
-    "title": "Taimako",
-    "backToHome": "Koma Gida",
-    "metadata": {
-      "title": "Taimako - WAQT",
-      "description": "Tambayoyin da ake yawan yi da taimako don app na WAQT. Tuntube mu don kowane tambaya."
-    },
-    "faq": {
-      "title": "Tambayoyin da Ake Yawan Yi",
-      "description": "Nemo amsoshi ga tambayoyin da ake yawan yi game da WAQT.",
-      "items": {
-        "0": {
-          "question": "Me yasa lokutan sallah suka bambanta da na masallacin unguwarmu?",
-          "answer": "Lokutan sallah sun dogara ne da hanyar lissafi da mazhabobi (Madhab). Kuna iya canza waɗannan a cikin menu na 'Settings' don dacewa da tsarin masallacin yankinku (misali, ISNA, MWL, ko Diyanet)."
+        "title": "WAQT - App na Lokutan Salla da Jagorar Musulunci",
+        "description": "Sarrafa lokutan sallarku tare da Waqt. Madaidaicin lokutan salla, shugaban Qibla, Tasbih na dijital, cikakken Alkur'ani, da ƙari. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
+        "keywords": [
+            "lokutan salla",
+            "salah",
+            "namaz",
+            "qibla",
+            "app na musulunci",
+            "app na musulmi",
+            "kur'ani",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "kalandar hijri"
+        ],
+        "openGraph": {
+            "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
+            "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci.",
+            "type": "website",
+            "locale": "ha_NG"
         },
-        "1": {
-          "question": "Ta yaya zan kunna ko kashe sanarwar Kiran Sallah (Adhan)?",
-          "answer": "Je zuwa sashin 'Notifications'. Kuna iya tsara faɗakarwa ga kowane lokacin sallah, ta zaɓar cikakken Kiran Sallah, gajeren sauti, ko yanayin shiru."
-        },
-        "2": {
-          "question": "Me yasa manhajar ke buƙatar sanin wurina (Location)?",
-          "answer": "Ana buƙatar ainihin wurin da kuke don lissafin daidaitattun lokutan sallah dangane da matsayin rana da kuma don nuna daidaiwar alƙibla (Qibla) a yankinku."
-        },
-        "3": {
-          "question": "Kamfas ɗin Alƙibla kamar ba ya aiki daidai. Me ya kamata in yi?",
-          "answer": "Da fatan za a tabbatar GPS ɗinku a kunna yake kuma babu wani abin da ke kawo cikas ga maganadisu kusa da wayarku. Daidaita kamfas ɗin ta hanyar motsa wayarku a siffar lamba '8'."
-        },
-        "4": {
-          "question": "Zan iya daidaita kwanan watan Hijira da hannu?",
-          "answer": "Eh. Tunda kalandar Hijira ta dogara ne da ganin wata, ana iya samun bambancin kwana 1-2. Kuna iya daidaita kwanan watan da hannu a cikin menu na 'Settings'."
-        },
-        "5": {
-          "question": "Shin manhajar tana aiki ba tare da intanet ba?",
-          "answer": "Eh. Da zarar kun buɗe manhajar kuma ta sauke jadawalin watan, kuna iya duba lokutan sallah ba tare da haɗin intanet ba."
-        },
-        "6": {
-          "question": "Ta yaya zan canza yaren manhajar?",
-          "answer": "Manhajar tana gano yaren wayarku ta atomatik. Koyaya, kuna iya zaɓar yaren da kuke so da hannu daga menu na 'Settings > General'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
+            "description": "Sarrafa lokutan sallarku tare da Waqt. Ana samuwa nan ba da jimawa ba akan iOS da Android."
         }
-      }
     },
-    "contact": {
-      "title": "Tuntube Mu",
-      "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku."
+    "hero": {
+        "badge": "Abokin Sallarku na Aminci",
+        "title": {
+            "part1": "Kada Ka Rasa",
+            "highlight": "Salla",
+            "part2": "Kuma"
+        },
+        "description": "Madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci duk a cikin kyakkyawan app na kyauta.",
+        "imageAlt": "App na Lokutan Salla na WAQT",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Harsuna"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Hanyoyi"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Kyauta"
+            }
+        }
+    },
+    "features": {
+        "title": "Duk Abin da Kuke Bukuwa",
+        "description": "Abokin musulunci mai cikakke wanda aka tsara don musulmai na zamani",
+        "items": {
+            "prayerTimes": {
+                "title": "Lokutan Salla da Kalandar",
+                "description": "Samu madaidaicin lokutan salla tare da masu ƙididdigar lokaci da cikakkiyar kalandar. Bi diddigin kwanakin Gregorian da Hijri tare da jadawalin salla.",
+                "highlights": [
+                    "Ƙididdigar lokaci na ainihi",
+                    "Hanyoyin lissafi 25",
+                    "Duban kalandar biyu",
+                    "Lokutan da suka dogara da wuri"
+                ]
+            },
+            "qibla": {
+                "title": "Mai Nemo Qibla da ƙari",
+                "description": "Nemo shugaban zuwa Makka nan take tare da kompas ɗinmu na ci gaba. Samu lokutan salla, mai diddigin sallolin da suka ɓace, da duk fasali a wuri ɗaya.",
+                "highlights": [
+                    "Kompas na ainihi",
+                    "Nisa zuwa Makka",
+                    "Dashboard na lokutan salla",
+                    "Mai diddigin sallolin da suka ɓace"
+                ]
+            },
+            "quran": {
+                "title": "Cikakken Alkur'ani",
+                "description": "Karanta Alkur'ani Mai Tsarki tare da kyakkyawan rubutu, fassarori, da alamomin aya. Yi tafiya cikin sauƙi ta Juz da Surori.",
+                "highlights": [
+                    "Cikakken rubutun Alkur'ani",
+                    "Alamomin aya",
+                    "Tafiya ta Juz",
+                    "Kyakkyawan zane"
+                ]
+            },
+            "tracker": {
+                "title": "Mai Diddigin Salla",
+                "description": "Bi diddigin sallolinku da suka ɓace (Qada) tare da interface mai sauƙi. Bi diddigin sallolin Fajr, Dhuhr, Asr, Maghrib, Isha, da Witr.",
+                "highlights": [
+                    "Duk nau'ikan salla",
+                    "Ƙara/ragewa mai sauƙi",
+                    "Diddigin gani",
+                    "Kasance daidai"
+                ]
+            },
+            "share": {
+                "title": "Raba da Ƙarfafawa",
+                "description": "Ƙirƙiri labarai da rubutun musulunci masu kyau tare da ayoyin Alkur'ani. Raba imaninku tare da bangon baya da zane-zane masu daidaitawa.",
+                "highlights": [
+                    "Mai ƙirƙirar labari",
+                    "Ayoyin Alkur'ani",
+                    "Bangon baya masu kyau",
+                    "Raba mai sauƙi"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Kuma Akwai",
+        "titleHighlight": "Ƙari",
+        "description": "Abokin musulunci mai cikakke wanda ke da fasali don tallafawa tafiyarku ta ruhaniya",
+        "items": {
+            "quran": {
+                "title": "Cikakken Alkur'ani",
+                "description": "Karanta tare da fassara, alamar shafi, da jigogi da yawa"
+            },
+            "calendar": {
+                "title": "Kalandar Hijri",
+                "description": "Bi diddigin kwanakin musulunci da abubuwan musamman"
+            },
+            "mosques": {
+                "title": "Masallatai na Kusa",
+                "description": "Nemo masallatai da wuraren halal a kusa da ku"
+            },
+            "notifications": {
+                "title": "Sanarwa Mai Hikima",
+                "description": "Sautuna 5 na Adhan daban-daban tare da faɗakarwa na musamman"
+            },
+            "tracker": {
+                "title": "Mai Diddigin Salla",
+                "description": "Bi diddigin sallolin da suka ɓace (Qada) kuma kasance daidai"
+            },
+            "ramadan": {
+                "title": "Yanayin Ramadan",
+                "description": "Fasali na musamman don wata mai albarka"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Zazzage daga"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Samu daga"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Samu daga",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Shirye Kuke don Fara Tafiyarku?",
+        "description": "Haɗa da dubban musulmai waɗanda suka amince da WAQT don sallolinsu na yau da kullum da haɓakar ruhaniya. Ana samuwa nan ba da jimawa ba akan iOS da Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Harsunan da Ake Taimakawa"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Kyauta don Amfani"
+            },
+            "offline": {
+                "value": "Banda Intanet",
+                "label": "Yana Aiki Ko'ina"
+            }
+        }
+    },
+    "footer": {
+        "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci. Kyauta, kyakkyawa, kuma an tsara don musulmai na zamani.",
+        "quickLinks": {
+            "title": "Hanyoyin Hanyoyi",
+            "support": "Taimako",
+            "privacy": "Manufar Sirri",
+            "terms": "Sharuɗɗa da Sharuɗɗa"
+        },
+        "copyright": "© {year} WAQT. An yi shi da ❤️ ta"
+    },
+    "privacy": {
+        "title": "Manufar Sirri",
+        "backToHome": "Koma Gida",
+        "metadata": {
+            "title": "Manufar Sirri - WAQT",
+            "description": "Karanta Manufar Sirri don app na WAQT. Koyi yadda muke tattara, amfani, da kare bayanan ku na sirri da bayanan wuri."
+        }
+    },
+    "terms": {
+        "title": "Sharuɗɗa da Sharuɗɗa",
+        "backToHome": "Koma Gida",
+        "metadata": {
+            "title": "Sharuɗɗa da Sharuɗɗa - WAQT",
+            "description": "Karanta Sharuɗɗa da Sharuɗɗa don app na WAQT. Koyi game da dukiyar hankali, gyare-gyaren sabis, tsaron bayanai, da alhakin mai amfani."
+        }
+    },
+    "support": {
+        "title": "Taimako",
+        "backToHome": "Koma Gida",
+        "metadata": {
+            "title": "Taimako - WAQT",
+            "description": "Tambayoyin da ake yawan yi da taimako don app na WAQT. Tuntube mu don kowane tambaya."
+        },
+        "faq": {
+            "title": "Tambayoyin da Ake Yawan Yi",
+            "description": "Nemo amsoshi ga tambayoyin da ake yawan yi game da WAQT.",
+            "items": {
+                "0": {
+                    "question": "Me yasa lokutan sallah suka bambanta da na masallacin unguwarmu?",
+                    "answer": "Lokutan sallah sun dogara ne da hanyar lissafi da mazhabobi (Madhab). Kuna iya canza waɗannan a cikin menu na 'Settings' don dacewa da tsarin masallacin yankinku (misali, ISNA, MWL, ko Diyanet)."
+                },
+                "1": {
+                    "question": "Ta yaya zan kunna ko kashe sanarwar Kiran Sallah (Adhan)?",
+                    "answer": "Je zuwa sashin 'Notifications'. Kuna iya tsara faɗakarwa ga kowane lokacin sallah, ta zaɓar cikakken Kiran Sallah, gajeren sauti, ko yanayin shiru."
+                },
+                "2": {
+                    "question": "Me yasa manhajar ke buƙatar sanin wurina (Location)?",
+                    "answer": "Ana buƙatar ainihin wurin da kuke don lissafin daidaitattun lokutan sallah dangane da matsayin rana da kuma don nuna daidaiwar alƙibla (Qibla) a yankinku."
+                },
+                "3": {
+                    "question": "Kamfas ɗin Alƙibla kamar ba ya aiki daidai. Me ya kamata in yi?",
+                    "answer": "Da fatan za a tabbatar GPS ɗinku a kunna yake kuma babu wani abin da ke kawo cikas ga maganadisu kusa da wayarku. Daidaita kamfas ɗin ta hanyar motsa wayarku a siffar lamba '8'."
+                },
+                "4": {
+                    "question": "Zan iya daidaita kwanan watan Hijira da hannu?",
+                    "answer": "Eh. Tunda kalandar Hijira ta dogara ne da ganin wata, ana iya samun bambancin kwana 1-2. Kuna iya daidaita kwanan watan da hannu a cikin menu na 'Settings'."
+                },
+                "5": {
+                    "question": "Shin manhajar tana aiki ba tare da intanet ba?",
+                    "answer": "Eh. Da zarar kun buɗe manhajar kuma ta sauke jadawalin watan, kuna iya duba lokutan sallah ba tare da haɗin intanet ba."
+                },
+                "6": {
+                    "question": "Ta yaya zan canza yaren manhajar?",
+                    "answer": "Manhajar tana gano yaren wayarku ta atomatik. Koyaya, kuna iya zaɓar yaren da kuke so da hannu daga menu na 'Settings > General'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Tuntube Mu",
+            "description": "Kada ka jinkirta tuntubar mu don kowane tambaya, shawara, ko ra'ayi. Muna farin cikin taimaka muku."
+        }
+    },
+    "guides": {
+        "nav": "Jagorori",
+        "home": "Gida",
+        "title": "Jagororin salla",
+        "description": "Amsoshi bayyanannu ga tambayoyin da Musulmi ke yi game da lokutan salla, Alƙibla da Ramadan.",
+        "metaTitle": "Jagororin Lokutan Salla, Alƙibla da Ramadan | WAQT",
+        "metaDescription": "Dalilin da lokutan salla ke bambanta, yadda ake gano Alƙibla, salla a manyan latitudes, da bayanin lokutan imsak, sahur da buɗa baki.",
+        "readingTime": "Karatun minti {minutes}",
+        "ctaTitle": "Lokutan salla da za ku amince da su, a duk inda kuke",
+        "ctaDescription": "WAQT na lissafin kowace salla don wurinku da hanyoyi 25, yana kunna kiran salla a kan lokaci kuma yana nuna Alƙibla da kamfas kai tsaye."
     }
-  },
-  "guides": {
-    "nav": "Jagorori",
-    "home": "Gida",
-    "title": "Jagororin salla",
-    "description": "Amsoshi bayyanannu ga tambayoyin da Musulmi ke yi game da lokutan salla, Alƙibla da Ramadan.",
-    "metaTitle": "Jagororin Lokutan Salla, Alƙibla da Ramadan | WAQT",
-    "metaDescription": "Dalilin da lokutan salla ke bambanta, yadda ake gano Alƙibla, salla a manyan latitudes, da bayanin lokutan imsak, sahur da buɗa baki.",
-    "readingTime": "Karatun minti {minutes}",
-    "ctaTitle": "Lokutan salla da za ku amince da su, a duk inda kuke",
-    "ctaDescription": "WAQT na lissafin kowace salla don wurinku da hanyoyi 25, yana kunna kiran salla a kan lokaci kuma yana nuna Alƙibla da kamfas kai tsaye."
-  }
 }

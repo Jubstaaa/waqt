@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - 기도 시간 및 이슬람 가이드 앱",
-    "description": "Waqt와 함께 기도 시간을 마스터하세요. 정확한 기도 시간, 키블라 방향, 디지털 타스비, 꾸란 전문 등을 제공합니다. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다.",
-    "keywords": [
-      "기도 시간",
-      "살라",
-      "나마즈",
-      "키블라",
-      "이슬람 앱",
-      "무슬림 앱",
-      "꾸란",
-      "아잔",
-      "타스비",
-      "지크르",
-      "히즈라 달력"
-    ],
-    "openGraph": {
-      "title": "WAQT - 기도 시간 및 이슬람 가이드",
-      "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 위한 신뢰할 수 있는 동반자입니다.",
-      "type": "website",
-      "locale": "ko_KR"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - 기도 시간 및 이슬람 가이드",
-      "description": "Waqt와 함께 기도 시간을 마스터하세요. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다."
-    }
-  },
-  "hero": {
-    "badge": "신뢰할 수 있는 기도 동반자",
-    "title": {
-      "part1": "다시는 기도를",
-      "highlight": "놓치지",
-      "part2": "마세요"
-    },
-    "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 아름다운 무료 앱 하나로 만나보세요.",
-    "imageAlt": "WAQT 기도 시간 앱",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "언어"
-      },
-      "methods": {
-        "value": "25",
-        "label": "방법"
-      },
-      "free": {
-        "value": "100%",
-        "label": "무료"
-      }
-    }
-  },
-  "features": {
-    "title": "필요한 모든 것",
-    "description": "현대 무슬림을 위해 설계된 포괄적인 이슬람 동반자",
-    "items": {
-      "prayerTimes": {
-        "title": "기도 시간 및 달력",
-        "description": "카운트다운 타이머와 포괄적인 달력 보기로 정확한 기도 시간을 확인하세요. 통합된 기도 일정으로 그레고리력과 히즈라 날짜를 모두 추적하세요.",
-        "highlights": [
-          "실시간 카운트다운",
-          "25가지 계산 방법",
-          "이중 달력 보기",
-          "위치 기반 시간"
-        ]
-      },
-      "qibla": {
-        "title": "키블라 찾기 및 그 이상",
-        "description": "고급 나침반으로 메카 방향을 즉시 찾아보세요. 기도 시간, 놓친 기도 추적기 및 모든 기능을 한 곳에서 이용할 수 있습니다.",
-        "highlights": [
-          "실시간 나침반",
-          "메카까지의 거리",
-          "기도 시간 대시보드",
-          "놓친 기도 추적기"
-        ]
-      },
-      "quran": {
-        "title": "꾸란 전문",
-        "description": "아름다운 타이포그래피, 번역 및 구절 표시로 성 꾸란을 읽으세요. 주즈와 수라를 쉽게 탐색할 수 있습니다.",
-        "highlights": [
-          "꾸란 전체 텍스트",
-          "구절 표시",
-          "주즈 탐색",
-          "아름다운 디자인"
-        ]
-      },
-      "tracker": {
-        "title": "기도 추적기",
-        "description": "직관적인 인터페이스로 놓친 기도(카다)를 추적하세요. 파즈르, 주흐르, 아스르, 마그립, 이샤 및 위트르 기도를 기록하세요.",
-        "highlights": [
-          "모든 기도 유형",
-          "간편한 증감",
-          "시각적 추적",
-          "꾸준한 유지"
-        ]
-      },
-      "share": {
-        "title": "공유 및 영감",
-        "description": "꾸란 구절로 아름다운 이슬람 스토리와 게시물을 만드세요. 맞춤형 배경과 디자인으로 신앙을 공유하세요.",
-        "highlights": [
-          "스토리 생성기",
-          "꾸란 구절",
-          "아름다운 배경",
-          "간편한 공유"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "그리고 더 많은",
-    "titleHighlight": "기능이 있습니다",
-    "description": "영적인 여정을 지원하는 기능으로 가득한 포괄적인 이슬람 동반자",
-    "items": {
-      "quran": {
-        "title": "꾸란 전문",
-        "description": "번역, 북마크 및 여러 테마로 읽기"
-      },
-      "calendar": {
-        "title": "히즈라 달력",
-        "description": "이슬람 날짜 및 특별 행사 추적"
-      },
-      "mosques": {
-        "title": "주변 모스크",
-        "description": "주변의 모스크 및 할랄 장소 찾기"
-      },
-      "notifications": {
-        "title": "스마트 알림",
-        "description": "맞춤형 알림 설정이 가능한 5가지 아잔 소리"
-      },
-      "tracker": {
-        "title": "기도 추적기",
-        "description": "놓친 기도(카다) 추적 및 꾸준한 유지"
-      },
-      "ramadan": {
-        "title": "라마단 모드",
-        "description": "축복받은 달을 위한 특별 기능"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "다운로드하기"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "다운로드하기"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "다운로드하기",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "여정을 시작할 준비가 되셨나요?",
-    "description": "매일의 기도와 영적인 성장을 위해 WAQT를 신뢰하는 수천 명의 무슬림과 함께하세요. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "지원 언어"
-      },
-      "free": {
-        "value": "100%",
-        "label": "무료 사용"
-      },
-      "offline": {
-        "value": "오프라인",
-        "label": "어디서나 작동"
-      }
-    }
-  },
-  "footer": {
-    "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 위한 신뢰할 수 있는 동반자입니다. 무료이며 아름답고 현대 무슬림을 위해 설계되었습니다.",
-    "quickLinks": {
-      "title": "빠른 링크",
-      "support": "지원",
-      "privacy": "개인정보 처리방침",
-      "terms": "이용 약관"
-    },
-    "copyright": "© {year} WAQT. ❤️로 제작"
-  },
-  "privacy": {
-    "title": "개인정보 처리방침",
-    "backToHome": "홈으로 돌아가기",
     "metadata": {
-      "title": "개인정보 처리방침 - WAQT",
-      "description": "WAQT 앱의 개인정보 처리방침을 읽어보세요. 개인 정보 및 위치 데이터를 수집, 사용 및 보호하는 방법에 대해 알아보세요."
-    }
-  },
-  "terms": {
-    "title": "이용 약관",
-    "backToHome": "홈으로 돌아가기",
-    "metadata": {
-      "title": "이용 약관 - WAQT",
-      "description": "WAQT 앱의 이용 약관을 읽어보세요. 지적 재산권, 서비스 수정, 데이터 보안 및 사용자 책임에 대해 알아보세요."
-    }
-  },
-  "support": {
-    "title": "지원",
-    "backToHome": "홈으로 돌아가기",
-    "metadata": {
-      "title": "지원 - WAQT",
-      "description": "WAQT 앱에 대해 자주 묻는 질문과 지원입니다. 궁금한 점이 있으면 문의해주세요."
-    },
-    "faq": {
-      "title": "자주 묻는 질문",
-      "description": "WAQT에 대해 가장 자주 묻는 질문에 대한 답변을 찾아보세요.",
-      "items": {
-        "0": {
-          "question": "WAQT 앱은 무료인가요?",
-          "answer": "네, WAQT는 완전히 무료입니다. 비용 없이 앱을 다운로드하고 사용할 수 있습니다. 모든 핵심 기능은 무료로 사용할 수 있습니다."
+        "title": "WAQT - 기도 시간 및 이슬람 가이드 앱",
+        "description": "Waqt와 함께 기도 시간을 마스터하세요. 정확한 기도 시간, 키블라 방향, 디지털 타스비, 꾸란 전문 등을 제공합니다. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다.",
+        "keywords": [
+            "기도 시간",
+            "살라",
+            "나마즈",
+            "키블라",
+            "이슬람 앱",
+            "무슬림 앱",
+            "꾸란",
+            "아잔",
+            "타스비",
+            "지크르",
+            "히즈라 달력"
+        ],
+        "openGraph": {
+            "title": "WAQT - 기도 시간 및 이슬람 가이드",
+            "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 위한 신뢰할 수 있는 동반자입니다.",
+            "type": "website",
+            "locale": "ko_KR"
         },
-        "1": {
-          "question": "어떤 플랫폼에서 사용할 수 있나요?",
-          "answer": "WAQT는 현재 iOS 및 Android 플랫폼에서 사용할 수 있습니다. 곧 더 많은 플랫폼에 대한 지원을 추가할 예정입니다."
-        },
-        "2": {
-          "question": "기도 시간은 어떻게 계산되나요?",
-          "answer": "WAQT는 25가지 다른 계산 방법을 사용하여 기도 시간을 계산합니다. 이 방법들은 다양한 이슬람 학파 및 지리적 지역에 최적화되어 있습니다. 앱 내에서 자신에게 가장 적합한 방법을 선택할 수 있습니다."
-        },
-        "3": {
-          "question": "키블라 방향은 어떻게 찾나요?",
-          "answer": "WAQT의 고급 나침반 기능을 사용하여 키블라 방향을 쉽게 찾을 수 있습니다. 앱은 GPS와 자기 나침반을 사용하여 메카 방향을 표시합니다."
-        },
-        "4": {
-          "question": "오프라인에서도 작동하나요?",
-          "answer": "네, WAQT의 대부분 기능은 오프라인에서 작동합니다. 기도 시간, 키블라 방향, 꾸란 읽기 및 기타 핵심 기능은 인터넷 연결 없이 사용할 수 있습니다."
-        },
-        "5": {
-          "question": "어떤 언어를 지원하나요?",
-          "answer": "WAQT는 현재 28가지 다른 언어를 지원합니다. 앱 설정에서 선호하는 언어를 선택할 수 있습니다."
-        },
-        "6": {
-          "question": "앱 언어는 어떻게 변경하나요?",
-          "answer": "앱은 시스템 언어를 자동으로 감지합니다. 그러나 '설정 > 일반' 메뉴에서 선호하는 언어를 수동으로 선택할 수 있습니다."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - 기도 시간 및 이슬람 가이드",
+            "description": "Waqt와 함께 기도 시간을 마스터하세요. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다."
         }
-      }
     },
-    "contact": {
-      "title": "문의하기",
-      "description": "질문, 제안 또는 피드백이 있으면 언제든지 문의해주세요. 기꺼이 도와드리겠습니다."
+    "hero": {
+        "badge": "신뢰할 수 있는 기도 동반자",
+        "title": {
+            "part1": "다시는 기도를",
+            "highlight": "놓치지",
+            "part2": "마세요"
+        },
+        "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 아름다운 무료 앱 하나로 만나보세요.",
+        "imageAlt": "WAQT 기도 시간 앱",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "언어"
+            },
+            "methods": {
+                "value": "25",
+                "label": "방법"
+            },
+            "free": {
+                "value": "100%",
+                "label": "무료"
+            }
+        }
+    },
+    "features": {
+        "title": "필요한 모든 것",
+        "description": "현대 무슬림을 위해 설계된 포괄적인 이슬람 동반자",
+        "items": {
+            "prayerTimes": {
+                "title": "기도 시간 및 달력",
+                "description": "카운트다운 타이머와 포괄적인 달력 보기로 정확한 기도 시간을 확인하세요. 통합된 기도 일정으로 그레고리력과 히즈라 날짜를 모두 추적하세요.",
+                "highlights": [
+                    "실시간 카운트다운",
+                    "25가지 계산 방법",
+                    "이중 달력 보기",
+                    "위치 기반 시간"
+                ]
+            },
+            "qibla": {
+                "title": "키블라 찾기 및 그 이상",
+                "description": "고급 나침반으로 메카 방향을 즉시 찾아보세요. 기도 시간, 놓친 기도 추적기 및 모든 기능을 한 곳에서 이용할 수 있습니다.",
+                "highlights": [
+                    "실시간 나침반",
+                    "메카까지의 거리",
+                    "기도 시간 대시보드",
+                    "놓친 기도 추적기"
+                ]
+            },
+            "quran": {
+                "title": "꾸란 전문",
+                "description": "아름다운 타이포그래피, 번역 및 구절 표시로 성 꾸란을 읽으세요. 주즈와 수라를 쉽게 탐색할 수 있습니다.",
+                "highlights": [
+                    "꾸란 전체 텍스트",
+                    "구절 표시",
+                    "주즈 탐색",
+                    "아름다운 디자인"
+                ]
+            },
+            "tracker": {
+                "title": "기도 추적기",
+                "description": "직관적인 인터페이스로 놓친 기도(카다)를 추적하세요. 파즈르, 주흐르, 아스르, 마그립, 이샤 및 위트르 기도를 기록하세요.",
+                "highlights": [
+                    "모든 기도 유형",
+                    "간편한 증감",
+                    "시각적 추적",
+                    "꾸준한 유지"
+                ]
+            },
+            "share": {
+                "title": "공유 및 영감",
+                "description": "꾸란 구절로 아름다운 이슬람 스토리와 게시물을 만드세요. 맞춤형 배경과 디자인으로 신앙을 공유하세요.",
+                "highlights": [
+                    "스토리 생성기",
+                    "꾸란 구절",
+                    "아름다운 배경",
+                    "간편한 공유"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "그리고 더 많은",
+        "titleHighlight": "기능이 있습니다",
+        "description": "영적인 여정을 지원하는 기능으로 가득한 포괄적인 이슬람 동반자",
+        "items": {
+            "quran": {
+                "title": "꾸란 전문",
+                "description": "번역, 북마크 및 여러 테마로 읽기"
+            },
+            "calendar": {
+                "title": "히즈라 달력",
+                "description": "이슬람 날짜 및 특별 행사 추적"
+            },
+            "mosques": {
+                "title": "주변 모스크",
+                "description": "주변의 모스크 및 할랄 장소 찾기"
+            },
+            "notifications": {
+                "title": "스마트 알림",
+                "description": "맞춤형 알림 설정이 가능한 5가지 아잔 소리"
+            },
+            "tracker": {
+                "title": "기도 추적기",
+                "description": "놓친 기도(카다) 추적 및 꾸준한 유지"
+            },
+            "ramadan": {
+                "title": "라마단 모드",
+                "description": "축복받은 달을 위한 특별 기능"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "다운로드하기"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "다운로드하기"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "다운로드하기",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "여정을 시작할 준비가 되셨나요?",
+        "description": "매일의 기도와 영적인 성장을 위해 WAQT를 신뢰하는 수천 명의 무슬림과 함께하세요. iOS, Android 및 Huawei AppGallery에서 사용 가능합니다.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "지원 언어"
+            },
+            "free": {
+                "value": "100%",
+                "label": "무료 사용"
+            },
+            "offline": {
+                "value": "오프라인",
+                "label": "어디서나 작동"
+            }
+        }
+    },
+    "footer": {
+        "description": "정확한 기도 시간, 키블라 방향 및 이슬람 가이드를 위한 신뢰할 수 있는 동반자입니다. 무료이며 아름답고 현대 무슬림을 위해 설계되었습니다.",
+        "quickLinks": {
+            "title": "빠른 링크",
+            "support": "지원",
+            "privacy": "개인정보 처리방침",
+            "terms": "이용 약관"
+        },
+        "copyright": "© {year} WAQT. ❤️로 제작"
+    },
+    "privacy": {
+        "title": "개인정보 처리방침",
+        "backToHome": "홈으로 돌아가기",
+        "metadata": {
+            "title": "개인정보 처리방침 - WAQT",
+            "description": "WAQT 앱의 개인정보 처리방침을 읽어보세요. 개인 정보 및 위치 데이터를 수집, 사용 및 보호하는 방법에 대해 알아보세요."
+        }
+    },
+    "terms": {
+        "title": "이용 약관",
+        "backToHome": "홈으로 돌아가기",
+        "metadata": {
+            "title": "이용 약관 - WAQT",
+            "description": "WAQT 앱의 이용 약관을 읽어보세요. 지적 재산권, 서비스 수정, 데이터 보안 및 사용자 책임에 대해 알아보세요."
+        }
+    },
+    "support": {
+        "title": "지원",
+        "backToHome": "홈으로 돌아가기",
+        "metadata": {
+            "title": "지원 - WAQT",
+            "description": "WAQT 앱에 대해 자주 묻는 질문과 지원입니다. 궁금한 점이 있으면 문의해주세요."
+        },
+        "faq": {
+            "title": "자주 묻는 질문",
+            "description": "WAQT에 대해 가장 자주 묻는 질문에 대한 답변을 찾아보세요.",
+            "items": {
+                "0": {
+                    "question": "WAQT 앱은 무료인가요?",
+                    "answer": "네, WAQT는 완전히 무료입니다. 비용 없이 앱을 다운로드하고 사용할 수 있습니다. 모든 핵심 기능은 무료로 사용할 수 있습니다."
+                },
+                "1": {
+                    "question": "어떤 플랫폼에서 사용할 수 있나요?",
+                    "answer": "WAQT는 현재 iOS 및 Android 플랫폼에서 사용할 수 있습니다. 곧 더 많은 플랫폼에 대한 지원을 추가할 예정입니다."
+                },
+                "2": {
+                    "question": "기도 시간은 어떻게 계산되나요?",
+                    "answer": "WAQT는 25가지 다른 계산 방법을 사용하여 기도 시간을 계산합니다. 이 방법들은 다양한 이슬람 학파 및 지리적 지역에 최적화되어 있습니다. 앱 내에서 자신에게 가장 적합한 방법을 선택할 수 있습니다."
+                },
+                "3": {
+                    "question": "키블라 방향은 어떻게 찾나요?",
+                    "answer": "WAQT의 고급 나침반 기능을 사용하여 키블라 방향을 쉽게 찾을 수 있습니다. 앱은 GPS와 자기 나침반을 사용하여 메카 방향을 표시합니다."
+                },
+                "4": {
+                    "question": "오프라인에서도 작동하나요?",
+                    "answer": "네, WAQT의 대부분 기능은 오프라인에서 작동합니다. 기도 시간, 키블라 방향, 꾸란 읽기 및 기타 핵심 기능은 인터넷 연결 없이 사용할 수 있습니다."
+                },
+                "5": {
+                    "question": "어떤 언어를 지원하나요?",
+                    "answer": "WAQT는 현재 28가지 다른 언어를 지원합니다. 앱 설정에서 선호하는 언어를 선택할 수 있습니다."
+                },
+                "6": {
+                    "question": "앱 언어는 어떻게 변경하나요?",
+                    "answer": "앱은 시스템 언어를 자동으로 감지합니다. 그러나 '설정 > 일반' 메뉴에서 선호하는 언어를 수동으로 선택할 수 있습니다."
+                }
+            }
+        },
+        "contact": {
+            "title": "문의하기",
+            "description": "질문, 제안 또는 피드백이 있으면 언제든지 문의해주세요. 기꺼이 도와드리겠습니다."
+        }
+    },
+    "guides": {
+        "nav": "가이드",
+        "home": "홈",
+        "title": "기도 가이드",
+        "description": "기도 시간, 키블라, 라마단에 대해 무슬림들이 묻는 질문에 대한 명확한 답변.",
+        "metaTitle": "기도 시간·키블라·라마단 가이드 | WAQT",
+        "metaDescription": "기도 시간이 다른 이유, 키블라 찾는 법, 고위도 지역에서의 기도, 임삭·수후르·이프타르 시간을 알기 쉽게 설명합니다.",
+        "readingTime": "{minutes}분 읽기",
+        "ctaTitle": "어디에 있든 믿을 수 있는 기도 시간",
+        "ctaDescription": "WAQT는 25가지 계산법으로 현재 위치의 모든 기도 시간을 계산하고, 제시간에 아잔을 재생하며, 실시간 나침반으로 키블라를 찾아줍니다."
     }
-  },
-  "guides": {
-    "nav": "가이드",
-    "home": "홈",
-    "title": "기도 가이드",
-    "description": "기도 시간, 키블라, 라마단에 대해 무슬림들이 묻는 질문에 대한 명확한 답변.",
-    "metaTitle": "기도 시간·키블라·라마단 가이드 | WAQT",
-    "metaDescription": "기도 시간이 다른 이유, 키블라 찾는 법, 고위도 지역에서의 기도, 임삭·수후르·이프타르 시간을 알기 쉽게 설명합니다.",
-    "readingTime": "{minutes}분 읽기",
-    "ctaTitle": "어디에 있든 믿을 수 있는 기도 시간",
-    "ctaDescription": "WAQT는 25가지 계산법으로 현재 위치의 모든 기도 시간을 계산하고, 제시간에 아잔을 재생하며, 실시간 나침반으로 키블라를 찾아줍니다."
-  }
 }

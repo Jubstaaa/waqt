@@ -13,14 +13,14 @@ Aşağıda farkların gerçek sebeplerini ve hangi vakitlere uymanız gerektiği
 
 "Fecr-i sâdıkın doğması" ya da "şafağın kaybolması" gibi tanımları sayıya dökmek için hesaplama yöntemleri güneşin **ufkun altındaki açısını** kullanır. İmsak, güneş doğmadan önce belirli bir açıya yükseldiğinde; yatsı ise battıktan sonra belirli bir açıya indiğinde başlar. Kurumlar gözlem ve fıkhî değerlendirmeler sonucunda farklı açılar benimsemiştir:
 
-| Yöntem | İmsak açısı | Yatsı |
-|---|---|---|
-| Diyanet (Türkiye) | 18° | 17° |
-| Müslüman Dünya Birliği | 18° | 17° |
-| ISNA (Kuzey Amerika) | 15° | 15° |
-| Mısır Genel Ölçme Kurumu | 19,5° | 17,5° |
-| Ümmü'l-Kurâ (Mekke) | 18,5° | Akşamdan 90 dakika sonra |
-| Kemenag (Endonezya) | 20° | 18° |
+| Yöntem                   | İmsak açısı | Yatsı                    |
+| ------------------------ | ----------- | ------------------------ |
+| Diyanet (Türkiye)        | 18°         | 17°                      |
+| Müslüman Dünya Birliği   | 18°         | 17°                      |
+| ISNA (Kuzey Amerika)     | 15°         | 15°                      |
+| Mısır Genel Ölçme Kurumu | 19,5°       | 17,5°                    |
+| Ümmü'l-Kurâ (Mekke)      | 18,5°       | Akşamdan 90 dakika sonra |
+| Kemenag (Endonezya)      | 20°         | 18°                      |
 
 Açı büyüdükçe imsak daha erken, yatsı daha geç olur. Ekvatora yakın yerlerde güneş bir derecelik açıyı yaklaşık dört dakikada kateder; yani ISNA ile Müslüman Dünya Birliği arasındaki üç derecelik fark imsakı yaklaşık 12 dakika kaydırır. Ekvatordan uzaklaştıkça güneş ufkun altına daha yatık bir açıyla iner, her derece daha uzun sürer ve aynı fark yazın yarım saati aşabilir.
 

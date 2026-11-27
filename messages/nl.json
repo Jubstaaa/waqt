@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Gebedstijden & Islamitische Gids App",
-    "description": "Beheer je gebedstijden met Waqt. Nauwkeurige gebedstijden, Qibla-richting, digitale Tasbih, volledige Koran en meer. Binnenkort beschikbaar op iOS & Android.",
-    "keywords": [
-      "gebedstijden",
-      "salah",
-      "namaz",
-      "qibla",
-      "islamitische app",
-      "moslim app",
-      "koran",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "hijri kalender"
-    ],
-    "openGraph": {
-      "title": "WAQT - Gebedstijden & Islamitische Gids",
-      "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding.",
-      "type": "website",
-      "locale": "nl_NL"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Gebedstijden & Islamitische Gids",
-      "description": "Beheer je gebedstijden met Waqt. Binnenkort op iOS & Android."
-    }
-  },
-  "hero": {
-    "badge": "Je Betrouwbare Gebedsmetgezel",
-    "title": {
-      "part1": "Mis Nooit",
-      "highlight": "Meer",
-      "part2": "een Gebed"
-    },
-    "description": "Nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding in één mooie, gratis app.",
-    "imageAlt": "WAQT Gebedstijden App",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Talen"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Methoden"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratis"
-      }
-    }
-  },
-  "features": {
-    "title": "Alles Wat Je Nodig Hebt",
-    "description": "Een uitgebreide islamitische metgezel ontworpen voor moderne moslims",
-    "items": {
-      "prayerTimes": {
-        "title": "Gebedstijden & Kalender",
-        "description": "Krijg nauwkeurige gebedstijden met afteltimers en een uitgebreide kalenderweergave. Volg zowel Gregoriaanse als Hidjri-datums met geïntegreerde gebedsschema's.",
-        "highlights": [
-          "Realtime aftellen",
-          "25 berekeningsmethoden",
-          "Dubbele kalenderweergave",
-          "Locatiegebaseerde tijden"
-        ]
-      },
-      "qibla": {
-        "title": "Qibla Finder & Meer",
-        "description": "Vind onmiddellijk de richting naar Mekka met ons geavanceerde kompas. Toegang tot gebedstijden, gemiste gebeden tracker en alle functies op één plek.",
-        "highlights": [
-          "Realtime kompas",
-          "Afstand tot Mekka",
-          "Gebedstijden dashboard",
-          "Gemiste gebeden tracker"
-        ]
-      },
-      "quran": {
-        "title": "Volledige Koran",
-        "description": "Lees de Heilige Koran met mooie typografie, vertalingen en versmarkeringen. Navigeer eenvoudig door Juz en Soera's.",
-        "highlights": [
-          "Volledige Korantekst",
-          "Versmarkeringen",
-          "Juz-navigatie",
-          "Mooi ontwerp"
-        ]
-      },
-      "tracker": {
-        "title": "Gebedstracker",
-        "description": "Volg je gemiste gebeden (Qada) met een intuïtieve interface. Houd Fajr, Dhuhr, Asr, Maghrib, Isha en Witr gebeden bij.",
-        "highlights": [
-          "Alle gebedstypen",
-          "Eenvoudig verhogen/verlagen",
-          "Visuele tracking",
-          "Blijf consistent"
-        ]
-      },
-      "share": {
-        "title": "Deel & Inspireer",
-        "description": "Maak mooie islamitische verhalen en posts met Koranverzen. Deel je geloof met aanpasbare achtergronden en ontwerpen.",
-        "highlights": [
-          "Verhaal maker",
-          "Koranverzen",
-          "Mooie achtergronden",
-          "Eenvoudig delen"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "En Er Is",
-    "titleHighlight": "Meer",
-    "description": "Een uitgebreide islamitische metgezel vol functies om je spirituele reis te ondersteunen",
-    "items": {
-      "quran": {
-        "title": "Volledige Koran",
-        "description": "Lees met vertaling, bladwijzer en meerdere thema's"
-      },
-      "calendar": {
-        "title": "Hidjri Kalender",
-        "description": "Volg islamitische datums en speciale gebeurtenissen"
-      },
-      "mosques": {
-        "title": "Nabijgelegen Moskeeën",
-        "description": "Vind moskeeën en halal plaatsen om je heen"
-      },
-      "notifications": {
-        "title": "Slimme Meldingen",
-        "description": "5 verschillende Adhan-geluiden met aangepaste waarschuwingen"
-      },
-      "tracker": {
-        "title": "Gebedstracker",
-        "description": "Volg gemiste gebeden (Qada) en blijf consistent"
-      },
-      "ramadan": {
-        "title": "Ramadan Modus",
-        "description": "Speciale functies voor de gezegende maand"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Download in de"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Beschikbaar in"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Beschikbaar in",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Klaar om je Reis te Beginnen?",
-    "description": "Sluit je aan bij duizenden moslims die WAQT vertrouwen voor hun dagelijkse gebeden en spirituele groei. Binnenkort beschikbaar op iOS en Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Ondersteunde Talen"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratis te Gebruiken"
-      },
-      "offline": {
-        "value": "Offline",
-        "label": "Werkt Overal"
-      }
-    }
-  },
-  "footer": {
-    "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding. Gratis, mooi en ontworpen voor moderne moslims.",
-    "quickLinks": {
-      "title": "Snelle Links",
-      "support": "Ondersteuning",
-      "privacy": "Privacybeleid",
-      "terms": "Voorwaarden"
-    },
-    "copyright": "© {year} WAQT. Gemaakt met ❤️ door"
-  },
-  "privacy": {
-    "title": "Privacybeleid",
-    "backToHome": "Terug naar Home",
     "metadata": {
-      "title": "Privacybeleid - WAQT",
-      "description": "Lees het Privacybeleid voor de WAQT-app. Leer hoe we uw persoonlijke informatie en locatiegegevens verzamelen, gebruiken en beschermen."
-    }
-  },
-  "terms": {
-    "title": "Voorwaarden",
-    "backToHome": "Terug naar Home",
-    "metadata": {
-      "title": "Voorwaarden - WAQT",
-      "description": "Lees de Voorwaarden voor de WAQT-app. Leer over intellectueel eigendom, servicewijzigingen, gegevensbeveiliging en gebruikersverantwoordelijkheden."
-    }
-  },
-  "support": {
-    "title": "Ondersteuning",
-    "backToHome": "Terug naar Home",
-    "metadata": {
-      "title": "Ondersteuning - WAQT",
-      "description": "Veelgestelde vragen en ondersteuning voor de WAQT-app. Neem contact met ons op voor vragen."
-    },
-    "faq": {
-      "title": "Veelgestelde Vragen",
-      "description": "Vind antwoorden op de meest gestelde vragen over WAQT.",
-      "items": {
-        "0": {
-          "question": "Waarom verschillen de gebedstijden van mijn lokale moskee?",
-          "answer": "De gebedstijden hangen af van de berekeningsmethode en juridische instellingen (Madhab). Je kunt deze wijzigen in het menu 'Instellingen' om overeen te komen met je lokale moskee."
+        "title": "WAQT - Gebedstijden & Islamitische Gids App",
+        "description": "Beheer je gebedstijden met Waqt. Nauwkeurige gebedstijden, Qibla-richting, digitale Tasbih, volledige Koran en meer. Binnenkort beschikbaar op iOS & Android.",
+        "keywords": [
+            "gebedstijden",
+            "salah",
+            "namaz",
+            "qibla",
+            "islamitische app",
+            "moslim app",
+            "koran",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "hijri kalender"
+        ],
+        "openGraph": {
+            "title": "WAQT - Gebedstijden & Islamitische Gids",
+            "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding.",
+            "type": "website",
+            "locale": "nl_NL"
         },
-        "1": {
-          "question": "Hoe kan ik Adhan-meldingen in- of uitschakelen?",
-          "answer": "Ga naar de sectie 'Meldingen'. Je kunt de waarschuwingen voor elk gebed aanpassen: volledige Adhan, een simpele piep of stille modus."
-        },
-        "2": {
-          "question": "Waarom heeft de app mijn locatie nodig?",
-          "answer": "Je exacte locatie is vereist om nauwkeurige gebedstijden te berekenen op basis van de zonnestand en om de juiste Qibla-richting voor jouw gebied te bepalen."
-        },
-        "3": {
-          "question": "Het Qibla-kompas lijkt onnauwkeurig. Wat moet ik doen?",
-          "answer": "Zorg ervoor dat je GPS aan staat en dat er geen magnetische storingen in de buurt zijn. Kalibreer het kompas door je telefoon in een '8'-vorm te bewegen."
-        },
-        "4": {
-          "question": "Kan ik de Hijri-datum handmatig aanpassen?",
-          "answer": "Ja. Omdat de Hijri-kalender afhankelijk is van maanwaarneming, kan er een verschil van 1-2 dagen zijn. Je kunt de datum handmatig aanpassen in het menu 'Instellingen'."
-        },
-        "5": {
-          "question": "Werkt de app ook offline?",
-          "answer": "Ja. Zodra je de app opent en het maandelijkse schema is gedownload, kun je de gebedstijden bekijken zonder internetverbinding."
-        },
-        "6": {
-          "question": "Hoe kan ik de taal van de app wijzigen?",
-          "answer": "De app detecteert automatisch je systeemtaal. Je kunt echter handmatig je voorkeurstaal selecteren in het menu 'Instellingen > Algemeen'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Gebedstijden & Islamitische Gids",
+            "description": "Beheer je gebedstijden met Waqt. Binnenkort op iOS & Android."
         }
-      }
     },
-    "contact": {
-      "title": "Neem Contact Op",
-      "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag."
+    "hero": {
+        "badge": "Je Betrouwbare Gebedsmetgezel",
+        "title": {
+            "part1": "Mis Nooit",
+            "highlight": "Meer",
+            "part2": "een Gebed"
+        },
+        "description": "Nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding in één mooie, gratis app.",
+        "imageAlt": "WAQT Gebedstijden App",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Talen"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Methoden"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis"
+            }
+        }
+    },
+    "features": {
+        "title": "Alles Wat Je Nodig Hebt",
+        "description": "Een uitgebreide islamitische metgezel ontworpen voor moderne moslims",
+        "items": {
+            "prayerTimes": {
+                "title": "Gebedstijden & Kalender",
+                "description": "Krijg nauwkeurige gebedstijden met afteltimers en een uitgebreide kalenderweergave. Volg zowel Gregoriaanse als Hidjri-datums met geïntegreerde gebedsschema's.",
+                "highlights": [
+                    "Realtime aftellen",
+                    "25 berekeningsmethoden",
+                    "Dubbele kalenderweergave",
+                    "Locatiegebaseerde tijden"
+                ]
+            },
+            "qibla": {
+                "title": "Qibla Finder & Meer",
+                "description": "Vind onmiddellijk de richting naar Mekka met ons geavanceerde kompas. Toegang tot gebedstijden, gemiste gebeden tracker en alle functies op één plek.",
+                "highlights": [
+                    "Realtime kompas",
+                    "Afstand tot Mekka",
+                    "Gebedstijden dashboard",
+                    "Gemiste gebeden tracker"
+                ]
+            },
+            "quran": {
+                "title": "Volledige Koran",
+                "description": "Lees de Heilige Koran met mooie typografie, vertalingen en versmarkeringen. Navigeer eenvoudig door Juz en Soera's.",
+                "highlights": [
+                    "Volledige Korantekst",
+                    "Versmarkeringen",
+                    "Juz-navigatie",
+                    "Mooi ontwerp"
+                ]
+            },
+            "tracker": {
+                "title": "Gebedstracker",
+                "description": "Volg je gemiste gebeden (Qada) met een intuïtieve interface. Houd Fajr, Dhuhr, Asr, Maghrib, Isha en Witr gebeden bij.",
+                "highlights": [
+                    "Alle gebedstypen",
+                    "Eenvoudig verhogen/verlagen",
+                    "Visuele tracking",
+                    "Blijf consistent"
+                ]
+            },
+            "share": {
+                "title": "Deel & Inspireer",
+                "description": "Maak mooie islamitische verhalen en posts met Koranverzen. Deel je geloof met aanpasbare achtergronden en ontwerpen.",
+                "highlights": [
+                    "Verhaal maker",
+                    "Koranverzen",
+                    "Mooie achtergronden",
+                    "Eenvoudig delen"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "En Er Is",
+        "titleHighlight": "Meer",
+        "description": "Een uitgebreide islamitische metgezel vol functies om je spirituele reis te ondersteunen",
+        "items": {
+            "quran": {
+                "title": "Volledige Koran",
+                "description": "Lees met vertaling, bladwijzer en meerdere thema's"
+            },
+            "calendar": {
+                "title": "Hidjri Kalender",
+                "description": "Volg islamitische datums en speciale gebeurtenissen"
+            },
+            "mosques": {
+                "title": "Nabijgelegen Moskeeën",
+                "description": "Vind moskeeën en halal plaatsen om je heen"
+            },
+            "notifications": {
+                "title": "Slimme Meldingen",
+                "description": "5 verschillende Adhan-geluiden met aangepaste waarschuwingen"
+            },
+            "tracker": {
+                "title": "Gebedstracker",
+                "description": "Volg gemiste gebeden (Qada) en blijf consistent"
+            },
+            "ramadan": {
+                "title": "Ramadan Modus",
+                "description": "Speciale functies voor de gezegende maand"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Download in de"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Beschikbaar in"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Beschikbaar in",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Klaar om je Reis te Beginnen?",
+        "description": "Sluit je aan bij duizenden moslims die WAQT vertrouwen voor hun dagelijkse gebeden en spirituele groei. Binnenkort beschikbaar op iOS en Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Ondersteunde Talen"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis te Gebruiken"
+            },
+            "offline": {
+                "value": "Offline",
+                "label": "Werkt Overal"
+            }
+        }
+    },
+    "footer": {
+        "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding. Gratis, mooi en ontworpen voor moderne moslims.",
+        "quickLinks": {
+            "title": "Snelle Links",
+            "support": "Ondersteuning",
+            "privacy": "Privacybeleid",
+            "terms": "Voorwaarden"
+        },
+        "copyright": "© {year} WAQT. Gemaakt met ❤️ door"
+    },
+    "privacy": {
+        "title": "Privacybeleid",
+        "backToHome": "Terug naar Home",
+        "metadata": {
+            "title": "Privacybeleid - WAQT",
+            "description": "Lees het Privacybeleid voor de WAQT-app. Leer hoe we uw persoonlijke informatie en locatiegegevens verzamelen, gebruiken en beschermen."
+        }
+    },
+    "terms": {
+        "title": "Voorwaarden",
+        "backToHome": "Terug naar Home",
+        "metadata": {
+            "title": "Voorwaarden - WAQT",
+            "description": "Lees de Voorwaarden voor de WAQT-app. Leer over intellectueel eigendom, servicewijzigingen, gegevensbeveiliging en gebruikersverantwoordelijkheden."
+        }
+    },
+    "support": {
+        "title": "Ondersteuning",
+        "backToHome": "Terug naar Home",
+        "metadata": {
+            "title": "Ondersteuning - WAQT",
+            "description": "Veelgestelde vragen en ondersteuning voor de WAQT-app. Neem contact met ons op voor vragen."
+        },
+        "faq": {
+            "title": "Veelgestelde Vragen",
+            "description": "Vind antwoorden op de meest gestelde vragen over WAQT.",
+            "items": {
+                "0": {
+                    "question": "Waarom verschillen de gebedstijden van mijn lokale moskee?",
+                    "answer": "De gebedstijden hangen af van de berekeningsmethode en juridische instellingen (Madhab). Je kunt deze wijzigen in het menu 'Instellingen' om overeen te komen met je lokale moskee."
+                },
+                "1": {
+                    "question": "Hoe kan ik Adhan-meldingen in- of uitschakelen?",
+                    "answer": "Ga naar de sectie 'Meldingen'. Je kunt de waarschuwingen voor elk gebed aanpassen: volledige Adhan, een simpele piep of stille modus."
+                },
+                "2": {
+                    "question": "Waarom heeft de app mijn locatie nodig?",
+                    "answer": "Je exacte locatie is vereist om nauwkeurige gebedstijden te berekenen op basis van de zonnestand en om de juiste Qibla-richting voor jouw gebied te bepalen."
+                },
+                "3": {
+                    "question": "Het Qibla-kompas lijkt onnauwkeurig. Wat moet ik doen?",
+                    "answer": "Zorg ervoor dat je GPS aan staat en dat er geen magnetische storingen in de buurt zijn. Kalibreer het kompas door je telefoon in een '8'-vorm te bewegen."
+                },
+                "4": {
+                    "question": "Kan ik de Hijri-datum handmatig aanpassen?",
+                    "answer": "Ja. Omdat de Hijri-kalender afhankelijk is van maanwaarneming, kan er een verschil van 1-2 dagen zijn. Je kunt de datum handmatig aanpassen in het menu 'Instellingen'."
+                },
+                "5": {
+                    "question": "Werkt de app ook offline?",
+                    "answer": "Ja. Zodra je de app opent en het maandelijkse schema is gedownload, kun je de gebedstijden bekijken zonder internetverbinding."
+                },
+                "6": {
+                    "question": "Hoe kan ik de taal van de app wijzigen?",
+                    "answer": "De app detecteert automatisch je systeemtaal. Je kunt echter handmatig je voorkeurstaal selecteren in het menu 'Instellingen > Algemeen'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Neem Contact Op",
+            "description": "Aarzel niet om contact met ons op te nemen voor vragen, suggesties of feedback. We helpen je graag."
+        }
+    },
+    "guides": {
+        "nav": "Gidsen",
+        "home": "Home",
+        "title": "Gebedsgidsen",
+        "description": "Duidelijke antwoorden op de vragen die moslims stellen over gebedstijden, de qibla en ramadan.",
+        "metaTitle": "Gidsen over gebedstijden, qibla en ramadan | WAQT",
+        "metaDescription": "Waarom gebedstijden verschillen, hoe je de qibla vindt, bidden op hoge breedtegraden en imsak, suhoor en iftar uitgelegd.",
+        "readingTime": "{minutes} min lezen",
+        "ctaTitle": "Gebedstijden waarop je kunt vertrouwen, waar je ook bent",
+        "ctaDescription": "WAQT berekent elk gebed voor jouw locatie met 25 methodes, speelt de adhan op tijd af en vindt de qibla met een live kompas."
     }
-  },
-  "guides": {
-    "nav": "Gidsen",
-    "home": "Home",
-    "title": "Gebedsgidsen",
-    "description": "Duidelijke antwoorden op de vragen die moslims stellen over gebedstijden, de qibla en ramadan.",
-    "metaTitle": "Gidsen over gebedstijden, qibla en ramadan | WAQT",
-    "metaDescription": "Waarom gebedstijden verschillen, hoe je de qibla vindt, bidden op hoge breedtegraden en imsak, suhoor en iftar uitgelegd.",
-    "readingTime": "{minutes} min lezen",
-    "ctaTitle": "Gebedstijden waarop je kunt vertrouwen, waar je ook bent",
-    "ctaDescription": "WAQT berekent elk gebed voor jouw locatie met 25 methodes, speelt de adhan op tijd af en vindt de qibla met een live kompas."
-  }
 }

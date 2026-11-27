@@ -44,11 +44,11 @@ Gecenin ne kadarının kullanılacağını yöntemin açısı belirler: açı 60
 
 Üç kuralın Berlin'de 21 haziran için karşılaştırması (gün batımı yaklaşık 21.33, gün doğumu yaklaşık 04.43, gece aşağı yukarı 7 saat 10 dakika; temkin eklenmeden):
 
-| Kural | Yatsı (yaklaşık) | İmsak (yaklaşık) |
-|---|---|---|
-| Gecenin yarısı | 01.08 | 01.08 |
-| Gecenin 1/7'si | 22.34 | 03.42 |
-| Açı bazlı (17° / 18°) | 23.35 | 02.34 |
+| Kural                 | Yatsı (yaklaşık) | İmsak (yaklaşık) |
+| --------------------- | ---------------- | ---------------- |
+| Gecenin yarısı        | 01.08            | 01.08            |
+| Gecenin 1/7'si        | 22.34            | 03.42            |
+| Açı bazlı (17° / 18°) | 23.35            | 02.34            |
 
 ### En yakın enlem ve en yakın gün
 

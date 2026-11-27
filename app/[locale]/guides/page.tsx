@@ -1,23 +1,33 @@
-import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import type { Metadata } from 'next'
 
-import GuidesList from "@/app/views/guides/guides-list";
-import { getGuideAlternates } from "@/lib/guides/guides.metadata";
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "guides" });
+import GuidesList from '@/app/views/guides/guides-list'
+import { getGuideAlternates } from '@/lib/guides/guides.metadata'
 
-  return {
-    title: t("metaTitle"),
-    description: t("metaDescription"),
-    ...getGuideAlternates(locale, "/guides"),
-  };
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ locale: string }>
+}): Promise<Metadata> {
+    const { locale } = await params
+    const t = await getTranslations({ locale, namespace: 'guides' })
+
+    return {
+        description: t('metaDescription'),
+        title: t('metaTitle'),
+        ...getGuideAlternates(locale, '/guides'),
+    }
 }
 
-export default async function GuidesPage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
-  setRequestLocale(locale);
+export default async function GuidesPage({
+    params,
+}: {
+    params: Promise<{ locale: string }>
+}) {
+    const { locale } = await params
+    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
+    setRequestLocale(locale)
 
-  return <GuidesList />;
+    return <GuidesList />
 }

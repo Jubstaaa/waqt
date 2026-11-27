@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Application des Heures de Prière et Guide Islamique",
-    "description": "Maîtrisez vos heures de prière avec Waqt. Heures de prière précises, direction de la Qibla, Tasbih numérique, Coran complet et plus encore. Bientôt disponible sur iOS et Android.",
-    "keywords": [
-      "heures de prière",
-      "salah",
-      "namaz",
-      "qibla",
-      "application islamique",
-      "application musulmane",
-      "coran",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "calendrier hijri"
-    ],
-    "openGraph": {
-      "title": "WAQT - Heures de Prière et Guide Islamique",
-      "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques.",
-      "type": "website",
-      "locale": "fr_FR"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Heures de Prière et Guide Islamique",
-      "description": "Maîtrisez vos heures de prière avec Waqt. Bientôt sur iOS et Android."
-    }
-  },
-  "hero": {
-    "badge": "Votre Compagnon de Prière de Confiance",
-    "title": {
-      "part1": "Ne Manquez",
-      "highlight": "Jamais",
-      "part2": "une Prière"
-    },
-    "description": "Heures de prière précises, direction de la Qibla et conseils islamiques dans une belle application gratuite.",
-    "imageAlt": "Application WAQT des Heures de Prière",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Langues"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Méthodes"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratuit"
-      }
-    }
-  },
-  "features": {
-    "title": "Tout Ce Dont Vous Avez Besoin",
-    "description": "Un compagnon islamique complet conçu pour les musulmans modernes",
-    "items": {
-      "prayerTimes": {
-        "title": "Heures de Prière et Calendrier",
-        "description": "Obtenez des heures de prière précises avec des compteurs à rebours et une vue calendrier complète. Suivez les dates grégoriennes et hijri avec des horaires de prière intégrés.",
-        "highlights": [
-          "Compte à rebours en temps réel",
-          "25 méthodes de calcul",
-          "Vue calendrier double",
-          "Heures basées sur la localisation"
-        ]
-      },
-      "qibla": {
-        "title": "Localisateur de Qibla et Plus",
-        "description": "Trouvez instantanément la direction de La Mecque avec notre boussole avancée. Accédez aux heures de prière, au suivi des prières manquées et à toutes les fonctionnalités en un seul endroit.",
-        "highlights": [
-          "Boussole en temps réel",
-          "Distance à La Mecque",
-          "Tableau de bord des heures de prière",
-          "Suivi des prières manquées"
-        ]
-      },
-      "quran": {
-        "title": "Coran Complet",
-        "description": "Lisez le Saint Coran avec une belle typographie, des traductions et des marqueurs de versets. Naviguez facilement à travers les Juz et les Sourates.",
-        "highlights": [
-          "Texte complet du Coran",
-          "Marqueurs de versets",
-          "Navigation par Juz",
-          "Beau design"
-        ]
-      },
-      "tracker": {
-        "title": "Suivi des Prières",
-        "description": "Suivez vos prières manquées (Qada) avec une interface intuitive. Gardez une trace des prières Fajr, Dhuhr, Asr, Maghrib, Isha et Witr.",
-        "highlights": [
-          "Tous les types de prière",
-          "Incrémentation/décrémentation facile",
-          "Suivi visuel",
-          "Restez cohérent"
-        ]
-      },
-      "share": {
-        "title": "Partagez et Inspirez",
-        "description": "Créez de belles histoires et publications islamiques avec des versets coraniques. Partagez votre foi avec des arrière-plans et des designs personnalisables.",
-        "highlights": [
-          "Créateur d'histoires",
-          "Versets coraniques",
-          "Beaux arrière-plans",
-          "Partage facile"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Et Il Y A",
-    "titleHighlight": "Plus",
-    "description": "Un compagnon islamique complet rempli de fonctionnalités pour soutenir votre voyage spirituel",
-    "items": {
-      "quran": {
-        "title": "Coran Complet",
-        "description": "Lisez avec traduction, signets et plusieurs thèmes"
-      },
-      "calendar": {
-        "title": "Calendrier Hijri",
-        "description": "Suivez les dates islamiques et les événements spéciaux"
-      },
-      "mosques": {
-        "title": "Mosquées à Proximité",
-        "description": "Trouvez les mosquées et les lieux halal autour de vous"
-      },
-      "notifications": {
-        "title": "Notifications Intelligentes",
-        "description": "5 sons d'Adhan différents avec alertes personnalisées"
-      },
-      "tracker": {
-        "title": "Suivi des Prières",
-        "description": "Suivez les prières manquées (Qada) et restez cohérent"
-      },
-      "ramadan": {
-        "title": "Mode Ramadan",
-        "description": "Fonctionnalités spéciales pour le mois béni"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Télécharger sur"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Disponible sur"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Disponible sur",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Prêt à Commencer Votre Voyage ?",
-    "description": "Rejoignez des milliers de musulmans qui font confiance à WAQT pour leurs prières quotidiennes et leur croissance spirituelle. Bientôt disponible sur iOS et Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Langues Supportées"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratuit à Utiliser"
-      },
-      "offline": {
-        "value": "Hors Ligne",
-        "label": "Fonctionne Partout"
-      }
-    }
-  },
-  "footer": {
-    "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques. Gratuit, beau et conçu pour les musulmans modernes.",
-    "quickLinks": {
-      "title": "Liens Rapides",
-      "support": "Support",
-      "privacy": "Politique de Confidentialité",
-      "terms": "Conditions Générales"
-    },
-    "copyright": "© {year} WAQT. Fait avec ❤️ par"
-  },
-  "privacy": {
-    "title": "Politique de Confidentialité",
-    "backToHome": "Retour à l'Accueil",
     "metadata": {
-      "title": "Politique de Confidentialité - WAQT",
-      "description": "Lisez la Politique de Confidentialité de l'application WAQT. Découvrez comment nous collectons, utilisons et protégeons vos informations personnelles et vos données de localisation."
-    }
-  },
-  "terms": {
-    "title": "Conditions Générales",
-    "backToHome": "Retour à l'Accueil",
-    "metadata": {
-      "title": "Conditions Générales - WAQT",
-      "description": "Lisez les Conditions Générales de l'application WAQT. Apprenez-en plus sur la propriété intellectuelle, les modifications de service, la sécurité des données et les responsabilités des utilisateurs."
-    }
-  },
-  "support": {
-    "title": "Support",
-    "backToHome": "Retour à l'Accueil",
-    "metadata": {
-      "title": "Support - WAQT",
-      "description": "Questions fréquemment posées et support pour l'application WAQT. Contactez-nous pour toute question."
-    },
-    "faq": {
-      "title": "Questions Fréquemment Posées",
-      "description": "Trouvez des réponses aux questions les plus courantes sur WAQT.",
-      "items": {
-        "0": {
-          "question": "Pourquoi les horaires de prière diffèrent-ils de ceux de ma mosquée locale ?",
-          "answer": "Les horaires dépendent de la méthode de calcul et des paramètres juridiques (Madhab). Vous pouvez les modifier dans les 'Paramètres' pour qu'ils correspondent à ceux de votre mosquée locale."
+        "title": "WAQT - Application des Heures de Prière et Guide Islamique",
+        "description": "Maîtrisez vos heures de prière avec Waqt. Heures de prière précises, direction de la Qibla, Tasbih numérique, Coran complet et plus encore. Bientôt disponible sur iOS et Android.",
+        "keywords": [
+            "heures de prière",
+            "salah",
+            "namaz",
+            "qibla",
+            "application islamique",
+            "application musulmane",
+            "coran",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "calendrier hijri"
+        ],
+        "openGraph": {
+            "title": "WAQT - Heures de Prière et Guide Islamique",
+            "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques.",
+            "type": "website",
+            "locale": "fr_FR"
         },
-        "1": {
-          "question": "Comment activer ou désactiver les notifications de l'Adhan ?",
-          "answer": "Allez dans la section 'Notifications'. Vous pouvez personnaliser les alertes pour chaque prière, en choisissant entre l'Adhan complet, un simple bip ou le mode silencieux."
-        },
-        "2": {
-          "question": "Pourquoi l'application a-t-elle besoin de ma localisation ?",
-          "answer": "Votre position précise est requise pour calculer les horaires exacts en fonction de la position du soleil et pour déterminer la direction correcte de la Qibla dans votre zone."
-        },
-        "3": {
-          "question": "La boussole Qibla semble inexacte. Que dois-je faire ?",
-          "answer": "Veuillez vous assurer que votre GPS est activé et qu'il n'y a pas d'interférences magnétiques à proximité. Calibrez la boussole en déplaçant votre téléphone en forme de '8'."
-        },
-        "4": {
-          "question": "Puis-je ajuster la date hégirienne manuellement ?",
-          "answer": "Oui. Le calendrier hégirien dépendant de l'observation de la lune, il peut y avoir un décalage de 1 à 2 jours. Vous pouvez ajuster la date manuellement dans le menu 'Paramètres'."
-        },
-        "5": {
-          "question": "L'application fonctionne-t-elle hors ligne ?",
-          "answer": "Oui. Une fois l'application ouverte et le calendrier mensuel téléchargé, vous pouvez consulter les horaires de prière sans connexion internet."
-        },
-        "6": {
-          "question": "Comment changer la langue de l'application ?",
-          "answer": "L'application détecte automatiquement la langue de votre système. Cependant, vous pouvez sélectionner manuellement votre langue préférée dans le menu 'Paramètres > Général'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Heures de Prière et Guide Islamique",
+            "description": "Maîtrisez vos heures de prière avec Waqt. Bientôt sur iOS et Android."
         }
-      }
     },
-    "contact": {
-      "title": "Contactez-Nous",
-      "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider."
+    "hero": {
+        "badge": "Votre Compagnon de Prière de Confiance",
+        "title": {
+            "part1": "Ne Manquez",
+            "highlight": "Jamais",
+            "part2": "une Prière"
+        },
+        "description": "Heures de prière précises, direction de la Qibla et conseils islamiques dans une belle application gratuite.",
+        "imageAlt": "Application WAQT des Heures de Prière",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Langues"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Méthodes"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratuit"
+            }
+        }
+    },
+    "features": {
+        "title": "Tout Ce Dont Vous Avez Besoin",
+        "description": "Un compagnon islamique complet conçu pour les musulmans modernes",
+        "items": {
+            "prayerTimes": {
+                "title": "Heures de Prière et Calendrier",
+                "description": "Obtenez des heures de prière précises avec des compteurs à rebours et une vue calendrier complète. Suivez les dates grégoriennes et hijri avec des horaires de prière intégrés.",
+                "highlights": [
+                    "Compte à rebours en temps réel",
+                    "25 méthodes de calcul",
+                    "Vue calendrier double",
+                    "Heures basées sur la localisation"
+                ]
+            },
+            "qibla": {
+                "title": "Localisateur de Qibla et Plus",
+                "description": "Trouvez instantanément la direction de La Mecque avec notre boussole avancée. Accédez aux heures de prière, au suivi des prières manquées et à toutes les fonctionnalités en un seul endroit.",
+                "highlights": [
+                    "Boussole en temps réel",
+                    "Distance à La Mecque",
+                    "Tableau de bord des heures de prière",
+                    "Suivi des prières manquées"
+                ]
+            },
+            "quran": {
+                "title": "Coran Complet",
+                "description": "Lisez le Saint Coran avec une belle typographie, des traductions et des marqueurs de versets. Naviguez facilement à travers les Juz et les Sourates.",
+                "highlights": [
+                    "Texte complet du Coran",
+                    "Marqueurs de versets",
+                    "Navigation par Juz",
+                    "Beau design"
+                ]
+            },
+            "tracker": {
+                "title": "Suivi des Prières",
+                "description": "Suivez vos prières manquées (Qada) avec une interface intuitive. Gardez une trace des prières Fajr, Dhuhr, Asr, Maghrib, Isha et Witr.",
+                "highlights": [
+                    "Tous les types de prière",
+                    "Incrémentation/décrémentation facile",
+                    "Suivi visuel",
+                    "Restez cohérent"
+                ]
+            },
+            "share": {
+                "title": "Partagez et Inspirez",
+                "description": "Créez de belles histoires et publications islamiques avec des versets coraniques. Partagez votre foi avec des arrière-plans et des designs personnalisables.",
+                "highlights": [
+                    "Créateur d'histoires",
+                    "Versets coraniques",
+                    "Beaux arrière-plans",
+                    "Partage facile"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Et Il Y A",
+        "titleHighlight": "Plus",
+        "description": "Un compagnon islamique complet rempli de fonctionnalités pour soutenir votre voyage spirituel",
+        "items": {
+            "quran": {
+                "title": "Coran Complet",
+                "description": "Lisez avec traduction, signets et plusieurs thèmes"
+            },
+            "calendar": {
+                "title": "Calendrier Hijri",
+                "description": "Suivez les dates islamiques et les événements spéciaux"
+            },
+            "mosques": {
+                "title": "Mosquées à Proximité",
+                "description": "Trouvez les mosquées et les lieux halal autour de vous"
+            },
+            "notifications": {
+                "title": "Notifications Intelligentes",
+                "description": "5 sons d'Adhan différents avec alertes personnalisées"
+            },
+            "tracker": {
+                "title": "Suivi des Prières",
+                "description": "Suivez les prières manquées (Qada) et restez cohérent"
+            },
+            "ramadan": {
+                "title": "Mode Ramadan",
+                "description": "Fonctionnalités spéciales pour le mois béni"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Télécharger sur"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Disponible sur"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Disponible sur",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Prêt à Commencer Votre Voyage ?",
+        "description": "Rejoignez des milliers de musulmans qui font confiance à WAQT pour leurs prières quotidiennes et leur croissance spirituelle. Bientôt disponible sur iOS et Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Langues Supportées"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratuit à Utiliser"
+            },
+            "offline": {
+                "value": "Hors Ligne",
+                "label": "Fonctionne Partout"
+            }
+        }
+    },
+    "footer": {
+        "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques. Gratuit, beau et conçu pour les musulmans modernes.",
+        "quickLinks": {
+            "title": "Liens Rapides",
+            "support": "Support",
+            "privacy": "Politique de Confidentialité",
+            "terms": "Conditions Générales"
+        },
+        "copyright": "© {year} WAQT. Fait avec ❤️ par"
+    },
+    "privacy": {
+        "title": "Politique de Confidentialité",
+        "backToHome": "Retour à l'Accueil",
+        "metadata": {
+            "title": "Politique de Confidentialité - WAQT",
+            "description": "Lisez la Politique de Confidentialité de l'application WAQT. Découvrez comment nous collectons, utilisons et protégeons vos informations personnelles et vos données de localisation."
+        }
+    },
+    "terms": {
+        "title": "Conditions Générales",
+        "backToHome": "Retour à l'Accueil",
+        "metadata": {
+            "title": "Conditions Générales - WAQT",
+            "description": "Lisez les Conditions Générales de l'application WAQT. Apprenez-en plus sur la propriété intellectuelle, les modifications de service, la sécurité des données et les responsabilités des utilisateurs."
+        }
+    },
+    "support": {
+        "title": "Support",
+        "backToHome": "Retour à l'Accueil",
+        "metadata": {
+            "title": "Support - WAQT",
+            "description": "Questions fréquemment posées et support pour l'application WAQT. Contactez-nous pour toute question."
+        },
+        "faq": {
+            "title": "Questions Fréquemment Posées",
+            "description": "Trouvez des réponses aux questions les plus courantes sur WAQT.",
+            "items": {
+                "0": {
+                    "question": "Pourquoi les horaires de prière diffèrent-ils de ceux de ma mosquée locale ?",
+                    "answer": "Les horaires dépendent de la méthode de calcul et des paramètres juridiques (Madhab). Vous pouvez les modifier dans les 'Paramètres' pour qu'ils correspondent à ceux de votre mosquée locale."
+                },
+                "1": {
+                    "question": "Comment activer ou désactiver les notifications de l'Adhan ?",
+                    "answer": "Allez dans la section 'Notifications'. Vous pouvez personnaliser les alertes pour chaque prière, en choisissant entre l'Adhan complet, un simple bip ou le mode silencieux."
+                },
+                "2": {
+                    "question": "Pourquoi l'application a-t-elle besoin de ma localisation ?",
+                    "answer": "Votre position précise est requise pour calculer les horaires exacts en fonction de la position du soleil et pour déterminer la direction correcte de la Qibla dans votre zone."
+                },
+                "3": {
+                    "question": "La boussole Qibla semble inexacte. Que dois-je faire ?",
+                    "answer": "Veuillez vous assurer que votre GPS est activé et qu'il n'y a pas d'interférences magnétiques à proximité. Calibrez la boussole en déplaçant votre téléphone en forme de '8'."
+                },
+                "4": {
+                    "question": "Puis-je ajuster la date hégirienne manuellement ?",
+                    "answer": "Oui. Le calendrier hégirien dépendant de l'observation de la lune, il peut y avoir un décalage de 1 à 2 jours. Vous pouvez ajuster la date manuellement dans le menu 'Paramètres'."
+                },
+                "5": {
+                    "question": "L'application fonctionne-t-elle hors ligne ?",
+                    "answer": "Oui. Une fois l'application ouverte et le calendrier mensuel téléchargé, vous pouvez consulter les horaires de prière sans connexion internet."
+                },
+                "6": {
+                    "question": "Comment changer la langue de l'application ?",
+                    "answer": "L'application détecte automatiquement la langue de votre système. Cependant, vous pouvez sélectionner manuellement votre langue préférée dans le menu 'Paramètres > Général'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Contactez-Nous",
+            "description": "N'hésitez pas à nous contacter pour toute question, suggestion ou commentaire. Nous serons ravis de vous aider."
+        }
+    },
+    "guides": {
+        "nav": "Guides",
+        "home": "Accueil",
+        "title": "Guides de la prière",
+        "description": "Des réponses claires aux questions que se posent les musulmans sur les horaires de prière, la Qibla et le Ramadan.",
+        "metaTitle": "Guides horaires de prière, Qibla et Ramadan | WAQT",
+        "metaDescription": "Pourquoi les horaires de prière varient, comment trouver la Qibla, prier aux hautes latitudes, et les horaires d'imsak, de suhoor et d'iftar expliqués.",
+        "readingTime": "{minutes} min de lecture",
+        "ctaTitle": "Des horaires de prière fiables, où que vous soyez",
+        "ctaDescription": "WAQT calcule chaque prière pour votre position avec 25 méthodes, joue l'adhan à l'heure et trouve la Qibla grâce à une boussole en direct."
     }
-  },
-  "guides": {
-    "nav": "Guides",
-    "home": "Accueil",
-    "title": "Guides de la prière",
-    "description": "Des réponses claires aux questions que se posent les musulmans sur les horaires de prière, la Qibla et le Ramadan.",
-    "metaTitle": "Guides horaires de prière, Qibla et Ramadan | WAQT",
-    "metaDescription": "Pourquoi les horaires de prière varient, comment trouver la Qibla, prier aux hautes latitudes, et les horaires d'imsak, de suhoor et d'iftar expliqués.",
-    "readingTime": "{minutes} min de lecture",
-    "ctaTitle": "Des horaires de prière fiables, où que vous soyez",
-    "ctaDescription": "WAQT calcule chaque prière pour votre position avec 25 méthodes, joue l'adhan à l'heure et trouve la Qibla grâce à une boussole en direct."
-  }
 }

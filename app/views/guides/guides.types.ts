@@ -1,11 +1,11 @@
-import type { Guide } from "@/lib/guides/guides.types";
-
-export interface GuidesHeaderProps {
-  title: string;
-  description?: string;
-  current?: string;
-}
+import type { Guide } from '@/lib/guides/guides.types'
 
 export interface GuideArticleProps {
-  guide: Guide;
+    guide: Guide
+}
+
+export interface GuidesHeaderProps {
+    current?: string
+    description?: string
+    title: string
 }

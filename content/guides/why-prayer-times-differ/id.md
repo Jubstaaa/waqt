@@ -13,14 +13,14 @@ Zuhur dan Maghrib relatif mudah disepakati: Zuhur masuk setelah matahari tergeli
 
 Untuk mengubah "terbitnya fajar shadiq" dan "hilangnya mega merah" menjadi angka, metode perhitungan memakai **sudut depresi matahari**, yaitu berapa derajat matahari berada di bawah ufuk. Subuh masuk ketika matahari mencapai sudut tertentu di bawah ufuk sebelum terbit; Isya masuk ketika matahari turun ke sudut tertentu setelah terbenam. Berdasarkan pengamatan dan ijtihad, tiap lembaga memakai sudut yang berbeda:
 
-| Metode | Sudut Subuh | Isya |
-|---|---|---|
-| Kemenag (Indonesia) | 20° | 18° |
-| Liga Muslim Dunia | 18° | 17° |
-| ISNA (Amerika Utara) | 15° | 15° |
-| Otoritas Survei Umum Mesir | 19,5° | 17,5° |
-| Umm al-Qura (Makkah) | 18,5° | 90 menit setelah Maghrib |
-| Diyanet (Turki) | 18° | 17° |
+| Metode                     | Sudut Subuh | Isya                     |
+| -------------------------- | ----------- | ------------------------ |
+| Kemenag (Indonesia)        | 20°         | 18°                      |
+| Liga Muslim Dunia          | 18°         | 17°                      |
+| ISNA (Amerika Utara)       | 15°         | 15°                      |
+| Otoritas Survei Umum Mesir | 19,5°       | 17,5°                    |
+| Umm al-Qura (Makkah)       | 18,5°       | 90 menit setelah Maghrib |
+| Diyanet (Turki)            | 18°         | 17°                      |
 
 Semakin besar sudutnya, semakin awal Subuh dan semakin lambat Isya. Di dekat khatulistiwa, seperti di Indonesia, matahari menempuh satu derajat depresi dalam sekitar empat menit. Artinya, selisih dua derajat antara Kemenag dan Liga Muslim Dunia menggeser Subuh sekitar 8 menit. Semakin jauh dari khatulistiwa, matahari turun dengan lintasan yang lebih miring, setiap derajat memakan waktu lebih lama, dan selisih yang sama bisa lebih dari setengah jam di musim panas.
 
@@ -43,7 +43,7 @@ Beberapa lembaga tidak menerbitkan waktu astronomis murni, tetapi menambahkan at
 - Ketinggian tempat, pembiasan cahaya di dekat ufuk dan pembulatan dapat sedikit menggeser waktu sebenarnya.
 - Memulai sholat sedikit setelah waktunya masuk lebih aman daripada sedikit sebelumnya.
 
-Kemenag menambahkan ihtiyat sekitar dua menit pada setiap waktu. Diyanet di Turki juga memakai penyesuaian serupa yang disebut *temkin*: waktu terbit dimajukan 7 menit, sedangkan Zuhur dimundurkan 5 menit, Ashar 4 menit dan Maghrib 7 menit. Aplikasi yang memakai sudut yang sama tetapi tanpa penyesuaian ini tetap akan berbeda beberapa menit dari jadwal resmi.
+Kemenag menambahkan ihtiyat sekitar dua menit pada setiap waktu. Diyanet di Turki juga memakai penyesuaian serupa yang disebut _temkin_: waktu terbit dimajukan 7 menit, sedangkan Zuhur dimundurkan 5 menit, Ashar 4 menit dan Maghrib 7 menit. Aplikasi yang memakai sudut yang sama tetapi tanpa penyesuaian ini tetap akan berbeda beberapa menit dari jadwal resmi.
 
 Satu hal lagi yang sering membingungkan di Indonesia: **imsak** pada jadwal imsakiyah Ramadan bukan awal waktu Subuh, melainkan tanda kehati-hatian sekitar 10 menit sebelum Subuh. Jadi jangan heran jika "imsak" di kalender dan "Subuh" di aplikasi berbeda sekitar 10 menit.
 

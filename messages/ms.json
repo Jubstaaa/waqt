@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Aplikasi Waktu Solat & Panduan Islam",
-    "description": "Urus waktu solat anda dengan Waqt. Masa solat yang tepat, arah Qibla, Tasbih digital, Al-Quran penuh, dan banyak lagi. Akan datang di iOS & Android.",
-    "keywords": [
-      "waktu solat",
-      "salah",
-      "namaz",
-      "qibla",
-      "aplikasi islam",
-      "aplikasi muslim",
-      "quran",
-      "adhan",
-      "tasbih",
-      "zikir",
-      "kalendar hijri"
-    ],
-    "openGraph": {
-      "title": "WAQT - Waktu Solat & Panduan Islam",
-      "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam.",
-      "type": "website",
-      "locale": "ms_MY"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Waktu Solat & Panduan Islam",
-      "description": "Urus waktu solat anda dengan Waqt. Akan datang di iOS & Android."
-    }
-  },
-  "hero": {
-    "badge": "Rakan Solat Terpercaya Anda",
-    "title": {
-      "part1": "Jangan",
-      "highlight": "Terlepas",
-      "part2": "Solat Lagi"
-    },
-    "description": "Masa solat yang tepat, arah Qibla, dan panduan Islam dalam satu aplikasi yang cantik dan percuma.",
-    "imageAlt": "Aplikasi Waktu Solat WAQT",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Bahasa"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Kaedah"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Percuma"
-      }
-    }
-  },
-  "features": {
-    "title": "Semua Yang Anda Perlukan",
-    "description": "Rakan Islam yang komprehensif direka untuk Muslim moden",
-    "items": {
-      "prayerTimes": {
-        "title": "Waktu Solat & Kalendar",
-        "description": "Dapatkan masa solat yang tepat dengan pemasa kiraan undur dan paparan kalendar yang komprehensif. Jejaki tarikh Gregorian dan Hijri dengan jadual solat bersepadu.",
-        "highlights": [
-          "Kiraan undur masa nyata",
-          "25 kaedah pengiraan",
-          "Paparan kalendar dwi",
-          "Masa berdasarkan lokasi"
-        ]
-      },
-      "qibla": {
-        "title": "Pencari Qibla & Lagi",
-        "description": "Cari arah ke Mekah dengan segera dengan kompas canggih kami. Akses masa solat, penjejak solat terlepas, dan semua ciri di satu tempat.",
-        "highlights": [
-          "Kompas masa nyata",
-          "Jarak ke Mekah",
-          "Papan pemuka masa solat",
-          "Penjejak solat terlepas"
-        ]
-      },
-      "quran": {
-        "title": "Al-Quran Lengkap",
-        "description": "Baca Al-Quran Suci dengan tipografi yang cantik, terjemahan, dan penanda ayat. Navigasi dengan mudah melalui Juz dan Surah.",
-        "highlights": [
-          "Teks Al-Quran penuh",
-          "Penanda ayat",
-          "Navigasi Juz",
-          "Reka bentuk yang cantik"
-        ]
-      },
-      "tracker": {
-        "title": "Penjejak Solat",
-        "description": "Jejaki solat terlepas (Qada) anda dengan antara muka intuitif. Jejaki solat Fajr, Dhuhr, Asr, Maghrib, Isha, dan Witr.",
-        "highlights": [
-          "Semua jenis solat",
-          "Peningkatan/pengurangan mudah",
-          "Penjejakan visual",
-          "Kekal konsisten"
-        ]
-      },
-      "share": {
-        "title": "Kongsi & Inspirasi",
-        "description": "Cipta cerita dan siaran Islam yang cantik dengan ayat-ayat Al-Quran. Kongsi iman anda dengan latar belakang dan reka bentuk yang boleh disesuaikan.",
-        "highlights": [
-          "Pencipta cerita",
-          "Ayat-ayat Al-Quran",
-          "Latar belakang yang cantik",
-          "Perkongsian mudah"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Dan Ada",
-    "titleHighlight": "Lebih Banyak",
-    "description": "Rakan Islam yang komprehensif penuh dengan ciri untuk menyokong perjalanan rohani anda",
-    "items": {
-      "quran": {
-        "title": "Al-Quran Lengkap",
-        "description": "Baca dengan terjemahan, penanda buku, dan pelbagai tema"
-      },
-      "calendar": {
-        "title": "Kalendar Hijri",
-        "description": "Jejaki tarikh Islam dan acara khas"
-      },
-      "mosques": {
-        "title": "Masjid Berdekatan",
-        "description": "Cari masjid dan tempat halal di sekitar anda"
-      },
-      "notifications": {
-        "title": "Pemberitahuan Pintar",
-        "description": "5 bunyi Adhan berbeza dengan amaran tersuai"
-      },
-      "tracker": {
-        "title": "Penjejak Solat",
-        "description": "Jejaki solat terlepas (Qada) dan kekal konsisten"
-      },
-      "ramadan": {
-        "title": "Mod Ramadan",
-        "description": "Ciri khas untuk bulan yang diberkati"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Muat turun di"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Dapatkan di"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Dapatkan di",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Bersedia untuk Memulakan Perjalanan Anda?",
-    "description": "Sertai beribu-ribu Muslim yang mempercayai WAQT untuk solat harian dan pertumbuhan rohani mereka. Akan datang di iOS dan Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Bahasa yang Disokong"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Percuma Digunakan"
-      },
-      "offline": {
-        "value": "Luar Talian",
-        "label": "Berfungsi Di Mana-mana"
-      }
-    }
-  },
-  "footer": {
-    "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam. Percuma, cantik, dan direka untuk Muslim moden.",
-    "quickLinks": {
-      "title": "Pautan Pantas",
-      "support": "Sokongan",
-      "privacy": "Dasar Privasi",
-      "terms": "Terma & Syarat"
-    },
-    "copyright": "© {year} WAQT. Dibuat dengan ❤️ oleh"
-  },
-  "privacy": {
-    "title": "Dasar Privasi",
-    "backToHome": "Kembali ke Laman Utama",
     "metadata": {
-      "title": "Dasar Privasi - WAQT",
-      "description": "Baca Dasar Privasi untuk aplikasi WAQT. Pelajari bagaimana kami mengumpul, menggunakan, dan melindungi maklumat peribadi dan data lokasi anda."
-    }
-  },
-  "terms": {
-    "title": "Terma & Syarat",
-    "backToHome": "Kembali ke Laman Utama",
-    "metadata": {
-      "title": "Terma & Syarat - WAQT",
-      "description": "Baca Terma & Syarat untuk aplikasi WAQT. Pelajari tentang harta intelek, pengubahsuaian perkhidmatan, keselamatan data, dan tanggungjawab pengguna."
-    }
-  },
-  "support": {
-    "title": "Sokongan",
-    "backToHome": "Kembali ke Laman Utama",
-    "metadata": {
-      "title": "Sokongan - WAQT",
-      "description": "Soalan yang sering ditanya dan sokongan untuk aplikasi WAQT. Hubungi kami untuk sebarang soalan."
-    },
-    "faq": {
-      "title": "Soalan Lazim",
-      "description": "Cari jawapan kepada soalan yang paling kerap ditanya tentang WAQT.",
-      "items": {
-        "0": {
-          "question": "Mengapa waktu solat berbeza dengan masjid tempatan saya?",
-          "answer": "Waktu solat bergantung pada kaedah pengiraan dan tetapan mazhab. Anda boleh mengubahnya di menu 'Tetapan' untuk menyamakannya dengan masjid tempatan anda."
+        "title": "WAQT - Aplikasi Waktu Solat & Panduan Islam",
+        "description": "Urus waktu solat anda dengan Waqt. Masa solat yang tepat, arah Qibla, Tasbih digital, Al-Quran penuh, dan banyak lagi. Akan datang di iOS & Android.",
+        "keywords": [
+            "waktu solat",
+            "salah",
+            "namaz",
+            "qibla",
+            "aplikasi islam",
+            "aplikasi muslim",
+            "quran",
+            "adhan",
+            "tasbih",
+            "zikir",
+            "kalendar hijri"
+        ],
+        "openGraph": {
+            "title": "WAQT - Waktu Solat & Panduan Islam",
+            "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam.",
+            "type": "website",
+            "locale": "ms_MY"
         },
-        "1": {
-          "question": "Bagaimana cara mengaktifkan atau mematikan notifikasi Azan?",
-          "answer": "Pergi ke bahagian 'Notifikasi'. Anda boleh menyesuaikan amaran untuk setiap waktu solat, memilih antara Azan penuh, bunyi ringkas, atau mod senyap."
-        },
-        "2": {
-          "question": "Mengapa aplikasi memerlukan lokasi saya?",
-          "answer": "Lokasi tepat anda diperlukan untuk mengira waktu solat yang jitu berdasarkan kedudukan matahari dan untuk menentukan arah Kiblat yang betul bagi kawasan anda."
-        },
-        "3": {
-          "question": "Kompas Kiblat nampak tidak tepat. Apa yang perlu saya buat?",
-          "answer": "Sila pastikan GPS anda dihidupkan dan tiada gangguan magnetik berhampiran peranti. Kalibrasi kompas dengan menggerakkan telefon anda dalam bentuk angka '8'."
-        },
-        "4": {
-          "question": "Bolehkah saya melaraskan tarikh Hijrah secara manual?",
-          "answer": "Ya. Memandangkan kalendar Hijrah bergantung pada pencerapan anak bulan, mungkin terdapat perbezaan 1-2 hari. Anda boleh melaraskan tarikh secara manual dalam menu 'Tetapan'."
-        },
-        "5": {
-          "question": "Adakah aplikasi ini berfungsi di luar talian (offline)?",
-          "answer": "Ya. Setelah anda membuka aplikasi dan jadual bulanan dimuat turun, anda boleh melihat waktu solat tanpa sambungan internet."
-        },
-        "6": {
-          "question": "Bagaimana saya boleh menukar bahasa aplikasi?",
-          "answer": "Aplikasi mengesan bahasa sistem anda secara automatik. Walau bagaimanapun, anda boleh memilih bahasa pilihan anda secara manual dari menu 'Tetapan > Umum'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Waktu Solat & Panduan Islam",
+            "description": "Urus waktu solat anda dengan Waqt. Akan datang di iOS & Android."
         }
-      }
     },
-    "contact": {
-      "title": "Hubungi Kami",
-      "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda."
+    "hero": {
+        "badge": "Rakan Solat Terpercaya Anda",
+        "title": {
+            "part1": "Jangan",
+            "highlight": "Terlepas",
+            "part2": "Solat Lagi"
+        },
+        "description": "Masa solat yang tepat, arah Qibla, dan panduan Islam dalam satu aplikasi yang cantik dan percuma.",
+        "imageAlt": "Aplikasi Waktu Solat WAQT",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Bahasa"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Kaedah"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Percuma"
+            }
+        }
+    },
+    "features": {
+        "title": "Semua Yang Anda Perlukan",
+        "description": "Rakan Islam yang komprehensif direka untuk Muslim moden",
+        "items": {
+            "prayerTimes": {
+                "title": "Waktu Solat & Kalendar",
+                "description": "Dapatkan masa solat yang tepat dengan pemasa kiraan undur dan paparan kalendar yang komprehensif. Jejaki tarikh Gregorian dan Hijri dengan jadual solat bersepadu.",
+                "highlights": [
+                    "Kiraan undur masa nyata",
+                    "25 kaedah pengiraan",
+                    "Paparan kalendar dwi",
+                    "Masa berdasarkan lokasi"
+                ]
+            },
+            "qibla": {
+                "title": "Pencari Qibla & Lagi",
+                "description": "Cari arah ke Mekah dengan segera dengan kompas canggih kami. Akses masa solat, penjejak solat terlepas, dan semua ciri di satu tempat.",
+                "highlights": [
+                    "Kompas masa nyata",
+                    "Jarak ke Mekah",
+                    "Papan pemuka masa solat",
+                    "Penjejak solat terlepas"
+                ]
+            },
+            "quran": {
+                "title": "Al-Quran Lengkap",
+                "description": "Baca Al-Quran Suci dengan tipografi yang cantik, terjemahan, dan penanda ayat. Navigasi dengan mudah melalui Juz dan Surah.",
+                "highlights": [
+                    "Teks Al-Quran penuh",
+                    "Penanda ayat",
+                    "Navigasi Juz",
+                    "Reka bentuk yang cantik"
+                ]
+            },
+            "tracker": {
+                "title": "Penjejak Solat",
+                "description": "Jejaki solat terlepas (Qada) anda dengan antara muka intuitif. Jejaki solat Fajr, Dhuhr, Asr, Maghrib, Isha, dan Witr.",
+                "highlights": [
+                    "Semua jenis solat",
+                    "Peningkatan/pengurangan mudah",
+                    "Penjejakan visual",
+                    "Kekal konsisten"
+                ]
+            },
+            "share": {
+                "title": "Kongsi & Inspirasi",
+                "description": "Cipta cerita dan siaran Islam yang cantik dengan ayat-ayat Al-Quran. Kongsi iman anda dengan latar belakang dan reka bentuk yang boleh disesuaikan.",
+                "highlights": [
+                    "Pencipta cerita",
+                    "Ayat-ayat Al-Quran",
+                    "Latar belakang yang cantik",
+                    "Perkongsian mudah"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Dan Ada",
+        "titleHighlight": "Lebih Banyak",
+        "description": "Rakan Islam yang komprehensif penuh dengan ciri untuk menyokong perjalanan rohani anda",
+        "items": {
+            "quran": {
+                "title": "Al-Quran Lengkap",
+                "description": "Baca dengan terjemahan, penanda buku, dan pelbagai tema"
+            },
+            "calendar": {
+                "title": "Kalendar Hijri",
+                "description": "Jejaki tarikh Islam dan acara khas"
+            },
+            "mosques": {
+                "title": "Masjid Berdekatan",
+                "description": "Cari masjid dan tempat halal di sekitar anda"
+            },
+            "notifications": {
+                "title": "Pemberitahuan Pintar",
+                "description": "5 bunyi Adhan berbeza dengan amaran tersuai"
+            },
+            "tracker": {
+                "title": "Penjejak Solat",
+                "description": "Jejaki solat terlepas (Qada) dan kekal konsisten"
+            },
+            "ramadan": {
+                "title": "Mod Ramadan",
+                "description": "Ciri khas untuk bulan yang diberkati"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Muat turun di"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Dapatkan di"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Dapatkan di",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Bersedia untuk Memulakan Perjalanan Anda?",
+        "description": "Sertai beribu-ribu Muslim yang mempercayai WAQT untuk solat harian dan pertumbuhan rohani mereka. Akan datang di iOS dan Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Bahasa yang Disokong"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Percuma Digunakan"
+            },
+            "offline": {
+                "value": "Luar Talian",
+                "label": "Berfungsi Di Mana-mana"
+            }
+        }
+    },
+    "footer": {
+        "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam. Percuma, cantik, dan direka untuk Muslim moden.",
+        "quickLinks": {
+            "title": "Pautan Pantas",
+            "support": "Sokongan",
+            "privacy": "Dasar Privasi",
+            "terms": "Terma & Syarat"
+        },
+        "copyright": "© {year} WAQT. Dibuat dengan ❤️ oleh"
+    },
+    "privacy": {
+        "title": "Dasar Privasi",
+        "backToHome": "Kembali ke Laman Utama",
+        "metadata": {
+            "title": "Dasar Privasi - WAQT",
+            "description": "Baca Dasar Privasi untuk aplikasi WAQT. Pelajari bagaimana kami mengumpul, menggunakan, dan melindungi maklumat peribadi dan data lokasi anda."
+        }
+    },
+    "terms": {
+        "title": "Terma & Syarat",
+        "backToHome": "Kembali ke Laman Utama",
+        "metadata": {
+            "title": "Terma & Syarat - WAQT",
+            "description": "Baca Terma & Syarat untuk aplikasi WAQT. Pelajari tentang harta intelek, pengubahsuaian perkhidmatan, keselamatan data, dan tanggungjawab pengguna."
+        }
+    },
+    "support": {
+        "title": "Sokongan",
+        "backToHome": "Kembali ke Laman Utama",
+        "metadata": {
+            "title": "Sokongan - WAQT",
+            "description": "Soalan yang sering ditanya dan sokongan untuk aplikasi WAQT. Hubungi kami untuk sebarang soalan."
+        },
+        "faq": {
+            "title": "Soalan Lazim",
+            "description": "Cari jawapan kepada soalan yang paling kerap ditanya tentang WAQT.",
+            "items": {
+                "0": {
+                    "question": "Mengapa waktu solat berbeza dengan masjid tempatan saya?",
+                    "answer": "Waktu solat bergantung pada kaedah pengiraan dan tetapan mazhab. Anda boleh mengubahnya di menu 'Tetapan' untuk menyamakannya dengan masjid tempatan anda."
+                },
+                "1": {
+                    "question": "Bagaimana cara mengaktifkan atau mematikan notifikasi Azan?",
+                    "answer": "Pergi ke bahagian 'Notifikasi'. Anda boleh menyesuaikan amaran untuk setiap waktu solat, memilih antara Azan penuh, bunyi ringkas, atau mod senyap."
+                },
+                "2": {
+                    "question": "Mengapa aplikasi memerlukan lokasi saya?",
+                    "answer": "Lokasi tepat anda diperlukan untuk mengira waktu solat yang jitu berdasarkan kedudukan matahari dan untuk menentukan arah Kiblat yang betul bagi kawasan anda."
+                },
+                "3": {
+                    "question": "Kompas Kiblat nampak tidak tepat. Apa yang perlu saya buat?",
+                    "answer": "Sila pastikan GPS anda dihidupkan dan tiada gangguan magnetik berhampiran peranti. Kalibrasi kompas dengan menggerakkan telefon anda dalam bentuk angka '8'."
+                },
+                "4": {
+                    "question": "Bolehkah saya melaraskan tarikh Hijrah secara manual?",
+                    "answer": "Ya. Memandangkan kalendar Hijrah bergantung pada pencerapan anak bulan, mungkin terdapat perbezaan 1-2 hari. Anda boleh melaraskan tarikh secara manual dalam menu 'Tetapan'."
+                },
+                "5": {
+                    "question": "Adakah aplikasi ini berfungsi di luar talian (offline)?",
+                    "answer": "Ya. Setelah anda membuka aplikasi dan jadual bulanan dimuat turun, anda boleh melihat waktu solat tanpa sambungan internet."
+                },
+                "6": {
+                    "question": "Bagaimana saya boleh menukar bahasa aplikasi?",
+                    "answer": "Aplikasi mengesan bahasa sistem anda secara automatik. Walau bagaimanapun, anda boleh memilih bahasa pilihan anda secara manual dari menu 'Tetapan > Umum'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Hubungi Kami",
+            "description": "Jangan teragak-agak untuk menghubungi kami untuk sebarang soalan, cadangan, atau maklum balas. Kami gembira membantu anda."
+        }
+    },
+    "guides": {
+        "nav": "Panduan",
+        "home": "Laman utama",
+        "title": "Panduan solat",
+        "description": "Jawapan jelas kepada soalan umat Islam tentang waktu solat, arah kiblat dan Ramadan.",
+        "metaTitle": "Panduan Waktu Solat, Arah Kiblat dan Ramadan | WAQT",
+        "metaDescription": "Mengapa waktu solat berbeza, cara mencari arah kiblat, solat di latitud tinggi, serta waktu imsak, sahur dan berbuka puasa dijelaskan.",
+        "readingTime": "{minutes} minit bacaan",
+        "ctaTitle": "Waktu solat yang boleh anda percayai, di mana jua anda berada",
+        "ctaDescription": "WAQT mengira setiap waktu solat untuk lokasi anda dengan 25 kaedah, memainkan azan tepat pada waktunya dan mencari kiblat dengan kompas langsung."
     }
-  },
-  "guides": {
-    "nav": "Panduan",
-    "home": "Laman utama",
-    "title": "Panduan solat",
-    "description": "Jawapan jelas kepada soalan umat Islam tentang waktu solat, arah kiblat dan Ramadan.",
-    "metaTitle": "Panduan Waktu Solat, Arah Kiblat dan Ramadan | WAQT",
-    "metaDescription": "Mengapa waktu solat berbeza, cara mencari arah kiblat, solat di latitud tinggi, serta waktu imsak, sahur dan berbuka puasa dijelaskan.",
-    "readingTime": "{minutes} minit bacaan",
-    "ctaTitle": "Waktu solat yang boleh anda percayai, di mana jua anda berada",
-    "ctaDescription": "WAQT mengira setiap waktu solat untuk lokasi anda dengan 25 kaedah, memainkan azan tepat pada waktunya dan mencari kiblat dengan kompas langsung."
-  }
 }

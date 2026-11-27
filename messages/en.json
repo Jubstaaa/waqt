@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Prayer Times & Islamic Guidance App",
-    "description": "Master your prayer times with Waqt. Precise prayer times, Qibla direction, digital Tasbih, full Quran, and more. Available on iOS, Android & Huawei AppGallery.",
-    "keywords": [
-      "prayer times",
-      "salah",
-      "namaz",
-      "qibla",
-      "islamic app",
-      "muslim app",
-      "quran",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "hijri calendar"
-    ],
-    "openGraph": {
-      "title": "WAQT - Prayer Times & Islamic Guidance",
-      "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance.",
-      "type": "website",
-      "locale": "en_US"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Prayer Times & Islamic Guidance",
-      "description": "Master your prayer times with Waqt. Available on iOS, Android & Huawei AppGallery."
-    }
-  },
-  "hero": {
-    "badge": "Your Trusted Prayer Companion",
-    "title": {
-      "part1": "Never Miss a",
-      "highlight": "Prayer",
-      "part2": "Again"
-    },
-    "description": "Accurate prayer times, Qibla direction, and Islamic guidance all in one beautiful, free app.",
-    "imageAlt": "WAQT Prayer Times App",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Languages"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Methods"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Free"
-      }
-    }
-  },
-  "features": {
-    "title": "Everything You Need",
-    "description": "A comprehensive Islamic companion designed for modern Muslims",
-    "items": {
-      "prayerTimes": {
-        "title": "Prayer Times & Calendar",
-        "description": "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
-        "highlights": [
-          "Real-time countdown",
-          "25 calculation methods",
-          "Dual calendar view",
-          "Location-based times"
-        ]
-      },
-      "qibla": {
-        "title": "Qibla Finder & More",
-        "description": "Find the direction to Mecca instantly with our advanced compass. Access prayer times, missed prayers tracker, and all features in one place.",
-        "highlights": [
-          "Real-time compass",
-          "Distance to Mecca",
-          "Prayer times dashboard",
-          "Missed prayers tracker"
-        ]
-      },
-      "quran": {
-        "title": "Complete Quran",
-        "description": "Read the Holy Quran with beautiful typography, translations, and verse markers. Navigate easily through Juz and Surahs.",
-        "highlights": [
-          "Full Quran text",
-          "Verse markers",
-          "Juz navigation",
-          "Beautiful design"
-        ]
-      },
-      "tracker": {
-        "title": "Prayer Tracker",
-        "description": "Track your missed prayers (Qada) with an intuitive interface. Keep track of Fajr, Dhuhr, Asr, Maghrib, Isha, and Witr prayers.",
-        "highlights": [
-          "All prayer types",
-          "Easy increment/decrement",
-          "Visual tracking",
-          "Stay consistent"
-        ]
-      },
-      "share": {
-        "title": "Share & Inspire",
-        "description": "Create beautiful Islamic stories and posts with Quranic verses. Share your faith with customizable backgrounds and designs.",
-        "highlights": [
-          "Story creator",
-          "Quranic verses",
-          "Beautiful backgrounds",
-          "Easy sharing"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "And There's",
-    "titleHighlight": "More",
-    "description": "A comprehensive Islamic companion packed with features to support your spiritual journey",
-    "items": {
-      "quran": {
-        "title": "Complete Quran",
-        "description": "Read with translation, bookmark, and multiple themes"
-      },
-      "calendar": {
-        "title": "Hijri Calendar",
-        "description": "Track Islamic dates and special events"
-      },
-      "mosques": {
-        "title": "Nearby Mosques",
-        "description": "Find mosques and halal places around you"
-      },
-      "notifications": {
-        "title": "Smart Notifications",
-        "description": "5 different Adhan sounds with custom alerts"
-      },
-      "tracker": {
-        "title": "Prayer Tracker",
-        "description": "Track missed prayers (Qada) and stay consistent"
-      },
-      "ramadan": {
-        "title": "Ramadan Mode",
-        "description": "Special features for the blessed month"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Download on the"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Get it on"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Get it on",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Ready to Start Your Journey?",
-    "description": "Join thousands of Muslims who trust WAQT for their daily prayers and spiritual growth. Available on iOS, Android and Huawei AppGallery.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Languages Supported"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Free to Use"
-      },
-      "offline": {
-        "value": "Offline",
-        "label": "Works Anywhere"
-      }
-    }
-  },
-  "footer": {
-    "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance. Free, beautiful, and designed for modern Muslims.",
-    "quickLinks": {
-      "title": "Quick Links",
-      "support": "Support",
-      "privacy": "Privacy Policy",
-      "terms": "Terms & Conditions"
-    },
-    "copyright": "© {year} WAQT. Made with ❤️ by"
-  },
-  "privacy": {
-    "title": "Privacy Policy",
-    "backToHome": "Back to Home",
     "metadata": {
-      "title": "Privacy Policy - WAQT",
-      "description": "Read the Privacy Policy for WAQT app. Learn how we collect, use, and protect your personal information and location data."
-    }
-  },
-  "terms": {
-    "title": "Terms & Conditions",
-    "backToHome": "Back to Home",
-    "metadata": {
-      "title": "Terms & Conditions - WAQT",
-      "description": "Read the Terms & Conditions for WAQT app. Learn about intellectual property, service modifications, data security, and user responsibilities."
-    }
-  },
-  "support": {
-    "title": "Support",
-    "backToHome": "Back to Home",
-    "metadata": {
-      "title": "Support - WAQT",
-      "description": "Frequently asked questions and support for WAQT app. Contact us for any questions."
-    },
-    "faq": {
-      "title": "Frequently Asked Questions",
-      "description": "Find answers to the most commonly asked questions about WAQT.",
-      "items": {
-        "0": {
-          "question": "Is WAQT app free?",
-          "answer": "Yes, WAQT is completely free. You can download and use the app without any cost. All core features are free to use."
+        "title": "WAQT - Prayer Times & Islamic Guidance App",
+        "description": "Master your prayer times with Waqt. Precise prayer times, Qibla direction, digital Tasbih, full Quran, and more. Available on iOS, Android & Huawei AppGallery.",
+        "keywords": [
+            "prayer times",
+            "salah",
+            "namaz",
+            "qibla",
+            "islamic app",
+            "muslim app",
+            "quran",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "hijri calendar"
+        ],
+        "openGraph": {
+            "title": "WAQT - Prayer Times & Islamic Guidance",
+            "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance.",
+            "type": "website",
+            "locale": "en_US"
         },
-        "1": {
-          "question": "Which platforms is it available on?",
-          "answer": "WAQT is currently available on iOS and Android platforms. We will add support for more platforms soon."
-        },
-        "2": {
-          "question": "How are prayer times calculated?",
-          "answer": "WAQT calculates prayer times using 25 different calculation methods. These methods are optimized for different Islamic schools of thought and geographical regions. You can select the method that best suits you within the app."
-        },
-        "3": {
-          "question": "How can I find the Qibla direction?",
-          "answer": "You can easily find the Qibla direction using WAQT's advanced compass feature. The app uses GPS and magnetic compass to show the direction to Mecca."
-        },
-        "4": {
-          "question": "Does it work offline?",
-          "answer": "Yes, most features of WAQT work offline. Prayer times, Qibla direction, Quran reading, and other core features can be used without an internet connection."
-        },
-        "5": {
-          "question": "Which languages does it support?",
-          "answer": "WAQT currently supports 28 different languages. You can select your preferred language from the app settings."
-        },
-        "6": {
-          "question": "How can I change the app language?",
-          "answer": "The app automatically detects your system language. However, you can manually select your preferred language from the 'Settings > General' menu."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Prayer Times & Islamic Guidance",
+            "description": "Master your prayer times with Waqt. Available on iOS, Android & Huawei AppGallery."
         }
-      }
     },
-    "contact": {
-      "title": "Contact Us",
-      "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you."
+    "hero": {
+        "badge": "Your Trusted Prayer Companion",
+        "title": {
+            "part1": "Never Miss a",
+            "highlight": "Prayer",
+            "part2": "Again"
+        },
+        "description": "Accurate prayer times, Qibla direction, and Islamic guidance all in one beautiful, free app.",
+        "imageAlt": "WAQT Prayer Times App",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Languages"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Methods"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Free"
+            }
+        }
+    },
+    "features": {
+        "title": "Everything You Need",
+        "description": "A comprehensive Islamic companion designed for modern Muslims",
+        "items": {
+            "prayerTimes": {
+                "title": "Prayer Times & Calendar",
+                "description": "Get precise prayer times with countdown timers and a comprehensive calendar view. Track both Gregorian and Hijri dates with integrated prayer schedules.",
+                "highlights": [
+                    "Real-time countdown",
+                    "25 calculation methods",
+                    "Dual calendar view",
+                    "Location-based times"
+                ]
+            },
+            "qibla": {
+                "title": "Qibla Finder & More",
+                "description": "Find the direction to Mecca instantly with our advanced compass. Access prayer times, missed prayers tracker, and all features in one place.",
+                "highlights": [
+                    "Real-time compass",
+                    "Distance to Mecca",
+                    "Prayer times dashboard",
+                    "Missed prayers tracker"
+                ]
+            },
+            "quran": {
+                "title": "Complete Quran",
+                "description": "Read the Holy Quran with beautiful typography, translations, and verse markers. Navigate easily through Juz and Surahs.",
+                "highlights": [
+                    "Full Quran text",
+                    "Verse markers",
+                    "Juz navigation",
+                    "Beautiful design"
+                ]
+            },
+            "tracker": {
+                "title": "Prayer Tracker",
+                "description": "Track your missed prayers (Qada) with an intuitive interface. Keep track of Fajr, Dhuhr, Asr, Maghrib, Isha, and Witr prayers.",
+                "highlights": [
+                    "All prayer types",
+                    "Easy increment/decrement",
+                    "Visual tracking",
+                    "Stay consistent"
+                ]
+            },
+            "share": {
+                "title": "Share & Inspire",
+                "description": "Create beautiful Islamic stories and posts with Quranic verses. Share your faith with customizable backgrounds and designs.",
+                "highlights": [
+                    "Story creator",
+                    "Quranic verses",
+                    "Beautiful backgrounds",
+                    "Easy sharing"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "And There's",
+        "titleHighlight": "More",
+        "description": "A comprehensive Islamic companion packed with features to support your spiritual journey",
+        "items": {
+            "quran": {
+                "title": "Complete Quran",
+                "description": "Read with translation, bookmark, and multiple themes"
+            },
+            "calendar": {
+                "title": "Hijri Calendar",
+                "description": "Track Islamic dates and special events"
+            },
+            "mosques": {
+                "title": "Nearby Mosques",
+                "description": "Find mosques and halal places around you"
+            },
+            "notifications": {
+                "title": "Smart Notifications",
+                "description": "5 different Adhan sounds with custom alerts"
+            },
+            "tracker": {
+                "title": "Prayer Tracker",
+                "description": "Track missed prayers (Qada) and stay consistent"
+            },
+            "ramadan": {
+                "title": "Ramadan Mode",
+                "description": "Special features for the blessed month"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Download on the"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Get it on"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Get it on",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Ready to Start Your Journey?",
+        "description": "Join thousands of Muslims who trust WAQT for their daily prayers and spiritual growth. Available on iOS, Android and Huawei AppGallery.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Languages Supported"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Free to Use"
+            },
+            "offline": {
+                "value": "Offline",
+                "label": "Works Anywhere"
+            }
+        }
+    },
+    "footer": {
+        "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance. Free, beautiful, and designed for modern Muslims.",
+        "quickLinks": {
+            "title": "Quick Links",
+            "support": "Support",
+            "privacy": "Privacy Policy",
+            "terms": "Terms & Conditions"
+        },
+        "copyright": "© {year} WAQT. Made with ❤️ by"
+    },
+    "privacy": {
+        "title": "Privacy Policy",
+        "backToHome": "Back to Home",
+        "metadata": {
+            "title": "Privacy Policy - WAQT",
+            "description": "Read the Privacy Policy for WAQT app. Learn how we collect, use, and protect your personal information and location data."
+        }
+    },
+    "terms": {
+        "title": "Terms & Conditions",
+        "backToHome": "Back to Home",
+        "metadata": {
+            "title": "Terms & Conditions - WAQT",
+            "description": "Read the Terms & Conditions for WAQT app. Learn about intellectual property, service modifications, data security, and user responsibilities."
+        }
+    },
+    "support": {
+        "title": "Support",
+        "backToHome": "Back to Home",
+        "metadata": {
+            "title": "Support - WAQT",
+            "description": "Frequently asked questions and support for WAQT app. Contact us for any questions."
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "description": "Find answers to the most commonly asked questions about WAQT.",
+            "items": {
+                "0": {
+                    "question": "Is WAQT app free?",
+                    "answer": "Yes, WAQT is completely free. You can download and use the app without any cost. All core features are free to use."
+                },
+                "1": {
+                    "question": "Which platforms is it available on?",
+                    "answer": "WAQT is currently available on iOS and Android platforms. We will add support for more platforms soon."
+                },
+                "2": {
+                    "question": "How are prayer times calculated?",
+                    "answer": "WAQT calculates prayer times using 25 different calculation methods. These methods are optimized for different Islamic schools of thought and geographical regions. You can select the method that best suits you within the app."
+                },
+                "3": {
+                    "question": "How can I find the Qibla direction?",
+                    "answer": "You can easily find the Qibla direction using WAQT's advanced compass feature. The app uses GPS and magnetic compass to show the direction to Mecca."
+                },
+                "4": {
+                    "question": "Does it work offline?",
+                    "answer": "Yes, most features of WAQT work offline. Prayer times, Qibla direction, Quran reading, and other core features can be used without an internet connection."
+                },
+                "5": {
+                    "question": "Which languages does it support?",
+                    "answer": "WAQT currently supports 28 different languages. You can select your preferred language from the app settings."
+                },
+                "6": {
+                    "question": "How can I change the app language?",
+                    "answer": "The app automatically detects your system language. However, you can manually select your preferred language from the 'Settings > General' menu."
+                }
+            }
+        },
+        "contact": {
+            "title": "Contact Us",
+            "description": "Don't hesitate to contact us for any questions, suggestions, or feedback. We're happy to help you."
+        }
+    },
+    "guides": {
+        "nav": "Guides",
+        "home": "Home",
+        "title": "Prayer guides",
+        "description": "Clear answers to the questions Muslims ask about prayer times, the Qibla and Ramadan.",
+        "metaTitle": "Prayer Times, Qibla and Ramadan Guides | WAQT",
+        "metaDescription": "Why prayer times differ, how to find the Qibla, praying at high latitudes and imsak, suhoor and iftar times explained.",
+        "readingTime": "{minutes} min read",
+        "ctaTitle": "Prayer times you can trust, wherever you are",
+        "ctaDescription": "WAQT calculates every prayer for your location with 25 methods, plays the adhan on time and finds the Qibla with a live compass."
     }
-  },
-  "guides": {
-    "nav": "Guides",
-    "home": "Home",
-    "title": "Prayer guides",
-    "description": "Clear answers to the questions Muslims ask about prayer times, the Qibla and Ramadan.",
-    "metaTitle": "Prayer Times, Qibla and Ramadan Guides | WAQT",
-    "metaDescription": "Why prayer times differ, how to find the Qibla, praying at high latitudes and imsak, suhoor and iftar times explained.",
-    "readingTime": "{minutes} min read",
-    "ctaTitle": "Prayer times you can trust, wherever you are",
-    "ctaDescription": "WAQT calculates every prayer for your location with 25 methods, plays the adhan on time and finds the Qibla with a live compass."
-  }
 }

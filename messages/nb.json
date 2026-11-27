@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Bønnetider og islamsk veiledning",
-    "description": "Mestre bønnetidene dine med Waqt. Nøyaktige bønnetider, Qibla-retning, digital Tasbih, fullstendig Koran og mer. Tilgjengelig på iOS, Android og Huawei AppGallery.",
-    "keywords": [
-      "bønnetider",
-      "salah",
-      "namaz",
-      "qibla",
-      "islamsk app",
-      "muslimsk app",
-      "koranen",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "hijri-kalender"
-    ],
-    "openGraph": {
-      "title": "WAQT - Bønnetider og islamsk veiledning",
-      "description": "Din pålitelige følgesvenn for nøyaktige bønnetider, Qibla-retning og islamsk veiledning.",
-      "type": "website",
-      "locale": "nb_NO"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Bønnetider og islamsk veiledning",
-      "description": "Mestre bønnetidene dine med Waqt. Tilgjengelig på iOS, Android og Huawei AppGallery."
-    }
-  },
-  "hero": {
-    "badge": "Din pålitelige bønnefølgesvenn",
-    "title": {
-      "part1": "Gå aldri glipp av en",
-      "highlight": "bønn",
-      "part2": "igjen"
-    },
-    "description": "Nøyaktige bønnetider, Qibla-retning og islamsk veiledning, alt i én vakker, gratis app.",
-    "imageAlt": "WAQT Bønnetider App",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Språk"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Metoder"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratis"
-      }
-    }
-  },
-  "features": {
-    "title": "Alt du trenger",
-    "description": "En omfattende islamsk følgesvenn designet for moderne muslimer",
-    "items": {
-      "prayerTimes": {
-        "title": "Bønnetider og kalender",
-        "description": "Få presise bønnetider med nedtelling og en omfattende kalendervisning. Spor både gregorianske og Hijri-datoer med integrerte bønneplaner.",
-        "highlights": [
-          "Sanntidsnedtelling",
-          "25 beregningsmetoder",
-          "Dobbel kalendervisning",
-          "Stedsbaserte tider"
-        ]
-      },
-      "qibla": {
-        "title": "Qibla-finner og mer",
-        "description": "Finn retningen til Mekka umiddelbart med vårt avanserte kompass. Få tilgang til bønnetider, sporing av tapte bønner og alle funksjoner på ett sted.",
-        "highlights": [
-          "Sanntidskompass",
-          "Avstand til Mekka",
-          "Bønnetider oversikt",
-          "Sporing av tapte bønner"
-        ]
-      },
-      "quran": {
-        "title": "Fullstendig Koran",
-        "description": "Les den hellige Koranen med vakker typografi, oversettelser og versmarkører. Naviger enkelt gjennom Juz og Surahs.",
-        "highlights": [
-          "Fullstendig Koran-tekst",
-          "Versmarkører",
-          "Juz-navigering",
-          "Vakkert design"
-        ]
-      },
-      "tracker": {
-        "title": "Bønnesporing",
-        "description": "Spor tapte bønner (Qada) med et intuitivt grensesnitt. Hold oversikt over Fajr, Dhuhr, Asr, Maghrib, Isha og Witr bønner.",
-        "highlights": [
-          "Alle bønnetype",
-          "Enkel økning/redusering",
-          "Visuell sporing",
-          "Hold deg konsekvent"
-        ]
-      },
-      "share": {
-        "title": "Del og inspirer",
-        "description": "Lag vakre islamske historier og innlegg med koranvers. Del din tro med tilpassbare bakgrunner og design.",
-        "highlights": [
-          "Historieskaper",
-          "Koranvers",
-          "Vakre bakgrunner",
-          "Enkel deling"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Og det er",
-    "titleHighlight": "mer",
-    "description": "En omfattende islamsk følgesvenn fullpakket med funksjoner for å støtte din åndelige reise",
-    "items": {
-      "quran": {
-        "title": "Fullstendig Koran",
-        "description": "Les med oversettelse, bokmerke og flere temaer"
-      },
-      "calendar": {
-        "title": "Hijri-kalender",
-        "description": "Spor islamske datoer og spesielle hendelser"
-      },
-      "mosques": {
-        "title": "Nærliggende moskeer",
-        "description": "Finn moskeer og halal-steder rundt deg"
-      },
-      "notifications": {
-        "title": "Smarte varsler",
-        "description": "5 forskjellige Adhan-lyder med tilpassede varsler"
-      },
-      "tracker": {
-        "title": "Bønnesporing",
-        "description": "Spor tapte bønner (Qada) og hold deg konsekvent"
-      },
-      "ramadan": {
-        "title": "Ramadan-modus",
-        "description": "Spesielle funksjoner for den velsignede måneden"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Last ned på"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Få den på"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Få den på",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Klar til å starte reisen din?",
-    "description": "Bli med tusenvis av muslimer som stoler på WAQT for sine daglige bønner og åndelige vekst. Tilgjengelig på iOS, Android og Huawei AppGallery.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Språk støttet"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Gratis å bruke"
-      },
-      "offline": {
-        "value": "Offline",
-        "label": "Fungerer overalt"
-      }
-    }
-  },
-  "footer": {
-    "description": "Din pålitelige følgesvenn for nøyaktige bønnetider, Qibla-retning og islamsk veiledning. Gratis, vakker og designet for moderne muslimer.",
-    "quickLinks": {
-      "title": "Hurtigkoblinger",
-      "support": "Støtte",
-      "privacy": "Personvernerklæring",
-      "terms": "Vilkår og betingelser"
-    },
-    "copyright": "© {year} WAQT. Laget med ❤️ av"
-  },
-  "privacy": {
-    "title": "Personvernerklæring",
-    "backToHome": "Tilbake til hjem",
     "metadata": {
-      "title": "Personvernerklæring - WAQT",
-      "description": "Les personvernerklæringen for WAQT-appen. Lær hvordan vi samler inn, bruker og beskytter din personlige informasjon og posisjonsdata."
-    }
-  },
-  "terms": {
-    "title": "Vilkår og betingelser",
-    "backToHome": "Tilbake til hjem",
-    "metadata": {
-      "title": "Vilkår og betingelser - WAQT",
-      "description": "Les vilkårene og betingelsene for WAQT-appen. Lær om immaterielle rettigheter, tjenestemodifikasjoner, datasikkerhet og brukeransvar."
-    }
-  },
-  "support": {
-    "title": "Støtte",
-    "backToHome": "Tilbake til hjem",
-    "metadata": {
-      "title": "Støtte - WAQT",
-      "description": "Ofte stilte spørsmål og støtte for WAQT-appen. Kontakt oss for eventuelle spørsmål."
-    },
-    "faq": {
-      "title": "Ofte stilte spørsmål",
-      "description": "Finn svar på de vanligste spørsmålene om WAQT.",
-      "items": {
-        "0": {
-          "question": "Er WAQT-appen gratis?",
-          "answer": "Ja, WAQT er helt gratis. Du kan laste ned og bruke appen uten kostnad. Alle kjernefunksjoner er gratis å bruke."
+        "title": "WAQT - Bønnetider og islamsk veiledning",
+        "description": "Mestre bønnetidene dine med Waqt. Nøyaktige bønnetider, Qibla-retning, digital Tasbih, fullstendig Koran og mer. Tilgjengelig på iOS, Android og Huawei AppGallery.",
+        "keywords": [
+            "bønnetider",
+            "salah",
+            "namaz",
+            "qibla",
+            "islamsk app",
+            "muslimsk app",
+            "koranen",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "hijri-kalender"
+        ],
+        "openGraph": {
+            "title": "WAQT - Bønnetider og islamsk veiledning",
+            "description": "Din pålitelige følgesvenn for nøyaktige bønnetider, Qibla-retning og islamsk veiledning.",
+            "type": "website",
+            "locale": "nb_NO"
         },
-        "1": {
-          "question": "Hvilke plattformer er den tilgjengelig på?",
-          "answer": "WAQT er for tiden tilgjengelig på iOS- og Android-plattformer. Vi vil legge til støtte for flere plattformer snart."
-        },
-        "2": {
-          "question": "Hvordan beregnes bønnetider?",
-          "answer": "WAQT beregner bønnetider ved hjelp av 25 forskjellige beregningsmetoder. Disse metodene er optimalisert for forskjellige islamske tankeskoler og geografiske regioner. Du kan velge metoden som passer deg best i appen."
-        },
-        "3": {
-          "question": "Hvordan kan jeg finne Qibla-retningen?",
-          "answer": "Du kan enkelt finne Qibla-retningen ved hjelp av WAQTs avanserte kompassfunksjon. Appen bruker GPS og magnetisk kompass for å vise retningen til Mekka."
-        },
-        "4": {
-          "question": "Fungerer den offline?",
-          "answer": "Ja, de fleste funksjonene i WAQT fungerer offline. Bønnetider, Qibla-retning, Koran-lesing og andre kjernefunksjoner kan brukes uten internettforbindelse."
-        },
-        "5": {
-          "question": "Hvilke språk støtter den?",
-          "answer": "WAQT støtter for tiden 28 forskjellige språk. Du kan velge foretrukket språk i appinnstillingene."
-        },
-        "6": {
-          "question": "Hvordan kan jeg endre appspråket?",
-          "answer": "Appen oppdager systemets språk automatisk. Du kan imidlertid velge foretrukket språk manuelt fra menyen 'Innstillinger > Generelt'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Bønnetider og islamsk veiledning",
+            "description": "Mestre bønnetidene dine med Waqt. Tilgjengelig på iOS, Android og Huawei AppGallery."
         }
-      }
     },
-    "contact": {
-      "title": "Kontakt oss",
-      "description": "Ikke nøl med å kontakte oss for spørsmål, forslag eller tilbakemeldinger. Vi hjelper deg gjerne."
+    "hero": {
+        "badge": "Din pålitelige bønnefølgesvenn",
+        "title": {
+            "part1": "Gå aldri glipp av en",
+            "highlight": "bønn",
+            "part2": "igjen"
+        },
+        "description": "Nøyaktige bønnetider, Qibla-retning og islamsk veiledning, alt i én vakker, gratis app.",
+        "imageAlt": "WAQT Bønnetider App",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Språk"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Metoder"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis"
+            }
+        }
+    },
+    "features": {
+        "title": "Alt du trenger",
+        "description": "En omfattende islamsk følgesvenn designet for moderne muslimer",
+        "items": {
+            "prayerTimes": {
+                "title": "Bønnetider og kalender",
+                "description": "Få presise bønnetider med nedtelling og en omfattende kalendervisning. Spor både gregorianske og Hijri-datoer med integrerte bønneplaner.",
+                "highlights": [
+                    "Sanntidsnedtelling",
+                    "25 beregningsmetoder",
+                    "Dobbel kalendervisning",
+                    "Stedsbaserte tider"
+                ]
+            },
+            "qibla": {
+                "title": "Qibla-finner og mer",
+                "description": "Finn retningen til Mekka umiddelbart med vårt avanserte kompass. Få tilgang til bønnetider, sporing av tapte bønner og alle funksjoner på ett sted.",
+                "highlights": [
+                    "Sanntidskompass",
+                    "Avstand til Mekka",
+                    "Bønnetider oversikt",
+                    "Sporing av tapte bønner"
+                ]
+            },
+            "quran": {
+                "title": "Fullstendig Koran",
+                "description": "Les den hellige Koranen med vakker typografi, oversettelser og versmarkører. Naviger enkelt gjennom Juz og Surahs.",
+                "highlights": [
+                    "Fullstendig Koran-tekst",
+                    "Versmarkører",
+                    "Juz-navigering",
+                    "Vakkert design"
+                ]
+            },
+            "tracker": {
+                "title": "Bønnesporing",
+                "description": "Spor tapte bønner (Qada) med et intuitivt grensesnitt. Hold oversikt over Fajr, Dhuhr, Asr, Maghrib, Isha og Witr bønner.",
+                "highlights": [
+                    "Alle bønnetype",
+                    "Enkel økning/redusering",
+                    "Visuell sporing",
+                    "Hold deg konsekvent"
+                ]
+            },
+            "share": {
+                "title": "Del og inspirer",
+                "description": "Lag vakre islamske historier og innlegg med koranvers. Del din tro med tilpassbare bakgrunner og design.",
+                "highlights": [
+                    "Historieskaper",
+                    "Koranvers",
+                    "Vakre bakgrunner",
+                    "Enkel deling"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Og det er",
+        "titleHighlight": "mer",
+        "description": "En omfattende islamsk følgesvenn fullpakket med funksjoner for å støtte din åndelige reise",
+        "items": {
+            "quran": {
+                "title": "Fullstendig Koran",
+                "description": "Les med oversettelse, bokmerke og flere temaer"
+            },
+            "calendar": {
+                "title": "Hijri-kalender",
+                "description": "Spor islamske datoer og spesielle hendelser"
+            },
+            "mosques": {
+                "title": "Nærliggende moskeer",
+                "description": "Finn moskeer og halal-steder rundt deg"
+            },
+            "notifications": {
+                "title": "Smarte varsler",
+                "description": "5 forskjellige Adhan-lyder med tilpassede varsler"
+            },
+            "tracker": {
+                "title": "Bønnesporing",
+                "description": "Spor tapte bønner (Qada) og hold deg konsekvent"
+            },
+            "ramadan": {
+                "title": "Ramadan-modus",
+                "description": "Spesielle funksjoner for den velsignede måneden"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Last ned på"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Få den på"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Få den på",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Klar til å starte reisen din?",
+        "description": "Bli med tusenvis av muslimer som stoler på WAQT for sine daglige bønner og åndelige vekst. Tilgjengelig på iOS, Android og Huawei AppGallery.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Språk støttet"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Gratis å bruke"
+            },
+            "offline": {
+                "value": "Offline",
+                "label": "Fungerer overalt"
+            }
+        }
+    },
+    "footer": {
+        "description": "Din pålitelige følgesvenn for nøyaktige bønnetider, Qibla-retning og islamsk veiledning. Gratis, vakker og designet for moderne muslimer.",
+        "quickLinks": {
+            "title": "Hurtigkoblinger",
+            "support": "Støtte",
+            "privacy": "Personvernerklæring",
+            "terms": "Vilkår og betingelser"
+        },
+        "copyright": "© {year} WAQT. Laget med ❤️ av"
+    },
+    "privacy": {
+        "title": "Personvernerklæring",
+        "backToHome": "Tilbake til hjem",
+        "metadata": {
+            "title": "Personvernerklæring - WAQT",
+            "description": "Les personvernerklæringen for WAQT-appen. Lær hvordan vi samler inn, bruker og beskytter din personlige informasjon og posisjonsdata."
+        }
+    },
+    "terms": {
+        "title": "Vilkår og betingelser",
+        "backToHome": "Tilbake til hjem",
+        "metadata": {
+            "title": "Vilkår og betingelser - WAQT",
+            "description": "Les vilkårene og betingelsene for WAQT-appen. Lær om immaterielle rettigheter, tjenestemodifikasjoner, datasikkerhet og brukeransvar."
+        }
+    },
+    "support": {
+        "title": "Støtte",
+        "backToHome": "Tilbake til hjem",
+        "metadata": {
+            "title": "Støtte - WAQT",
+            "description": "Ofte stilte spørsmål og støtte for WAQT-appen. Kontakt oss for eventuelle spørsmål."
+        },
+        "faq": {
+            "title": "Ofte stilte spørsmål",
+            "description": "Finn svar på de vanligste spørsmålene om WAQT.",
+            "items": {
+                "0": {
+                    "question": "Er WAQT-appen gratis?",
+                    "answer": "Ja, WAQT er helt gratis. Du kan laste ned og bruke appen uten kostnad. Alle kjernefunksjoner er gratis å bruke."
+                },
+                "1": {
+                    "question": "Hvilke plattformer er den tilgjengelig på?",
+                    "answer": "WAQT er for tiden tilgjengelig på iOS- og Android-plattformer. Vi vil legge til støtte for flere plattformer snart."
+                },
+                "2": {
+                    "question": "Hvordan beregnes bønnetider?",
+                    "answer": "WAQT beregner bønnetider ved hjelp av 25 forskjellige beregningsmetoder. Disse metodene er optimalisert for forskjellige islamske tankeskoler og geografiske regioner. Du kan velge metoden som passer deg best i appen."
+                },
+                "3": {
+                    "question": "Hvordan kan jeg finne Qibla-retningen?",
+                    "answer": "Du kan enkelt finne Qibla-retningen ved hjelp av WAQTs avanserte kompassfunksjon. Appen bruker GPS og magnetisk kompass for å vise retningen til Mekka."
+                },
+                "4": {
+                    "question": "Fungerer den offline?",
+                    "answer": "Ja, de fleste funksjonene i WAQT fungerer offline. Bønnetider, Qibla-retning, Koran-lesing og andre kjernefunksjoner kan brukes uten internettforbindelse."
+                },
+                "5": {
+                    "question": "Hvilke språk støtter den?",
+                    "answer": "WAQT støtter for tiden 28 forskjellige språk. Du kan velge foretrukket språk i appinnstillingene."
+                },
+                "6": {
+                    "question": "Hvordan kan jeg endre appspråket?",
+                    "answer": "Appen oppdager systemets språk automatisk. Du kan imidlertid velge foretrukket språk manuelt fra menyen 'Innstillinger > Generelt'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Kontakt oss",
+            "description": "Ikke nøl med å kontakte oss for spørsmål, forslag eller tilbakemeldinger. Vi hjelper deg gjerne."
+        }
+    },
+    "guides": {
+        "nav": "Guider",
+        "home": "Hjem",
+        "title": "Bønneguider",
+        "description": "Klare svar på spørsmålene muslimer stiller om bønnetider, qibla og ramadan.",
+        "metaTitle": "Guider om bønnetider, qibla og ramadan | WAQT",
+        "metaDescription": "Hvorfor bønnetidene varierer, hvordan du finner qibla, bønn på høye breddegrader og imsak, suhur og iftar forklart.",
+        "readingTime": "{minutes} min lesing",
+        "ctaTitle": "Bønnetider du kan stole på, uansett hvor du er",
+        "ctaDescription": "WAQT beregner hver bønn for din posisjon med 25 metoder, spiller adhan i tide og finner qibla med et live-kompass."
     }
-  },
-  "guides": {
-    "nav": "Guider",
-    "home": "Hjem",
-    "title": "Bønneguider",
-    "description": "Klare svar på spørsmålene muslimer stiller om bønnetider, qibla og ramadan.",
-    "metaTitle": "Guider om bønnetider, qibla og ramadan | WAQT",
-    "metaDescription": "Hvorfor bønnetidene varierer, hvordan du finner qibla, bønn på høye breddegrader og imsak, suhur og iftar forklart.",
-    "readingTime": "{minutes} min lesing",
-    "ctaTitle": "Bønnetider du kan stole på, uansett hvor du er",
-    "ctaDescription": "WAQT beregner hver bønn for din posisjon med 25 metoder, spiller adhan i tide og finner qibla med et live-kompass."
-  }
 }

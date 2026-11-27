@@ -20,7 +20,7 @@ Karena kini hampir tidak ada yang mengamati ufuk setiap pagi, waktu Subuh dihitu
 
 ## Arti "Imsak" berbeda di tiap negara
 
-*Imsak* secara bahasa berarti "menahan diri". Istilahnya dipakai di banyak negara, tetapi tidak selalu menunjuk menit yang sama.
+_Imsak_ secara bahasa berarti "menahan diri". Istilahnya dipakai di banyak negara, tetapi tidak selalu menunjuk menit yang sama.
 
 ### Indonesia, Malaysia dan Singapura
 
@@ -32,12 +32,12 @@ Dalam kalender Diyanet, **"imsak" adalah awal waktu Subuh itu sendiri.** Artinya
 
 ### Kenapa perbedaan ini penting?
 
-Bagi yang berpindah antara dua kebiasaan ini, misalnya mahasiswa Indonesia yang berpuasa di Istanbul, istilah "imsak" bisa menyesatkan sekitar 10 menit. Selalu periksa apakah imsak di jadwal Anda *sama dengan* Subuh atau *sebelum* Subuh.
+Bagi yang berpindah antara dua kebiasaan ini, misalnya mahasiswa Indonesia yang berpuasa di Istanbul, istilah "imsak" bisa menyesatkan sekitar 10 menit. Selalu periksa apakah imsak di jadwal Anda _sama dengan_ Subuh atau _sebelum_ Subuh.
 
-| Kebiasaan | Arti "Imsak" | Kapan puasa benar-benar dimulai |
-|---|---|---|
-| Kemenag (Indonesia), Malaysia, Singapura | Sekitar 10 menit sebelum Subuh | Saat Subuh |
-| Diyanet (Turki) | Awal waktu Subuh | Saat imsak |
+| Kebiasaan                                | Arti "Imsak"                   | Kapan puasa benar-benar dimulai |
+| ---------------------------------------- | ------------------------------ | ------------------------------- |
+| Kemenag (Indonesia), Malaysia, Singapura | Sekitar 10 menit sebelum Subuh | Saat Subuh                      |
+| Diyanet (Turki)                          | Awal waktu Subuh               | Saat imsak                      |
 
 ## Sahur: dianjurkan, dan lebih baik diakhirkan
 
@@ -68,7 +68,7 @@ Perhitungan biasanya mengasumsikan ufuk datar setinggi permukaan laut. Di lantai
 
 ### Ihtiyat (waktu pengaman)
 
-Banyak otoritas menambahkan beberapa menit pengaman pada waktu terbenam hasil hitungan, agar tidak ada yang berbuka terlalu cepat di bagian mana pun kota itu. Kemenag menerapkan *ihtiyat* sekitar dua menit, sedangkan Diyanet menyebutnya *temkin*. Kalender tanpa ihtiyat akan menampilkan waktu berbuka lebih awal.
+Banyak otoritas menambahkan beberapa menit pengaman pada waktu terbenam hasil hitungan, agar tidak ada yang berbuka terlalu cepat di bagian mana pun kota itu. Kemenag menerapkan _ihtiyat_ sekitar dua menit, sedangkan Diyanet menyebutnya _temkin_. Kalender tanpa ihtiyat akan menampilkan waktu berbuka lebih awal.
 
 ### Batas kota dan pembulatan
 

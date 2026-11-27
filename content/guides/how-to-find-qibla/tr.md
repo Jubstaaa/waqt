@@ -13,12 +13,12 @@ Bu yüzden kıble düz haritada bazen "yanlış" görünür. Klasik bir dünya h
 
 Bazı şehirler için yaklaşık kıble açıları (coğrafi kuzeyden saat yönünde):
 
-| Şehir | Kıble açısı | Kabaca yön |
-|---|---|---|
-| New York | 58° | Kuzeydoğu |
-| Londra | 119° | Güneydoğu |
-| İstanbul | 152° | Güney-güneydoğu |
-| Cakarta | 295° | Batı-kuzeybatı |
+| Şehir    | Kıble açısı | Kabaca yön      |
+| -------- | ----------- | --------------- |
+| New York | 58°         | Kuzeydoğu       |
+| Londra   | 119°        | Güneydoğu       |
+| İstanbul | 152°        | Güney-güneydoğu |
+| Cakarta  | 295°        | Batı-kuzeybatı  |
 
 İyi bir kıble uygulaması bu hesabı sizin yerinize yapar. Sizin doğru yapmanız gereken diğer yarısıdır: telefonunuzun gerçekte hangi yöne baktığını bilmek.
 
