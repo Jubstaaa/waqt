@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Programu ya Nyakati za Swala na Mwongozo wa Kiislamu",
-    "description": "Simamia nyakati za swala zako na Waqt. Nyakati sahihi za swala, mwelekeo wa Qibla, Tasbih ya dijiti, Quran kamili na zaidi. Hivi karibuni kwenye iOS & Android.",
-    "keywords": [
-      "nyakati za swala",
-      "salah",
-      "namaz",
-      "qibla",
-      "programu ya kiislamu",
-      "programu ya waislamu",
-      "quran",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "kalenda ya hijri"
-    ],
-    "openGraph": {
-      "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
-      "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu.",
-      "type": "website",
-      "locale": "sw_KE"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
-      "description": "Simamia nyakati za swala zako na Waqt. Hivi karibuni kwenye iOS & Android."
-    }
-  },
-  "hero": {
-    "badge": "Mshirika Wako wa Kuaminika wa Swala",
-    "title": {
-      "part1": "Kamwe",
-      "highlight": "Usikose",
-      "part2": "Swala"
-    },
-    "description": "Nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu katika programu moja nzuri na ya bure.",
-    "imageAlt": "Programu ya WAQT ya Nyakati za Swala",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Lugha"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Mbinu"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Bure"
-      }
-    }
-  },
-  "features": {
-    "title": "Kila Unachohitaji",
-    "description": "Mshirika kamili wa kiislamu ulioundwa kwa Waislamu wa kisasa",
-    "items": {
-      "prayerTimes": {
-        "title": "Nyakati za Swala na Kalenda",
-        "description": "Pata nyakati sahihi za swala na vihesabu vya muda uliobaki na muonekano kamili wa kalenda. Fuatilia tarehe za Gregorian na Hijri na ratiba za swala zilizounganishwa.",
-        "highlights": [
-          "Kuhesabu muda uliobaki kwa wakati halisi",
-          "Mbinu 25 za kuhesabu",
-          "Muonekano wa kalenda mbili",
-          "Nyakati kulingana na eneo"
-        ]
-      },
-      "qibla": {
-        "title": "Kipataji cha Qibla na Zaidi",
-        "description": "Pata mara moja mwelekeo wa Makka na dira yetu ya hali ya juu. Pata nyakati za swala, kifuatiliaji cha swala zilizokosekana, na vipengele vyote katika sehemu moja.",
-        "highlights": [
-          "Dira ya wakati halisi",
-          "Umbali hadi Makka",
-          "Dashibodi ya nyakati za swala",
-          "Kifuatiliaji cha swala zilizokosekana"
-        ]
-      },
-      "quran": {
-        "title": "Quran Kamili",
-        "description": "Soma Quran Takatifu na uandishi mzuri, tafsiri, na alama za aya. Tembea kwa urahisi kupitia Juz na Sura.",
-        "highlights": [
-          "Nakala kamili ya Quran",
-          "Alama za aya",
-          "Utembeaji wa Juz",
-          "Muundo mzuri"
-        ]
-      },
-      "tracker": {
-        "title": "Kifuatiliaji cha Swala",
-        "description": "Fuatilia swala zako zilizokosekana (Qada) na kiolesura cha kueleweka. Fuatilia swala za Fajr, Dhuhr, Asr, Maghrib, Isha, na Witr.",
-        "highlights": [
-          "Aina zote za swala",
-          "Kuongeza/kupunguza kwa urahisi",
-          "Ufuatiliaji wa kuona",
-          "Endelea kuwa thabiti"
-        ]
-      },
-      "share": {
-        "title": "Shiriki na Hamasa",
-        "description": "Unda hadithi na machapisho mazuri ya kiislamu na aya za Quran. Shiriki imani yako na mandharinyuma na miundo inayoweza kubadilishwa.",
-        "highlights": [
-          "Muumba wa hadithi",
-          "Aya za Quran",
-          "Mandharinyuma mazuri",
-          "Kushirikisha kwa urahisi"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Na Kuna",
-    "titleHighlight": "Zaidi",
-    "description": "Mshirika kamili wa kiislamu uliojaa vipengele vya kuunga mkono safari yako ya kiroho",
-    "items": {
-      "quran": {
-        "title": "Quran Kamili",
-        "description": "Soma na tafsiri, alama ya kurasa, na mada nyingi"
-      },
-      "calendar": {
-        "title": "Kalenda ya Hijri",
-        "description": "Fuatilia tarehe za kiislamu na matukio maalum"
-      },
-      "mosques": {
-        "title": "Msikiti wa Karibu",
-        "description": "Tafuta misikiti na maeneo halal karibu nawe"
-      },
-      "notifications": {
-        "title": "Arifa za Akili",
-        "description": "Sauti 5 tofauti za Adhan na tahadhari za desturi"
-      },
-      "tracker": {
-        "title": "Kifuatiliaji cha Swala",
-        "description": "Fuatilia swala zilizokosekana (Qada) na endelea kuwa thabiti"
-      },
-      "ramadan": {
-        "title": "Hali ya Ramadhan",
-        "description": "Vipengele maalum kwa mwezi uliobarikiwa"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Pakua kwenye"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Pata kwenye"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Pata kwenye",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Tayari Kuanza Safari Yako?",
-    "description": "Jiunge na maelfu ya Waislamu ambao wanamwamini WAQT kwa swala zao za kila siku na ukuaji wa kiroho. Hivi karibuni kwenye iOS na Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Lugha Zinazosaidiwa"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Bure Kutumia"
-      },
-      "offline": {
-        "value": "Nje ya Mtandao",
-        "label": "Inafanya Kazi Popote"
-      }
-    }
-  },
-  "footer": {
-    "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu. Bure, nzuri, na iliyoundwa kwa Waislamu wa kisasa.",
-    "quickLinks": {
-      "title": "Viungo vya Haraka",
-      "support": "Msaada",
-      "privacy": "Sera ya Faragha",
-      "terms": "Masharti na Hali"
-    },
-    "copyright": "© {year} WAQT. Imeundwa na ❤️ na"
-  },
-  "privacy": {
-    "title": "Sera ya Faragha",
-    "backToHome": "Rudi Nyumbani",
     "metadata": {
-      "title": "Sera ya Faragha - WAQT",
-      "description": "Soma Sera ya Faragha ya programu ya WAQT. Jifunze jinsi tunavyokusanya, kutumia, na kulinda taarifa zako za kibinafsi na data ya eneo."
-    }
-  },
-  "terms": {
-    "title": "Masharti na Hali",
-    "backToHome": "Rudi Nyumbani",
-    "metadata": {
-      "title": "Masharti na Hali - WAQT",
-      "description": "Soma Masharti na Hali ya programu ya WAQT. Jifunze kuhusu milki ya akili, mabadiliko ya huduma, usalama wa data, na wajibu wa mtumiaji."
-    }
-  },
-  "support": {
-    "title": "Msaada",
-    "backToHome": "Rudi Nyumbani",
-    "metadata": {
-      "title": "Msaada - WAQT",
-      "description": "Maswali yanayoulizwa mara kwa mara na msaada kwa programu ya WAQT. Wasiliana nasi kwa maswali yoyote."
-    },
-    "faq": {
-      "title": "Maswali Yanayoulizwa Mara kwa Mara",
-      "description": "Pata majibu kwa maswali yanayoulizwa mara kwa mara kuhusu WAQT.",
-      "items": {
-        "0": {
-          "question": "Kwa nini nyakati za swala ni tofauti na msikiti wa eneo langu?",
-          "answer": "Nyakati za swala zinategemea mbinu ya hesabu na mipangilio ya kifiqhi (Madhehebu). Unaweza kubadilisha haya kwenye menyu ya 'Mipangilio' ili kulingana na utaratibu wa msikiti wako."
+        "title": "WAQT - Programu ya Nyakati za Swala na Mwongozo wa Kiislamu",
+        "description": "Simamia nyakati za swala zako na Waqt. Nyakati sahihi za swala, mwelekeo wa Qibla, Tasbih ya dijiti, Quran kamili na zaidi. Hivi karibuni kwenye iOS & Android.",
+        "keywords": [
+            "nyakati za swala",
+            "salah",
+            "namaz",
+            "qibla",
+            "programu ya kiislamu",
+            "programu ya waislamu",
+            "quran",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "kalenda ya hijri"
+        ],
+        "openGraph": {
+            "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
+            "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu.",
+            "type": "website",
+            "locale": "sw_KE"
         },
-        "1": {
-          "question": "Je, ninawashaje au kuzima arifa za Adhana?",
-          "answer": "Nenda kwenye sehemu ya 'Arifa'. Unaweza kubadilisha tahadhari kwa kila swala, ukichagua kati ya Adhana kamili, mlio rahisi, au hali ya kimya."
-        },
-        "2": {
-          "question": "Kwa nini programu inahitaji eneo (location) langu?",
-          "answer": "Eneo lako sahihi linahitajika ili kuhesabu nyakati sahihi za swala kulingana na nafasi ya jua na kubaini uelekeo sahihi wa Kibla kwa eneo lako."
-        },
-        "3": {
-          "question": "Dira ya Kibla inaonekana kutokuwa sahihi. Nifanye nini?",
-          "answer": "Tafadhali hakikisha GPS imewashwa na hakuna mwingiliano wa sumaku karibu na kifaa chako. Rekebisha dira kwa kuzungusha simu yako kwa umbo la nambari '8'."
-        },
-        "4": {
-          "question": "Je, ninaweza kurekebisha tarehe ya Hijri mwenyewe?",
-          "answer": "Ndiyo. Kwa kuwa kalenda ya Hijri inategemea kuandama kwa mwezi, kunaweza kuwa na tofauti ya siku 1-2. Unaweza kurekebisha tarehe hiyo mwenyewe kwenye menyu ya 'Mipangilio'."
-        },
-        "5": {
-          "question": "Je, programu inafanya kazi bila mtandao?",
-          "answer": "Ndiyo. Ukishafungua programu na ratiba ya mwezi ikipakuliwa, unaweza kuona nyakati za swala bila kuunganishwa kwenye intaneti."
-        },
-        "6": {
-          "question": "Je, ninaweza kubadilisha lugha ya programu?",
-          "answer": "Programu hutambua lugha ya mfumo wako kiotomatiki. Hata hivyo, unaweza kuchagua lugha unayopendelea mwenyewe kwenye menyu ya 'Mipangilio > Jumla'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
+            "description": "Simamia nyakati za swala zako na Waqt. Hivi karibuni kwenye iOS & Android."
         }
-      }
     },
-    "contact": {
-      "title": "Wasiliana Nasi",
-      "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia."
+    "hero": {
+        "badge": "Mshirika Wako wa Kuaminika wa Swala",
+        "title": {
+            "part1": "Kamwe",
+            "highlight": "Usikose",
+            "part2": "Swala"
+        },
+        "description": "Nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu katika programu moja nzuri na ya bure.",
+        "imageAlt": "Programu ya WAQT ya Nyakati za Swala",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Lugha"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Mbinu"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Bure"
+            }
+        }
+    },
+    "features": {
+        "title": "Kila Unachohitaji",
+        "description": "Mshirika kamili wa kiislamu ulioundwa kwa Waislamu wa kisasa",
+        "items": {
+            "prayerTimes": {
+                "title": "Nyakati za Swala na Kalenda",
+                "description": "Pata nyakati sahihi za swala na vihesabu vya muda uliobaki na muonekano kamili wa kalenda. Fuatilia tarehe za Gregorian na Hijri na ratiba za swala zilizounganishwa.",
+                "highlights": [
+                    "Kuhesabu muda uliobaki kwa wakati halisi",
+                    "Mbinu 25 za kuhesabu",
+                    "Muonekano wa kalenda mbili",
+                    "Nyakati kulingana na eneo"
+                ]
+            },
+            "qibla": {
+                "title": "Kipataji cha Qibla na Zaidi",
+                "description": "Pata mara moja mwelekeo wa Makka na dira yetu ya hali ya juu. Pata nyakati za swala, kifuatiliaji cha swala zilizokosekana, na vipengele vyote katika sehemu moja.",
+                "highlights": [
+                    "Dira ya wakati halisi",
+                    "Umbali hadi Makka",
+                    "Dashibodi ya nyakati za swala",
+                    "Kifuatiliaji cha swala zilizokosekana"
+                ]
+            },
+            "quran": {
+                "title": "Quran Kamili",
+                "description": "Soma Quran Takatifu na uandishi mzuri, tafsiri, na alama za aya. Tembea kwa urahisi kupitia Juz na Sura.",
+                "highlights": [
+                    "Nakala kamili ya Quran",
+                    "Alama za aya",
+                    "Utembeaji wa Juz",
+                    "Muundo mzuri"
+                ]
+            },
+            "tracker": {
+                "title": "Kifuatiliaji cha Swala",
+                "description": "Fuatilia swala zako zilizokosekana (Qada) na kiolesura cha kueleweka. Fuatilia swala za Fajr, Dhuhr, Asr, Maghrib, Isha, na Witr.",
+                "highlights": [
+                    "Aina zote za swala",
+                    "Kuongeza/kupunguza kwa urahisi",
+                    "Ufuatiliaji wa kuona",
+                    "Endelea kuwa thabiti"
+                ]
+            },
+            "share": {
+                "title": "Shiriki na Hamasa",
+                "description": "Unda hadithi na machapisho mazuri ya kiislamu na aya za Quran. Shiriki imani yako na mandharinyuma na miundo inayoweza kubadilishwa.",
+                "highlights": [
+                    "Muumba wa hadithi",
+                    "Aya za Quran",
+                    "Mandharinyuma mazuri",
+                    "Kushirikisha kwa urahisi"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Na Kuna",
+        "titleHighlight": "Zaidi",
+        "description": "Mshirika kamili wa kiislamu uliojaa vipengele vya kuunga mkono safari yako ya kiroho",
+        "items": {
+            "quran": {
+                "title": "Quran Kamili",
+                "description": "Soma na tafsiri, alama ya kurasa, na mada nyingi"
+            },
+            "calendar": {
+                "title": "Kalenda ya Hijri",
+                "description": "Fuatilia tarehe za kiislamu na matukio maalum"
+            },
+            "mosques": {
+                "title": "Msikiti wa Karibu",
+                "description": "Tafuta misikiti na maeneo halal karibu nawe"
+            },
+            "notifications": {
+                "title": "Arifa za Akili",
+                "description": "Sauti 5 tofauti za Adhan na tahadhari za desturi"
+            },
+            "tracker": {
+                "title": "Kifuatiliaji cha Swala",
+                "description": "Fuatilia swala zilizokosekana (Qada) na endelea kuwa thabiti"
+            },
+            "ramadan": {
+                "title": "Hali ya Ramadhan",
+                "description": "Vipengele maalum kwa mwezi uliobarikiwa"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Pakua kwenye"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Pata kwenye"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Pata kwenye",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Tayari Kuanza Safari Yako?",
+        "description": "Jiunge na maelfu ya Waislamu ambao wanamwamini WAQT kwa swala zao za kila siku na ukuaji wa kiroho. Hivi karibuni kwenye iOS na Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Lugha Zinazosaidiwa"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Bure Kutumia"
+            },
+            "offline": {
+                "value": "Nje ya Mtandao",
+                "label": "Inafanya Kazi Popote"
+            }
+        }
+    },
+    "footer": {
+        "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu. Bure, nzuri, na iliyoundwa kwa Waislamu wa kisasa.",
+        "quickLinks": {
+            "title": "Viungo vya Haraka",
+            "support": "Msaada",
+            "privacy": "Sera ya Faragha",
+            "terms": "Masharti na Hali"
+        },
+        "copyright": "© {year} WAQT. Imeundwa na ❤️ na"
+    },
+    "privacy": {
+        "title": "Sera ya Faragha",
+        "backToHome": "Rudi Nyumbani",
+        "metadata": {
+            "title": "Sera ya Faragha - WAQT",
+            "description": "Soma Sera ya Faragha ya programu ya WAQT. Jifunze jinsi tunavyokusanya, kutumia, na kulinda taarifa zako za kibinafsi na data ya eneo."
+        }
+    },
+    "terms": {
+        "title": "Masharti na Hali",
+        "backToHome": "Rudi Nyumbani",
+        "metadata": {
+            "title": "Masharti na Hali - WAQT",
+            "description": "Soma Masharti na Hali ya programu ya WAQT. Jifunze kuhusu milki ya akili, mabadiliko ya huduma, usalama wa data, na wajibu wa mtumiaji."
+        }
+    },
+    "support": {
+        "title": "Msaada",
+        "backToHome": "Rudi Nyumbani",
+        "metadata": {
+            "title": "Msaada - WAQT",
+            "description": "Maswali yanayoulizwa mara kwa mara na msaada kwa programu ya WAQT. Wasiliana nasi kwa maswali yoyote."
+        },
+        "faq": {
+            "title": "Maswali Yanayoulizwa Mara kwa Mara",
+            "description": "Pata majibu kwa maswali yanayoulizwa mara kwa mara kuhusu WAQT.",
+            "items": {
+                "0": {
+                    "question": "Kwa nini nyakati za swala ni tofauti na msikiti wa eneo langu?",
+                    "answer": "Nyakati za swala zinategemea mbinu ya hesabu na mipangilio ya kifiqhi (Madhehebu). Unaweza kubadilisha haya kwenye menyu ya 'Mipangilio' ili kulingana na utaratibu wa msikiti wako."
+                },
+                "1": {
+                    "question": "Je, ninawashaje au kuzima arifa za Adhana?",
+                    "answer": "Nenda kwenye sehemu ya 'Arifa'. Unaweza kubadilisha tahadhari kwa kila swala, ukichagua kati ya Adhana kamili, mlio rahisi, au hali ya kimya."
+                },
+                "2": {
+                    "question": "Kwa nini programu inahitaji eneo (location) langu?",
+                    "answer": "Eneo lako sahihi linahitajika ili kuhesabu nyakati sahihi za swala kulingana na nafasi ya jua na kubaini uelekeo sahihi wa Kibla kwa eneo lako."
+                },
+                "3": {
+                    "question": "Dira ya Kibla inaonekana kutokuwa sahihi. Nifanye nini?",
+                    "answer": "Tafadhali hakikisha GPS imewashwa na hakuna mwingiliano wa sumaku karibu na kifaa chako. Rekebisha dira kwa kuzungusha simu yako kwa umbo la nambari '8'."
+                },
+                "4": {
+                    "question": "Je, ninaweza kurekebisha tarehe ya Hijri mwenyewe?",
+                    "answer": "Ndiyo. Kwa kuwa kalenda ya Hijri inategemea kuandama kwa mwezi, kunaweza kuwa na tofauti ya siku 1-2. Unaweza kurekebisha tarehe hiyo mwenyewe kwenye menyu ya 'Mipangilio'."
+                },
+                "5": {
+                    "question": "Je, programu inafanya kazi bila mtandao?",
+                    "answer": "Ndiyo. Ukishafungua programu na ratiba ya mwezi ikipakuliwa, unaweza kuona nyakati za swala bila kuunganishwa kwenye intaneti."
+                },
+                "6": {
+                    "question": "Je, ninaweza kubadilisha lugha ya programu?",
+                    "answer": "Programu hutambua lugha ya mfumo wako kiotomatiki. Hata hivyo, unaweza kuchagua lugha unayopendelea mwenyewe kwenye menyu ya 'Mipangilio > Jumla'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Wasiliana Nasi",
+            "description": "Usisite kuwasiliana nasi kwa maswali yoyote, mapendekezo, au maoni. Tuna furaha kukusaidia."
+        }
+    },
+    "guides": {
+        "nav": "Miongozo",
+        "home": "Nyumbani",
+        "title": "Miongozo ya swala",
+        "description": "Majibu wazi kwa maswali ambayo Waislamu huuliza kuhusu nyakati za swala, Qibla na Ramadhani.",
+        "metaTitle": "Miongozo ya Nyakati za Swala, Qibla na Ramadhani | WAQT",
+        "metaDescription": "Kwa nini nyakati za swala hutofautiana, jinsi ya kupata Qibla, kuswali katika latitudo za juu, na nyakati za imsak, daku na futari zimeelezwa.",
+        "readingTime": "Dakika {minutes} za kusoma",
+        "ctaTitle": "Nyakati za swala unazoweza kuamini, popote ulipo",
+        "ctaDescription": "WAQT hukokotoa kila swala kwa eneo lako kwa njia 25, hucheza adhana kwa wakati na hupata Qibla kwa dira ya moja kwa moja."
     }
-  },
-  "guides": {
-    "nav": "Miongozo",
-    "home": "Nyumbani",
-    "title": "Miongozo ya swala",
-    "description": "Majibu wazi kwa maswali ambayo Waislamu huuliza kuhusu nyakati za swala, Qibla na Ramadhani.",
-    "metaTitle": "Miongozo ya Nyakati za Swala, Qibla na Ramadhani | WAQT",
-    "metaDescription": "Kwa nini nyakati za swala hutofautiana, jinsi ya kupata Qibla, kuswali katika latitudo za juu, na nyakati za imsak, daku na futari zimeelezwa.",
-    "readingTime": "Dakika {minutes} za kusoma",
-    "ctaTitle": "Nyakati za swala unazoweza kuamini, popote ulipo",
-    "ctaDescription": "WAQT hukokotoa kila swala kwa eneo lako kwa njia 25, hucheza adhana kwa wakati na hupata Qibla kwa dira ya moja kwa moja."
-  }
 }

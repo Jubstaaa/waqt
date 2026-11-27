@@ -13,14 +13,14 @@ Dhuhr and Maghrib are relatively easy to agree on: Dhuhr begins just after the s
 
 To turn "the appearance of true dawn" or "the disappearance of twilight" into a number, calculation methods use the sun's **depression angle**: how many degrees the sun sits below the horizon. Fajr begins when the sun rises to a certain angle below the horizon before sunrise; Isha begins when it sinks to a certain angle after sunset. Organizations reached different conclusions from observation and juristic reasoning, so they use different angles:
 
-| Method | Fajr angle | Isha |
-|---|---|---|
-| Muslim World League | 18° | 17° |
-| ISNA (North America) | 15° | 15° |
-| Egyptian General Authority of Survey | 19.5° | 17.5° |
-| Umm al-Qura (Makkah) | 18.5° | 90 minutes after Maghrib |
-| Diyanet (Türkiye) | 18° | 17° |
-| Kemenag (Indonesia) | 20° | 18° |
+| Method                               | Fajr angle | Isha                     |
+| ------------------------------------ | ---------- | ------------------------ |
+| Muslim World League                  | 18°        | 17°                      |
+| ISNA (North America)                 | 15°        | 15°                      |
+| Egyptian General Authority of Survey | 19.5°      | 17.5°                    |
+| Umm al-Qura (Makkah)                 | 18.5°      | 90 minutes after Maghrib |
+| Diyanet (Türkiye)                    | 18°        | 17°                      |
+| Kemenag (Indonesia)                  | 20°        | 18°                      |
 
 A larger angle means an earlier Fajr and a later Isha. Near the equator, the sun moves through one degree of depression in roughly four minutes, so the three-degree gap between ISNA and the Muslim World League shifts Fajr by about 12 minutes. Farther from the equator the sun descends at a shallower slant, each degree takes longer, and the same gap can grow to half an hour or more in summer.
 

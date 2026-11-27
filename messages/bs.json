@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Aplikacija za Vrijeme Namaza i Islamski Vodič",
-    "description": "Upravljajte svojim vremenom namaza sa Waqt. Precizna vremena namaza, smjer Kible, digitalni Tasbih, cijeli Kur'an i još mnogo toga. Uskoro dostupno na iOS i Android.",
-    "keywords": [
-      "vrijeme namaza",
-      "salah",
-      "namaz",
-      "kibla",
-      "islamska aplikacija",
-      "muslimanska aplikacija",
-      "kur'an",
-      "ezan",
-      "tasbih",
-      "zikr",
-      "hidžretski kalendar"
-    ],
-    "openGraph": {
-      "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
-      "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič.",
-      "type": "website",
-      "locale": "bs_BA"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
-      "description": "Upravljajte svojim vremenom namaza sa Waqt. Uskoro na iOS i Android."
-    }
-  },
-  "hero": {
-    "badge": "Vaš Pouzdani Pratilac Namaza",
-    "title": {
-      "part1": "Nikad Više Ne",
-      "highlight": "Propustite",
-      "part2": "Namaz"
-    },
-    "description": "Tačna vremena namaza, smjer Kible i islamski vodič u jednoj lijepoj, besplatnoj aplikaciji.",
-    "imageAlt": "WAQT Aplikacija za Vrijeme Namaza",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Jezici"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Metode"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Besplatno"
-      }
-    }
-  },
-  "features": {
-    "title": "Sve Što Vam Treba",
-    "description": "Sveobuhvatan islamski pratilac dizajniran za moderne muslimane",
-    "items": {
-      "prayerTimes": {
-        "title": "Vrijeme Namaza i Kalendar",
-        "description": "Dobijte precizna vremena namaza sa odbrojavanjem i sveobuhvatnim prikazom kalendara. Pratite i gregorijanske i hidžretske datume sa integriranim rasporedima namaza.",
-        "highlights": [
-          "Odbrojavanje u realnom vremenu",
-          "25 metoda izračuna",
-          "Dvostruki prikaz kalendara",
-          "Vremena bazirana na lokaciji"
-        ]
-      },
-      "qibla": {
-        "title": "Tragač Kible i Još",
-        "description": "Pronađite smjer prema Meki odmah sa našim naprednim kompasom. Pristupite vremenima namaza, tragaču propuštenih namaza i svim funkcijama na jednom mjestu.",
-        "highlights": [
-          "Kompas u realnom vremenu",
-          "Udaljenost do Mekke",
-          "Kontrolna tabla vremena namaza",
-          "Tragač propuštenih namaza"
-        ]
-      },
-      "quran": {
-        "title": "Cijeli Kur'an",
-        "description": "Čitajte Sveti Kur'an sa lijepom tipografijom, prijevodima i oznakama ajeta. Lako se krećite kroz Džuz i Sure.",
-        "highlights": [
-          "Cijeli tekst Kur'ana",
-          "Oznake ajeta",
-          "Navigacija po Džuzu",
-          "Lijepi dizajn"
-        ]
-      },
-      "tracker": {
-        "title": "Tragač Namaza",
-        "description": "Pratite svoje propuštene namaze (Kaza) sa intuitivnim interfejsom. Pratite Sabah, Zuhr, Asr, Magrib, Iša i Vitir namaze.",
-        "highlights": [
-          "Sve vrste namaza",
-          "Lako povećanje/smanjenje",
-          "Vizuelno praćenje",
-          "Ostanite konzistentni"
-        ]
-      },
-      "share": {
-        "title": "Podijelite i Inspirišite",
-        "description": "Kreirajte lijepе islamske priče i postove sa kur'anskim ajetima. Podijelite svoju vjeru sa prilagodljivim pozadinama i dizajnovima.",
-        "highlights": [
-          "Kreator priča",
-          "Kur'anski ajeti",
-          "Lijepе pozadine",
-          "Lako dijeljenje"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "I Ima",
-    "titleHighlight": "Još",
-    "description": "Sveobuhvatan islamski pratilac prepun funkcija za podršku vašem duhovnom putovanju",
-    "items": {
-      "quran": {
-        "title": "Cijeli Kur'an",
-        "description": "Čitajte sa prijevodom, zabilješkama i višestrukim temama"
-      },
-      "calendar": {
-        "title": "Hidžretski Kalendar",
-        "description": "Pratite islamske datume i posebne događaje"
-      },
-      "mosques": {
-        "title": "Obližnje Džamije",
-        "description": "Pronađite džamije i halal mjesta oko vas"
-      },
-      "notifications": {
-        "title": "Pametne Obavijesti",
-        "description": "5 različitih zvukova Ezana sa prilagođenim upozorenjima"
-      },
-      "tracker": {
-        "title": "Tragač Namaza",
-        "description": "Pratite propuštene namaze (Kaza) i ostanite konzistentni"
-      },
-      "ramadan": {
-        "title": "Ramazanski Režim",
-        "description": "Posebne funkcije za blagoslovljeni mjesec"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Preuzmi sa"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Preuzmi sa"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Preuzmi sa",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Spremni da Započnete Svoje Putovanje?",
-    "description": "Pridružite se hiljadama muslimana koji vjeruju WAQT-u za svoje dnevne namaze i duhovni rast. Uskoro dostupno na iOS i Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Podržani Jezici"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Besplatno za Korištenje"
-      },
-      "offline": {
-        "value": "Offline",
-        "label": "Radi Bilo Gdje"
-      }
-    }
-  },
-  "footer": {
-    "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič. Besplatno, lijepo i dizajnirano za moderne muslimane.",
-    "quickLinks": {
-      "title": "Brzi Linkovi",
-      "support": "Podrška",
-      "privacy": "Politika Privatnosti",
-      "terms": "Uslovi i Odredbe"
-    },
-    "copyright": "© {year} WAQT. Napravljeno sa ❤️ od"
-  },
-  "privacy": {
-    "title": "Politika Privatnosti",
-    "backToHome": "Nazad na Početnu",
     "metadata": {
-      "title": "Politika Privatnosti - WAQT",
-      "description": "Pročitajte Politiku Privatnosti za WAQT aplikaciju. Saznajte kako prikupljamo, koristimo i štitimo vaše lične podatke i podatke o lokaciji."
-    }
-  },
-  "terms": {
-    "title": "Uslovi i Odredbe",
-    "backToHome": "Nazad na Početnu",
-    "metadata": {
-      "title": "Uslovi i Odredbe - WAQT",
-      "description": "Pročitajte Uslove i Odredbe za WAQT aplikaciju. Saznajte o intelektualnom vlasništvu, izmjenama usluga, sigurnosti podataka i odgovornostima korisnika."
-    }
-  },
-  "support": {
-    "title": "Podrška",
-    "backToHome": "Nazad na Početnu",
-    "metadata": {
-      "title": "Podrška - WAQT",
-      "description": "Često postavljana pitanja i podrška za WAQT aplikaciju. Kontaktirajte nas za bilo koje pitanje."
-    },
-    "faq": {
-      "title": "Često Postavljana Pitanja",
-      "description": "Pronađite odgovore na najčešće postavljana pitanja o WAQT.",
-      "items": {
-        "0": {
-          "question": "Zašto se namaz vaktovi razlikuju od moje lokalne džamije?",
-          "answer": "Namaz vaktovi zavise od metode računanja i pravnih postavki (Mezheba). Možete ih promijeniti u 'Postavkama' kako bi odgovarali vašoj lokalnoj džamiji."
+        "title": "WAQT - Aplikacija za Vrijeme Namaza i Islamski Vodič",
+        "description": "Upravljajte svojim vremenom namaza sa Waqt. Precizna vremena namaza, smjer Kible, digitalni Tasbih, cijeli Kur'an i još mnogo toga. Uskoro dostupno na iOS i Android.",
+        "keywords": [
+            "vrijeme namaza",
+            "salah",
+            "namaz",
+            "kibla",
+            "islamska aplikacija",
+            "muslimanska aplikacija",
+            "kur'an",
+            "ezan",
+            "tasbih",
+            "zikr",
+            "hidžretski kalendar"
+        ],
+        "openGraph": {
+            "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
+            "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič.",
+            "type": "website",
+            "locale": "bs_BA"
         },
-        "1": {
-          "question": "Kako da uključim ili isključim obavijesti za Ezan?",
-          "answer": "Idite u odjeljak 'Obavijesti'. Možete prilagoditi upozorenja za svaki namaz, birajući između potpunog Ezana, kratkog zvuka ili tihog načina rada."
-        },
-        "2": {
-          "question": "Zašto aplikacija traži moju lokaciju?",
-          "answer": "Vaša precizna lokacija je potrebna za računanje tačnih namaz vaktova na osnovu položaja sunca i za određivanje tačnog smjera Kible za vaše područje."
-        },
-        "3": {
-          "question": "Kompas za Kiblu izgleda netačno. Šta da radim?",
-          "answer": "Molimo provjerite da li je GPS uključen i da nema magnetnih smetnji u blizini uređaja. Kalibrirajte kompas pomjeranjem telefona u obliku broja '8'."
-        },
-        "4": {
-          "question": "Mogu li ručno podesiti Hidžretski datum?",
-          "answer": "Da. Budući da Hidžretski kalendar zavisi o viđenju mlađaka, može doći do razlike od 1-2 dana. Datum možete ručno korigovati u meniju 'Postavke'."
-        },
-        "5": {
-          "question": "Radi li aplikacija bez interneta?",
-          "answer": "Da. Nakon što otvorite aplikaciju i preuzmete mjesečni raspored (vaktiju), vremena namaza možete pregledati i bez internet konekcije."
-        },
-        "6": {
-          "question": "Kako mogu promijeniti jezik aplikacije?",
-          "answer": "Aplikacija automatski prepoznaje jezik sistema. Ipak, željeni jezik možete ručno odabrati u meniju 'Postavke > Općenito'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
+            "description": "Upravljajte svojim vremenom namaza sa Waqt. Uskoro na iOS i Android."
         }
-      }
     },
-    "contact": {
-      "title": "Kontaktirajte Nas",
-      "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći."
+    "hero": {
+        "badge": "Vaš Pouzdani Pratilac Namaza",
+        "title": {
+            "part1": "Nikad Više Ne",
+            "highlight": "Propustite",
+            "part2": "Namaz"
+        },
+        "description": "Tačna vremena namaza, smjer Kible i islamski vodič u jednoj lijepoj, besplatnoj aplikaciji.",
+        "imageAlt": "WAQT Aplikacija za Vrijeme Namaza",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Jezici"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Metode"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Besplatno"
+            }
+        }
+    },
+    "features": {
+        "title": "Sve Što Vam Treba",
+        "description": "Sveobuhvatan islamski pratilac dizajniran za moderne muslimane",
+        "items": {
+            "prayerTimes": {
+                "title": "Vrijeme Namaza i Kalendar",
+                "description": "Dobijte precizna vremena namaza sa odbrojavanjem i sveobuhvatnim prikazom kalendara. Pratite i gregorijanske i hidžretske datume sa integriranim rasporedima namaza.",
+                "highlights": [
+                    "Odbrojavanje u realnom vremenu",
+                    "25 metoda izračuna",
+                    "Dvostruki prikaz kalendara",
+                    "Vremena bazirana na lokaciji"
+                ]
+            },
+            "qibla": {
+                "title": "Tragač Kible i Još",
+                "description": "Pronađite smjer prema Meki odmah sa našim naprednim kompasom. Pristupite vremenima namaza, tragaču propuštenih namaza i svim funkcijama na jednom mjestu.",
+                "highlights": [
+                    "Kompas u realnom vremenu",
+                    "Udaljenost do Mekke",
+                    "Kontrolna tabla vremena namaza",
+                    "Tragač propuštenih namaza"
+                ]
+            },
+            "quran": {
+                "title": "Cijeli Kur'an",
+                "description": "Čitajte Sveti Kur'an sa lijepom tipografijom, prijevodima i oznakama ajeta. Lako se krećite kroz Džuz i Sure.",
+                "highlights": [
+                    "Cijeli tekst Kur'ana",
+                    "Oznake ajeta",
+                    "Navigacija po Džuzu",
+                    "Lijepi dizajn"
+                ]
+            },
+            "tracker": {
+                "title": "Tragač Namaza",
+                "description": "Pratite svoje propuštene namaze (Kaza) sa intuitivnim interfejsom. Pratite Sabah, Zuhr, Asr, Magrib, Iša i Vitir namaze.",
+                "highlights": [
+                    "Sve vrste namaza",
+                    "Lako povećanje/smanjenje",
+                    "Vizuelno praćenje",
+                    "Ostanite konzistentni"
+                ]
+            },
+            "share": {
+                "title": "Podijelite i Inspirišite",
+                "description": "Kreirajte lijepе islamske priče i postove sa kur'anskim ajetima. Podijelite svoju vjeru sa prilagodljivim pozadinama i dizajnovima.",
+                "highlights": [
+                    "Kreator priča",
+                    "Kur'anski ajeti",
+                    "Lijepе pozadine",
+                    "Lako dijeljenje"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "I Ima",
+        "titleHighlight": "Još",
+        "description": "Sveobuhvatan islamski pratilac prepun funkcija za podršku vašem duhovnom putovanju",
+        "items": {
+            "quran": {
+                "title": "Cijeli Kur'an",
+                "description": "Čitajte sa prijevodom, zabilješkama i višestrukim temama"
+            },
+            "calendar": {
+                "title": "Hidžretski Kalendar",
+                "description": "Pratite islamske datume i posebne događaje"
+            },
+            "mosques": {
+                "title": "Obližnje Džamije",
+                "description": "Pronađite džamije i halal mjesta oko vas"
+            },
+            "notifications": {
+                "title": "Pametne Obavijesti",
+                "description": "5 različitih zvukova Ezana sa prilagođenim upozorenjima"
+            },
+            "tracker": {
+                "title": "Tragač Namaza",
+                "description": "Pratite propuštene namaze (Kaza) i ostanite konzistentni"
+            },
+            "ramadan": {
+                "title": "Ramazanski Režim",
+                "description": "Posebne funkcije za blagoslovljeni mjesec"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Preuzmi sa"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Preuzmi sa"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Preuzmi sa",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Spremni da Započnete Svoje Putovanje?",
+        "description": "Pridružite se hiljadama muslimana koji vjeruju WAQT-u za svoje dnevne namaze i duhovni rast. Uskoro dostupno na iOS i Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Podržani Jezici"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Besplatno za Korištenje"
+            },
+            "offline": {
+                "value": "Offline",
+                "label": "Radi Bilo Gdje"
+            }
+        }
+    },
+    "footer": {
+        "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič. Besplatno, lijepo i dizajnirano za moderne muslimane.",
+        "quickLinks": {
+            "title": "Brzi Linkovi",
+            "support": "Podrška",
+            "privacy": "Politika Privatnosti",
+            "terms": "Uslovi i Odredbe"
+        },
+        "copyright": "© {year} WAQT. Napravljeno sa ❤️ od"
+    },
+    "privacy": {
+        "title": "Politika Privatnosti",
+        "backToHome": "Nazad na Početnu",
+        "metadata": {
+            "title": "Politika Privatnosti - WAQT",
+            "description": "Pročitajte Politiku Privatnosti za WAQT aplikaciju. Saznajte kako prikupljamo, koristimo i štitimo vaše lične podatke i podatke o lokaciji."
+        }
+    },
+    "terms": {
+        "title": "Uslovi i Odredbe",
+        "backToHome": "Nazad na Početnu",
+        "metadata": {
+            "title": "Uslovi i Odredbe - WAQT",
+            "description": "Pročitajte Uslove i Odredbe za WAQT aplikaciju. Saznajte o intelektualnom vlasništvu, izmjenama usluga, sigurnosti podataka i odgovornostima korisnika."
+        }
+    },
+    "support": {
+        "title": "Podrška",
+        "backToHome": "Nazad na Početnu",
+        "metadata": {
+            "title": "Podrška - WAQT",
+            "description": "Često postavljana pitanja i podrška za WAQT aplikaciju. Kontaktirajte nas za bilo koje pitanje."
+        },
+        "faq": {
+            "title": "Često Postavljana Pitanja",
+            "description": "Pronađite odgovore na najčešće postavljana pitanja o WAQT.",
+            "items": {
+                "0": {
+                    "question": "Zašto se namaz vaktovi razlikuju od moje lokalne džamije?",
+                    "answer": "Namaz vaktovi zavise od metode računanja i pravnih postavki (Mezheba). Možete ih promijeniti u 'Postavkama' kako bi odgovarali vašoj lokalnoj džamiji."
+                },
+                "1": {
+                    "question": "Kako da uključim ili isključim obavijesti za Ezan?",
+                    "answer": "Idite u odjeljak 'Obavijesti'. Možete prilagoditi upozorenja za svaki namaz, birajući između potpunog Ezana, kratkog zvuka ili tihog načina rada."
+                },
+                "2": {
+                    "question": "Zašto aplikacija traži moju lokaciju?",
+                    "answer": "Vaša precizna lokacija je potrebna za računanje tačnih namaz vaktova na osnovu položaja sunca i za određivanje tačnog smjera Kible za vaše područje."
+                },
+                "3": {
+                    "question": "Kompas za Kiblu izgleda netačno. Šta da radim?",
+                    "answer": "Molimo provjerite da li je GPS uključen i da nema magnetnih smetnji u blizini uređaja. Kalibrirajte kompas pomjeranjem telefona u obliku broja '8'."
+                },
+                "4": {
+                    "question": "Mogu li ručno podesiti Hidžretski datum?",
+                    "answer": "Da. Budući da Hidžretski kalendar zavisi o viđenju mlađaka, može doći do razlike od 1-2 dana. Datum možete ručno korigovati u meniju 'Postavke'."
+                },
+                "5": {
+                    "question": "Radi li aplikacija bez interneta?",
+                    "answer": "Da. Nakon što otvorite aplikaciju i preuzmete mjesečni raspored (vaktiju), vremena namaza možete pregledati i bez internet konekcije."
+                },
+                "6": {
+                    "question": "Kako mogu promijeniti jezik aplikacije?",
+                    "answer": "Aplikacija automatski prepoznaje jezik sistema. Ipak, željeni jezik možete ručno odabrati u meniju 'Postavke > Općenito'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Kontaktirajte Nas",
+            "description": "Ne ustručavajte se kontaktirati nas za bilo koje pitanje, prijedlog ili povratnu informaciju. Rado ćemo vam pomoći."
+        }
+    },
+    "guides": {
+        "nav": "Vodiči",
+        "home": "Početna",
+        "title": "Vodiči za namaz",
+        "description": "Jasni odgovori na pitanja muslimana o vaktovima namaza, kibli i ramazanu.",
+        "metaTitle": "Vodiči o vaktovima namaza, kibli i ramazanu | WAQT",
+        "metaDescription": "Zašto se vaktovi namaza razlikuju, kako pronaći kiblu, namaz na visokim geografskim širinama te objašnjenje imsaka, sehura i iftara.",
+        "readingTime": "{minutes} min čitanja",
+        "ctaTitle": "Vaktovi namaza na koje se možete osloniti, gdje god da ste",
+        "ctaDescription": "WAQT računa svaki namaz za vašu lokaciju sa 25 metoda, uči ezan na vrijeme i pronalazi kiblu živim kompasom."
     }
-  },
-  "guides": {
-    "nav": "Vodiči",
-    "home": "Početna",
-    "title": "Vodiči za namaz",
-    "description": "Jasni odgovori na pitanja muslimana o vaktovima namaza, kibli i ramazanu.",
-    "metaTitle": "Vodiči o vaktovima namaza, kibli i ramazanu | WAQT",
-    "metaDescription": "Zašto se vaktovi namaza razlikuju, kako pronaći kiblu, namaz na visokim geografskim širinama te objašnjenje imsaka, sehura i iftara.",
-    "readingTime": "{minutes} min čitanja",
-    "ctaTitle": "Vaktovi namaza na koje se možete osloniti, gdje god da ste",
-    "ctaDescription": "WAQT računa svaki namaz za vašu lokaciju sa 25 metoda, uči ezan na vrijeme i pronalazi kiblu živim kompasom."
-  }
 }

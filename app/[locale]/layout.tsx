@@ -1,102 +1,103 @@
-import * as React from "react";
-import { NextIntlClientProvider } from "next-intl";
+import type { Metadata } from 'next'
+
+import { NextIntlClientProvider } from 'next-intl'
+import { hasLocale } from 'next-intl'
 import {
-  getMessages,
-  setRequestLocale,
-  getTranslations,
-} from "next-intl/server";
-import { hasLocale } from "next-intl";
-import { notFound } from "next/navigation";
-import { routing, rtlLocales } from "@/i18n/routing";
-import Footer from "../components/Footer";
-import { Nunito } from "next/font/google";
-import type { Metadata } from "next";
-import "../globals.css";
-import LanguageSwitcher from "../components/LanguageSwitcher";
-import { generateCanonicalUrl } from "@/lib/hreflang";
+    getMessages,
+    getTranslations,
+    setRequestLocale,
+} from 'next-intl/server'
+import { Nunito } from 'next/font/google'
+import { notFound } from 'next/navigation'
+import * as React from 'react'
+
+import { routing, rtlLocales } from '@/i18n/routing'
+import { generateCanonicalUrl } from '@/lib/hreflang'
+
+import '../globals.css'
+import Footer from '../components/Footer'
+import LanguageSwitcher from '../components/LanguageSwitcher'
 
 const nunito = Nunito({
-  variable: "--font-nunito",
-  subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
-  display: "swap",
-  preload: true,
-  fallback: ["system-ui", "arial"],
-});
+    display: 'swap',
+    fallback: ['system-ui', 'arial'],
+    preload: true,
+    subsets: ['latin'],
+    variable: '--font-nunito',
+    weight: ['200', '300', '400', '500', '600', '700', '800', '900'],
+})
 
-export function generateStaticParams() {
-  return routing.locales.map((locale) => ({ locale }));
+interface Props {
+    children: React.ReactNode
+    params: Promise<{ locale: string }>
 }
 
-type Props = {
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-};
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "metadata" });
+    const { locale } = await params
+    const t = await getTranslations({ locale, namespace: 'metadata' })
 
-  return {
-    title: t("title"),
-    description: t("description"),
-    keywords: t.raw("keywords") as string[],
-    authors: [{ name: "Haccoo", url: "https://haccoo.dev" }],
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-video-preview": -1,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
-    },
-    openGraph: {
-      title: t("openGraph.title"),
-      description: t("openGraph.description"),
-      type: t("openGraph.type") as "website",
-      locale: t("openGraph.locale"),
-      url: generateCanonicalUrl(locale, "/"),
-      siteName: "WAQT",
-    },
-    twitter: {
-      card: t("twitter.card") as "summary_large_image",
-      title: t("twitter.title"),
-      description: t("twitter.description"),
-    },
-  };
+    return {
+        authors: [{ name: 'Haccoo', url: 'https://haccoo.dev' }],
+        description: t('description'),
+        keywords: t.raw('keywords') as string[],
+        openGraph: {
+            description: t('openGraph.description'),
+            locale: t('openGraph.locale'),
+            siteName: 'WAQT',
+            title: t('openGraph.title'),
+            type: t('openGraph.type') as 'website',
+            url: generateCanonicalUrl(locale, '/'),
+        },
+        robots: {
+            follow: true,
+            googleBot: {
+                'follow': true,
+                'index': true,
+                'max-image-preview': 'large',
+                'max-snippet': -1,
+                'max-video-preview': -1,
+            },
+            index: true,
+        },
+        title: t('title'),
+        twitter: {
+            card: t('twitter.card') as 'summary_large_image',
+            description: t('twitter.description'),
+            title: t('twitter.title'),
+        },
+    }
+}
+
+export function generateStaticParams() {
+    return routing.locales.map(locale => ({ locale }))
 }
 
 export default async function LocaleLayout({ children, params }: Props) {
-  // Ensure that the incoming `locale` is valid
-  const { locale } = await params;
-  if (!hasLocale(routing.locales, locale)) {
-    notFound();
-  }
+    const { locale } = await params
+    if (!hasLocale(routing.locales, locale)) {
+        notFound()
+    }
 
-  // Enable static rendering
-  setRequestLocale(locale);
+    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
+    setRequestLocale(locale)
 
-  const messages = await getMessages();
+    const messages = await getMessages()
 
-  const dir = rtlLocales.includes(locale) ? "rtl" : "ltr";
+    const dir = rtlLocales.includes(locale) ? 'rtl' : 'ltr'
 
-  return (
-    <html lang={locale} dir={dir}>
-      <body className={`${nunito.variable} antialiased`}>
-        <NextIntlClientProvider messages={messages}>
-          {/* Language Switcher - Fixed Position */}
-          <React.Suspense fallback={null}>
-            <LanguageSwitcher />
-          </React.Suspense>
-          {children}
-          <React.Suspense fallback={null}>
-            <Footer />
-          </React.Suspense>
-        </NextIntlClientProvider>
-      </body>
-    </html>
-  );
+    return (
+        <html dir={dir} lang={locale}>
+            <body className={`${nunito.variable} antialiased`}>
+                <NextIntlClientProvider messages={messages}>
+                    <React.Suspense fallback={null}>
+                        <LanguageSwitcher />
+                    </React.Suspense>
+                    {children}
+                    <React.Suspense fallback={null}>
+                        <Footer />
+                    </React.Suspense>
+                </NextIntlClientProvider>
+            </body>
+        </html>
+    )
 }

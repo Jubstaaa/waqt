@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Namaz Vaxtları və İslami Təlimat Tətbiqi",
-    "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Dəqiq namaz vaxtları, Qiblə istiqaməti, rəqəmsal Təsbeh, tam Quran və daha çox. Tezliklə iOS və Android-də.",
-    "keywords": [
-      "namaz vaxtları",
-      "salah",
-      "namaz",
-      "qiblə",
-      "islami tətbiq",
-      "müsəlman tətbiqi",
-      "quran",
-      "əzan",
-      "təsbeh",
-      "zikr",
-      "hicri təqvim"
-    ],
-    "openGraph": {
-      "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
-      "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız.",
-      "type": "website",
-      "locale": "az_AZ"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
-      "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Tezliklə iOS və Android-də."
-    }
-  },
-  "hero": {
-    "badge": "Etibarlı Namaz Yoldaşınız",
-    "title": {
-      "part1": "Bir Daha",
-      "highlight": "Namaz",
-      "part2": "Qaçırmayın"
-    },
-    "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat, hamısı gözəl və pulsuz bir tətbiqdə.",
-    "imageAlt": "WAQT Namaz Vaxtları Tətbiqi",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Dil"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Metod"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Pulsuz"
-      }
-    }
-  },
-  "features": {
-    "title": "Ehtiyacınız Olan Hər Şey",
-    "description": "Müasir müsəlmanlar üçün hazırlanmış hərtərəfli İslami yoldaş",
-    "items": {
-      "prayerTimes": {
-        "title": "Namaz Vaxtları və Təqvim",
-        "description": "Geri sayım sayğacları və hərtərəfli təqvim görünüşü ilə dəqiq namaz vaxtlarını əldə edin. Qriqorian və Hicri tarixləri inteqrasiya edilmiş namaz cədvəlləri ilə izləyin.",
-        "highlights": [
-          "Real vaxt geri sayım",
-          "25 hesablama metodu",
-          "İkili təqvim görünüşü",
-          "Yerə əsaslanan vaxtlar"
-        ]
-      },
-      "qibla": {
-        "title": "Qiblə Tapıcı və Daha Çox",
-        "description": "Gelişmiş kompasımızla Məkkə istiqamətini dərhal tapın. Namaz vaxtları, qaçırılmış namazlar izləyicisi və bütün funksiyalara bir yerdən çatın.",
-        "highlights": [
-          "Real vaxt kompas",
-          "Məkkəyə məsafə",
-          "Namaz vaxtları paneli",
-          "Qaçırılmış namazlar izləyicisi"
-        ]
-      },
-      "quran": {
-        "title": "Tam Quran",
-        "description": "Gözəl tipografiya, tərcümələr və ayə işarələri ilə Müqəddəs Quranı oxuyun. Cüz və Surələr arasında asanlıqla naviqasiya edin.",
-        "highlights": [
-          "Tam Quran mətni",
-          "Ayə işarələri",
-          "Cüz naviqasiyası",
-          "Gözəl dizayn"
-        ]
-      },
-      "tracker": {
-        "title": "Namaz İzləyicisi",
-        "description": "Qaçırılmış namazlarınızı (Qaza) intuitiv interfeys ilə izləyin. Səhər, Zöhr, Əsr, Məğrib, İşa və Vitir namazlarını izləyin.",
-        "highlights": [
-          "Bütün namaz növləri",
-          "Asan artırma/azaltma",
-          "Vizual izləmə",
-          "Tutarlı qalın"
-        ]
-      },
-      "share": {
-        "title": "Paylaş və İlham Ver",
-        "description": "Quran ayələri ilə gözəl İslami hekayələr və yazılar yaradın. İnanınızı fərdiləşdirilə bilən fonlar və dizaynlarla paylaşın.",
-        "highlights": [
-          "Hekayə yaradıcısı",
-          "Quran ayələri",
-          "Gözəl fonlar",
-          "Asan paylaşım"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Və Daha",
-    "titleHighlight": "Çoxu",
-    "description": "Manevi səyahətinizi dəstəkləmək üçün funksiyalarla dolu hərtərəfli İslami yoldaş",
-    "items": {
-      "quran": {
-        "title": "Tam Quran",
-        "description": "Tərcümə, yer işarəsi və çoxlu temalar ilə oxuyun"
-      },
-      "calendar": {
-        "title": "Hicri Təqvim",
-        "description": "İslami tarixləri və xüsusi hadisələri izləyin"
-      },
-      "mosques": {
-        "title": "Yaxın Məscidlər",
-        "description": "Ətrafınızdakı məscidləri və halal yerləri tapın"
-      },
-      "notifications": {
-        "title": "Ağıllı Bildirişlər",
-        "description": "Fərdi xəbərdarlıqlarla 5 fərqli Əzan səsi"
-      },
-      "tracker": {
-        "title": "Namaz İzləyicisi",
-        "description": "Qaçırılmış namazları izləyin və tutarlı qalın"
-      },
-      "ramadan": {
-        "title": "Ramazan Rejimi",
-        "description": "Mübarək ay üçün xüsusi funksiyalar"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Yüklə"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Al"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Al",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Səyahətinizə Başlamağa Hazırsınız?",
-    "description": "Günlük namazları və mənəvi inkişafı üçün WAQT-a etibar edən minlərlə müsəlmana qoşulun. Tezliklə iOS və Android-də.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Dəstəklənən Dillər"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Pulsuz İstifadə"
-      },
-      "offline": {
-        "value": "Oflayn",
-        "label": "Hər Yerdə İşləyir"
-      }
-    }
-  },
-  "footer": {
-    "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız. Pulsuz, gözəl və müasir müsəlmanlar üçün hazırlanmışdır.",
-    "quickLinks": {
-      "title": "Sürətli Keçidlər",
-      "support": "Dəstək",
-      "privacy": "Məxfilik Siyasəti",
-      "terms": "Şərtlər və Qaydalar"
-    },
-    "copyright": "© {year} WAQT. ❤️ ilə hazırlanıb"
-  },
-  "privacy": {
-    "title": "Məxfilik Siyasəti",
-    "backToHome": "Ana Səhifəyə Qayıt",
     "metadata": {
-      "title": "Məxfilik Siyasəti - WAQT",
-      "description": "WAQT tətbiqinin Məxfilik Siyasətini oxuyun. Şəxsi məlumatlarınızı və yer məlumatlarınızı necə topladığımızı, istifadə etdiyimizi və qoruduğumuzu öyrənin."
-    }
-  },
-  "terms": {
-    "title": "Şərtlər və Qaydalar",
-    "backToHome": "Ana Səhifəyə Qayıt",
-    "metadata": {
-      "title": "Şərtlər və Qaydalar - WAQT",
-      "description": "WAQT tətbiqinin Şərtlər və Qaydalarını oxuyun. İntellektual mülkiyyət, xidmət dəyişiklikləri, məlumat təhlükəsizliyi və istifadəçi məsuliyyətləri haqqında məlumat əldə edin."
-    }
-  },
-  "support": {
-    "title": "Dəstək",
-    "backToHome": "Ana Səhifəyə Qayıt",
-    "metadata": {
-      "title": "Dəstək - WAQT",
-      "description": "WAQT tətbiqi haqqında tez-tez verilən suallar və dəstək. Hər hansı sualınız üçün bizimlə əlaqə saxlayın."
-    },
-    "faq": {
-      "title": "Tez-tez Verilən Suallar",
-      "description": "WAQT haqqında ən çox verilən sualların cavablarını burada tapa bilərsiniz.",
-      "items": {
-        "0": {
-          "question": "Niyə namaz vaxtları yerli məsciddən fərqlənir?",
-          "answer": "Namaz vaxtları hesablama metoduna və fiqh məzhəbinə əsaslanır. 'Ayarlar' menyusundan yerli məscidinizə uyğun dəyişiklik edə bilərsiniz."
+        "title": "WAQT - Namaz Vaxtları və İslami Təlimat Tətbiqi",
+        "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Dəqiq namaz vaxtları, Qiblə istiqaməti, rəqəmsal Təsbeh, tam Quran və daha çox. Tezliklə iOS və Android-də.",
+        "keywords": [
+            "namaz vaxtları",
+            "salah",
+            "namaz",
+            "qiblə",
+            "islami tətbiq",
+            "müsəlman tətbiqi",
+            "quran",
+            "əzan",
+            "təsbeh",
+            "zikr",
+            "hicri təqvim"
+        ],
+        "openGraph": {
+            "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
+            "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız.",
+            "type": "website",
+            "locale": "az_AZ"
         },
-        "1": {
-          "question": "Azan bildirişlərini necə aktivləşdirə və ya söndürə bilərəm?",
-          "answer": "'Bildirişlər' bölməsinə daxil olun. Hər namaz vaxtı üçün tam Azan, sadə səs və ya səssiz rejim seçə bilərsiniz."
-        },
-        "2": {
-          "question": "Tətbiq niyə mənim yerimi (lokasiyamı) istəyir?",
-          "answer": "Dəqiq namaz vaxtlarını hesablamaq və olduğunuz ərazidə Qiblə istiqamətini düzgün təyin etmək üçün dəqiq mövqeyiniz tələb olunur."
-        },
-        "3": {
-          "question": "Qiblə kompası qeyri-dəqiq görünür. Nə etməliyəm?",
-          "answer": "Zəhmət olmasa GPS-in açıq olduğundan və yaxınlıqda maqnit maneələrin olmadığından əmin olun. Telefonunuzu '8' rəqəmi formasında hərəkət etdirərək kalibrasiya edin."
-        },
-        "4": {
-          "question": "Hicri tarixi əl ilə düzəldə bilərəmmi?",
-          "answer": "Bəli. Hicri təqvim Ayın görünməsinə əsaslandığı üçün 1-2 gün fərq ola bilər. 'Ayarlar' menyusundan gün fərqini əl ilə tənzimləyə bilərsiniz."
-        },
-        "5": {
-          "question": "Tətbiq internetsiz işləyirmi?",
-          "answer": "Bəli. Tətbiqi açıb aylıq cədvəli yüklədikdən sonra namaz vaxtlarını internet bağlantısı olmadan da görə bilərsiniz."
-        },
-        "6": {
-          "question": "Tətbiqin dilini necə dəyişə bilərəm?",
-          "answer": "Tətbiq sistem dilinizi avtomatik aşkarlayır. Ancaq 'Ayarlar > Ümumi' menyusundan istədiyiniz dili əl ilə də seçə bilərsiniz."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
+            "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Tezliklə iOS və Android-də."
         }
-      }
     },
-    "contact": {
-      "title": "Bizimlə Əlaqə",
-      "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq."
+    "hero": {
+        "badge": "Etibarlı Namaz Yoldaşınız",
+        "title": {
+            "part1": "Bir Daha",
+            "highlight": "Namaz",
+            "part2": "Qaçırmayın"
+        },
+        "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat, hamısı gözəl və pulsuz bir tətbiqdə.",
+        "imageAlt": "WAQT Namaz Vaxtları Tətbiqi",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Dil"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Metod"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Pulsuz"
+            }
+        }
+    },
+    "features": {
+        "title": "Ehtiyacınız Olan Hər Şey",
+        "description": "Müasir müsəlmanlar üçün hazırlanmış hərtərəfli İslami yoldaş",
+        "items": {
+            "prayerTimes": {
+                "title": "Namaz Vaxtları və Təqvim",
+                "description": "Geri sayım sayğacları və hərtərəfli təqvim görünüşü ilə dəqiq namaz vaxtlarını əldə edin. Qriqorian və Hicri tarixləri inteqrasiya edilmiş namaz cədvəlləri ilə izləyin.",
+                "highlights": [
+                    "Real vaxt geri sayım",
+                    "25 hesablama metodu",
+                    "İkili təqvim görünüşü",
+                    "Yerə əsaslanan vaxtlar"
+                ]
+            },
+            "qibla": {
+                "title": "Qiblə Tapıcı və Daha Çox",
+                "description": "Gelişmiş kompasımızla Məkkə istiqamətini dərhal tapın. Namaz vaxtları, qaçırılmış namazlar izləyicisi və bütün funksiyalara bir yerdən çatın.",
+                "highlights": [
+                    "Real vaxt kompas",
+                    "Məkkəyə məsafə",
+                    "Namaz vaxtları paneli",
+                    "Qaçırılmış namazlar izləyicisi"
+                ]
+            },
+            "quran": {
+                "title": "Tam Quran",
+                "description": "Gözəl tipografiya, tərcümələr və ayə işarələri ilə Müqəddəs Quranı oxuyun. Cüz və Surələr arasında asanlıqla naviqasiya edin.",
+                "highlights": [
+                    "Tam Quran mətni",
+                    "Ayə işarələri",
+                    "Cüz naviqasiyası",
+                    "Gözəl dizayn"
+                ]
+            },
+            "tracker": {
+                "title": "Namaz İzləyicisi",
+                "description": "Qaçırılmış namazlarınızı (Qaza) intuitiv interfeys ilə izləyin. Səhər, Zöhr, Əsr, Məğrib, İşa və Vitir namazlarını izləyin.",
+                "highlights": [
+                    "Bütün namaz növləri",
+                    "Asan artırma/azaltma",
+                    "Vizual izləmə",
+                    "Tutarlı qalın"
+                ]
+            },
+            "share": {
+                "title": "Paylaş və İlham Ver",
+                "description": "Quran ayələri ilə gözəl İslami hekayələr və yazılar yaradın. İnanınızı fərdiləşdirilə bilən fonlar və dizaynlarla paylaşın.",
+                "highlights": [
+                    "Hekayə yaradıcısı",
+                    "Quran ayələri",
+                    "Gözəl fonlar",
+                    "Asan paylaşım"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Və Daha",
+        "titleHighlight": "Çoxu",
+        "description": "Manevi səyahətinizi dəstəkləmək üçün funksiyalarla dolu hərtərəfli İslami yoldaş",
+        "items": {
+            "quran": {
+                "title": "Tam Quran",
+                "description": "Tərcümə, yer işarəsi və çoxlu temalar ilə oxuyun"
+            },
+            "calendar": {
+                "title": "Hicri Təqvim",
+                "description": "İslami tarixləri və xüsusi hadisələri izləyin"
+            },
+            "mosques": {
+                "title": "Yaxın Məscidlər",
+                "description": "Ətrafınızdakı məscidləri və halal yerləri tapın"
+            },
+            "notifications": {
+                "title": "Ağıllı Bildirişlər",
+                "description": "Fərdi xəbərdarlıqlarla 5 fərqli Əzan səsi"
+            },
+            "tracker": {
+                "title": "Namaz İzləyicisi",
+                "description": "Qaçırılmış namazları izləyin və tutarlı qalın"
+            },
+            "ramadan": {
+                "title": "Ramazan Rejimi",
+                "description": "Mübarək ay üçün xüsusi funksiyalar"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Yüklə"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Al"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Al",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Səyahətinizə Başlamağa Hazırsınız?",
+        "description": "Günlük namazları və mənəvi inkişafı üçün WAQT-a etibar edən minlərlə müsəlmana qoşulun. Tezliklə iOS və Android-də.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Dəstəklənən Dillər"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Pulsuz İstifadə"
+            },
+            "offline": {
+                "value": "Oflayn",
+                "label": "Hər Yerdə İşləyir"
+            }
+        }
+    },
+    "footer": {
+        "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız. Pulsuz, gözəl və müasir müsəlmanlar üçün hazırlanmışdır.",
+        "quickLinks": {
+            "title": "Sürətli Keçidlər",
+            "support": "Dəstək",
+            "privacy": "Məxfilik Siyasəti",
+            "terms": "Şərtlər və Qaydalar"
+        },
+        "copyright": "© {year} WAQT. ❤️ ilə hazırlanıb"
+    },
+    "privacy": {
+        "title": "Məxfilik Siyasəti",
+        "backToHome": "Ana Səhifəyə Qayıt",
+        "metadata": {
+            "title": "Məxfilik Siyasəti - WAQT",
+            "description": "WAQT tətbiqinin Məxfilik Siyasətini oxuyun. Şəxsi məlumatlarınızı və yer məlumatlarınızı necə topladığımızı, istifadə etdiyimizi və qoruduğumuzu öyrənin."
+        }
+    },
+    "terms": {
+        "title": "Şərtlər və Qaydalar",
+        "backToHome": "Ana Səhifəyə Qayıt",
+        "metadata": {
+            "title": "Şərtlər və Qaydalar - WAQT",
+            "description": "WAQT tətbiqinin Şərtlər və Qaydalarını oxuyun. İntellektual mülkiyyət, xidmət dəyişiklikləri, məlumat təhlükəsizliyi və istifadəçi məsuliyyətləri haqqında məlumat əldə edin."
+        }
+    },
+    "support": {
+        "title": "Dəstək",
+        "backToHome": "Ana Səhifəyə Qayıt",
+        "metadata": {
+            "title": "Dəstək - WAQT",
+            "description": "WAQT tətbiqi haqqında tez-tez verilən suallar və dəstək. Hər hansı sualınız üçün bizimlə əlaqə saxlayın."
+        },
+        "faq": {
+            "title": "Tez-tez Verilən Suallar",
+            "description": "WAQT haqqında ən çox verilən sualların cavablarını burada tapa bilərsiniz.",
+            "items": {
+                "0": {
+                    "question": "Niyə namaz vaxtları yerli məsciddən fərqlənir?",
+                    "answer": "Namaz vaxtları hesablama metoduna və fiqh məzhəbinə əsaslanır. 'Ayarlar' menyusundan yerli məscidinizə uyğun dəyişiklik edə bilərsiniz."
+                },
+                "1": {
+                    "question": "Azan bildirişlərini necə aktivləşdirə və ya söndürə bilərəm?",
+                    "answer": "'Bildirişlər' bölməsinə daxil olun. Hər namaz vaxtı üçün tam Azan, sadə səs və ya səssiz rejim seçə bilərsiniz."
+                },
+                "2": {
+                    "question": "Tətbiq niyə mənim yerimi (lokasiyamı) istəyir?",
+                    "answer": "Dəqiq namaz vaxtlarını hesablamaq və olduğunuz ərazidə Qiblə istiqamətini düzgün təyin etmək üçün dəqiq mövqeyiniz tələb olunur."
+                },
+                "3": {
+                    "question": "Qiblə kompası qeyri-dəqiq görünür. Nə etməliyəm?",
+                    "answer": "Zəhmət olmasa GPS-in açıq olduğundan və yaxınlıqda maqnit maneələrin olmadığından əmin olun. Telefonunuzu '8' rəqəmi formasında hərəkət etdirərək kalibrasiya edin."
+                },
+                "4": {
+                    "question": "Hicri tarixi əl ilə düzəldə bilərəmmi?",
+                    "answer": "Bəli. Hicri təqvim Ayın görünməsinə əsaslandığı üçün 1-2 gün fərq ola bilər. 'Ayarlar' menyusundan gün fərqini əl ilə tənzimləyə bilərsiniz."
+                },
+                "5": {
+                    "question": "Tətbiq internetsiz işləyirmi?",
+                    "answer": "Bəli. Tətbiqi açıb aylıq cədvəli yüklədikdən sonra namaz vaxtlarını internet bağlantısı olmadan da görə bilərsiniz."
+                },
+                "6": {
+                    "question": "Tətbiqin dilini necə dəyişə bilərəm?",
+                    "answer": "Tətbiq sistem dilinizi avtomatik aşkarlayır. Ancaq 'Ayarlar > Ümumi' menyusundan istədiyiniz dili əl ilə də seçə bilərsiniz."
+                }
+            }
+        },
+        "contact": {
+            "title": "Bizimlə Əlaqə",
+            "description": "Hər hansı sual, təklif və ya geri bildirim üçün bizimlə əlaqə saxlamaqdan çekinməyin. Sizə kömək etməkdən məmnuniyyət duyarıq."
+        }
+    },
+    "guides": {
+        "nav": "Bələdçilər",
+        "home": "Ana səhifə",
+        "title": "Namaz bələdçiləri",
+        "description": "Müsəlmanların namaz vaxtları, qiblə və Ramazan haqqında verdiyi suallara aydın cavablar.",
+        "metaTitle": "Namaz vaxtları, qiblə və Ramazan bələdçiləri | WAQT",
+        "metaDescription": "Namaz vaxtları niyə fərqlənir, qibləni necə tapmaq olar, şimal enliklərində namaz, imsak, sahur və iftar vaxtları izahı.",
+        "readingTime": "{minutes} dəq oxuma",
+        "ctaTitle": "Harada olursunuzsa olun, etibar edə biləcəyiniz namaz vaxtları",
+        "ctaDescription": "WAQT məkanınız üçün hər namazı 25 üsulla hesablayır, azanı vaxtında oxudur və canlı kompasla qibləni tapır."
     }
-  },
-  "guides": {
-    "nav": "Bələdçilər",
-    "home": "Ana səhifə",
-    "title": "Namaz bələdçiləri",
-    "description": "Müsəlmanların namaz vaxtları, qiblə və Ramazan haqqında verdiyi suallara aydın cavablar.",
-    "metaTitle": "Namaz vaxtları, qiblə və Ramazan bələdçiləri | WAQT",
-    "metaDescription": "Namaz vaxtları niyə fərqlənir, qibləni necə tapmaq olar, şimal enliklərində namaz, imsak, sahur və iftar vaxtları izahı.",
-    "readingTime": "{minutes} dəq oxuma",
-    "ctaTitle": "Harada olursunuzsa olun, etibar edə biləcəyiniz namaz vaxtları",
-    "ctaDescription": "WAQT məkanınız üçün hər namazı 25 üsulla hesablayır, azanı vaxtında oxudur və canlı kompasla qibləni tapır."
-  }
 }

@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - 礼拜时间和伊斯兰指导应用",
-    "description": "使用 Waqt 管理您的礼拜时间。精确的礼拜时间、朝向方向、数字念珠、完整古兰经等。即将在 iOS 和 Android 上推出。",
-    "keywords": [
-      "礼拜时间",
-      "礼拜",
-      "拜功",
-      "朝向",
-      "伊斯兰应用",
-      "穆斯林应用",
-      "古兰经",
-      "宣礼",
-      "念珠",
-      "记主",
-      "回历"
-    ],
-    "openGraph": {
-      "title": "WAQT - 礼拜时间和伊斯兰指导",
-      "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。",
-      "type": "website",
-      "locale": "zh_CN"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - 礼拜时间和伊斯兰指导",
-      "description": "使用 Waqt 管理您的礼拜时间。即将在 iOS 和 Android 上推出。"
-    }
-  },
-  "hero": {
-    "badge": "您值得信赖的礼拜伙伴",
-    "title": {
-      "part1": "再也不会",
-      "highlight": "错过",
-      "part2": "礼拜"
-    },
-    "description": "精确的礼拜时间、朝向方向和伊斯兰指导，全部在一个美观、免费的应用中。",
-    "imageAlt": "WAQT 礼拜时间应用",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "语言"
-      },
-      "methods": {
-        "value": "25",
-        "label": "方法"
-      },
-      "free": {
-        "value": "100%",
-        "label": "免费"
-      }
-    }
-  },
-  "features": {
-    "title": "您需要的一切",
-    "description": "为现代穆斯林设计的全面伊斯兰伙伴",
-    "items": {
-      "prayerTimes": {
-        "title": "礼拜时间和日历",
-        "description": "通过倒计时器和全面的日历视图获得精确的礼拜时间。通过集成的礼拜时间表跟踪公历和回历日期。",
-        "highlights": [
-          "实时倒计时",
-          "25 种计算方法",
-          "双日历视图",
-          "基于位置的时间"
-        ]
-      },
-      "qibla": {
-        "title": "朝向查找器和更多",
-        "description": "使用我们先进的指南针立即找到麦加的方向。在一个地方访问礼拜时间、错过的礼拜跟踪器和所有功能。",
-        "highlights": [
-          "实时指南针",
-          "到麦加的距离",
-          "礼拜时间仪表板",
-          "错过的礼拜跟踪器"
-        ]
-      },
-      "quran": {
-        "title": "完整古兰经",
-        "description": "以精美的排版、翻译和经文标记阅读神圣的古兰经。轻松浏览卷和章节。",
-        "highlights": [
-          "完整古兰经文本",
-          "经文标记",
-          "卷导航",
-          "精美设计"
-        ]
-      },
-      "tracker": {
-        "title": "礼拜跟踪器",
-        "description": "通过直观的界面跟踪您错过的礼拜（还补）。跟踪晨礼、晌礼、晡礼、昏礼、宵礼和奇数拜。",
-        "highlights": [
-          "所有礼拜类型",
-          "轻松增减",
-          "可视化跟踪",
-          "保持一致性"
-        ]
-      },
-      "share": {
-        "title": "分享和启发",
-        "description": "使用古兰经经文创建精美的伊斯兰故事和帖子。通过可自定义的背景和设计分享您的信仰。",
-        "highlights": [
-          "故事创建器",
-          "古兰经经文",
-          "精美背景",
-          "轻松分享"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "还有",
-    "titleHighlight": "更多",
-    "description": "一个功能丰富的全面伊斯兰伙伴，支持您的精神之旅",
-    "items": {
-      "quran": {
-        "title": "完整古兰经",
-        "description": "使用翻译、书签和多个主题阅读"
-      },
-      "calendar": {
-        "title": "回历",
-        "description": "跟踪伊斯兰日期和特殊事件"
-      },
-      "mosques": {
-        "title": "附近清真寺",
-        "description": "查找您周围的清真寺和清真场所"
-      },
-      "notifications": {
-        "title": "智能通知",
-        "description": "5 种不同的宣礼声音，带自定义提醒"
-      },
-      "tracker": {
-        "title": "礼拜跟踪器",
-        "description": "跟踪错过的礼拜（还补）并保持一致性"
-      },
-      "ramadan": {
-        "title": "斋月模式",
-        "description": "为神圣月份提供的特殊功能"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "在 App Store 上下载"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "在 Google Play 上获取"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "在 AppGallery 上获取",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "准备好开始您的旅程了吗？",
-    "description": "加入数千名信任 WAQT 进行日常礼拜和精神成长的穆斯林。即将在 iOS 和 Android 上推出。",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "支持的语言"
-      },
-      "free": {
-        "value": "100%",
-        "label": "免费使用"
-      },
-      "offline": {
-        "value": "离线",
-        "label": "随处可用"
-      }
-    }
-  },
-  "footer": {
-    "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。免费、美观，专为现代穆斯林设计。",
-    "quickLinks": {
-      "title": "快速链接",
-      "support": "支持",
-      "privacy": "隐私政策",
-      "terms": "条款和条件"
-    },
-    "copyright": "© {year} WAQT. 由 ❤️ 制作"
-  },
-  "privacy": {
-    "title": "隐私政策",
-    "backToHome": "返回首页",
     "metadata": {
-      "title": "隐私政策 - WAQT",
-      "description": "阅读 WAQT 应用的隐私政策。了解我们如何收集、使用和保护您的个人信息和位置数据。"
-    }
-  },
-  "terms": {
-    "title": "条款和条件",
-    "backToHome": "返回首页",
-    "metadata": {
-      "title": "条款和条件 - WAQT",
-      "description": "阅读 WAQT 应用的条款和条件。了解知识产权、服务修改、数据安全和用户责任。"
-    }
-  },
-  "support": {
-    "title": "支持",
-    "backToHome": "返回首页",
-    "metadata": {
-      "title": "支持 - WAQT",
-      "description": "WAQT 应用的常见问题和支持。如有任何问题，请联系我们。"
-    },
-    "faq": {
-      "title": "常见问题",
-      "description": "查找关于 WAQT 最常见问题的答案。",
-      "items": {
-        "0": {
-          "question": "为什么礼拜时间与我当地的清真寺不同？",
-          "answer": "礼拜时间取决于计算方法和教法设置（Madhab）。您可以在\"设置\"菜单中更改这些选项，以符合您当地清真寺的标准。"
+        "title": "WAQT - 礼拜时间和伊斯兰指导应用",
+        "description": "使用 Waqt 管理您的礼拜时间。精确的礼拜时间、朝向方向、数字念珠、完整古兰经等。即将在 iOS 和 Android 上推出。",
+        "keywords": [
+            "礼拜时间",
+            "礼拜",
+            "拜功",
+            "朝向",
+            "伊斯兰应用",
+            "穆斯林应用",
+            "古兰经",
+            "宣礼",
+            "念珠",
+            "记主",
+            "回历"
+        ],
+        "openGraph": {
+            "title": "WAQT - 礼拜时间和伊斯兰指导",
+            "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。",
+            "type": "website",
+            "locale": "zh_CN"
         },
-        "1": {
-          "question": "如何开启或关闭宣礼（Adhan）通知？",
-          "answer": "请进入\"通知\"部分。您可以为每次礼拜自定义提醒，选择完整宣礼声、简单提示音或静音模式。"
-        },
-        "2": {
-          "question": "为什么应用需要我的位置信息？",
-          "answer": "我们需要您的精确位置来根据太阳位置计算准确的礼拜时间，并确定您所在区域的正确麦加朝向（Qibla）。"
-        },
-        "3": {
-          "question": "朝向指南针似乎不准确。我该怎么办？",
-          "answer": "请确保您的 GPS 已开启，且设备附近没有磁场干扰。通过在空中移动手机画\"8\"字形来校准指南针。"
-        },
-        "4": {
-          "question": "我可以手动调整回历（伊历）日期吗？",
-          "answer": "可以。由于回历取决于月相观察，可能会有 1-2 天的差异。您可以在\"设置\"菜单中手动调整日期偏差。"
-        },
-        "5": {
-          "question": "应用可以离线使用吗？",
-          "answer": "可以。一旦您打开应用并下载了月度时间表，您无需互联网连接即可查看礼拜时间。"
-        },
-        "6": {
-          "question": "如何更改应用语言？",
-          "answer": "应用会自动检测您的系统语言。不过，您也可以在“设置 > 常规”菜单中手动选择您偏好的语言。"
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - 礼拜时间和伊斯兰指导",
+            "description": "使用 Waqt 管理您的礼拜时间。即将在 iOS 和 Android 上推出。"
         }
-      }
     },
-    "contact": {
-      "title": "联系我们",
-      "description": "如有任何问题、建议或反馈，请随时与我们联系。我们很乐意为您提供帮助。"
+    "hero": {
+        "badge": "您值得信赖的礼拜伙伴",
+        "title": {
+            "part1": "再也不会",
+            "highlight": "错过",
+            "part2": "礼拜"
+        },
+        "description": "精确的礼拜时间、朝向方向和伊斯兰指导，全部在一个美观、免费的应用中。",
+        "imageAlt": "WAQT 礼拜时间应用",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "语言"
+            },
+            "methods": {
+                "value": "25",
+                "label": "方法"
+            },
+            "free": {
+                "value": "100%",
+                "label": "免费"
+            }
+        }
+    },
+    "features": {
+        "title": "您需要的一切",
+        "description": "为现代穆斯林设计的全面伊斯兰伙伴",
+        "items": {
+            "prayerTimes": {
+                "title": "礼拜时间和日历",
+                "description": "通过倒计时器和全面的日历视图获得精确的礼拜时间。通过集成的礼拜时间表跟踪公历和回历日期。",
+                "highlights": [
+                    "实时倒计时",
+                    "25 种计算方法",
+                    "双日历视图",
+                    "基于位置的时间"
+                ]
+            },
+            "qibla": {
+                "title": "朝向查找器和更多",
+                "description": "使用我们先进的指南针立即找到麦加的方向。在一个地方访问礼拜时间、错过的礼拜跟踪器和所有功能。",
+                "highlights": [
+                    "实时指南针",
+                    "到麦加的距离",
+                    "礼拜时间仪表板",
+                    "错过的礼拜跟踪器"
+                ]
+            },
+            "quran": {
+                "title": "完整古兰经",
+                "description": "以精美的排版、翻译和经文标记阅读神圣的古兰经。轻松浏览卷和章节。",
+                "highlights": [
+                    "完整古兰经文本",
+                    "经文标记",
+                    "卷导航",
+                    "精美设计"
+                ]
+            },
+            "tracker": {
+                "title": "礼拜跟踪器",
+                "description": "通过直观的界面跟踪您错过的礼拜（还补）。跟踪晨礼、晌礼、晡礼、昏礼、宵礼和奇数拜。",
+                "highlights": [
+                    "所有礼拜类型",
+                    "轻松增减",
+                    "可视化跟踪",
+                    "保持一致性"
+                ]
+            },
+            "share": {
+                "title": "分享和启发",
+                "description": "使用古兰经经文创建精美的伊斯兰故事和帖子。通过可自定义的背景和设计分享您的信仰。",
+                "highlights": [
+                    "故事创建器",
+                    "古兰经经文",
+                    "精美背景",
+                    "轻松分享"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "还有",
+        "titleHighlight": "更多",
+        "description": "一个功能丰富的全面伊斯兰伙伴，支持您的精神之旅",
+        "items": {
+            "quran": {
+                "title": "完整古兰经",
+                "description": "使用翻译、书签和多个主题阅读"
+            },
+            "calendar": {
+                "title": "回历",
+                "description": "跟踪伊斯兰日期和特殊事件"
+            },
+            "mosques": {
+                "title": "附近清真寺",
+                "description": "查找您周围的清真寺和清真场所"
+            },
+            "notifications": {
+                "title": "智能通知",
+                "description": "5 种不同的宣礼声音，带自定义提醒"
+            },
+            "tracker": {
+                "title": "礼拜跟踪器",
+                "description": "跟踪错过的礼拜（还补）并保持一致性"
+            },
+            "ramadan": {
+                "title": "斋月模式",
+                "description": "为神圣月份提供的特殊功能"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "在 App Store 上下载"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "在 Google Play 上获取"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "在 AppGallery 上获取",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "准备好开始您的旅程了吗？",
+        "description": "加入数千名信任 WAQT 进行日常礼拜和精神成长的穆斯林。即将在 iOS 和 Android 上推出。",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "支持的语言"
+            },
+            "free": {
+                "value": "100%",
+                "label": "免费使用"
+            },
+            "offline": {
+                "value": "离线",
+                "label": "随处可用"
+            }
+        }
+    },
+    "footer": {
+        "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。免费、美观，专为现代穆斯林设计。",
+        "quickLinks": {
+            "title": "快速链接",
+            "support": "支持",
+            "privacy": "隐私政策",
+            "terms": "条款和条件"
+        },
+        "copyright": "© {year} WAQT. 由 ❤️ 制作"
+    },
+    "privacy": {
+        "title": "隐私政策",
+        "backToHome": "返回首页",
+        "metadata": {
+            "title": "隐私政策 - WAQT",
+            "description": "阅读 WAQT 应用的隐私政策。了解我们如何收集、使用和保护您的个人信息和位置数据。"
+        }
+    },
+    "terms": {
+        "title": "条款和条件",
+        "backToHome": "返回首页",
+        "metadata": {
+            "title": "条款和条件 - WAQT",
+            "description": "阅读 WAQT 应用的条款和条件。了解知识产权、服务修改、数据安全和用户责任。"
+        }
+    },
+    "support": {
+        "title": "支持",
+        "backToHome": "返回首页",
+        "metadata": {
+            "title": "支持 - WAQT",
+            "description": "WAQT 应用的常见问题和支持。如有任何问题，请联系我们。"
+        },
+        "faq": {
+            "title": "常见问题",
+            "description": "查找关于 WAQT 最常见问题的答案。",
+            "items": {
+                "0": {
+                    "question": "为什么礼拜时间与我当地的清真寺不同？",
+                    "answer": "礼拜时间取决于计算方法和教法设置（Madhab）。您可以在\"设置\"菜单中更改这些选项，以符合您当地清真寺的标准。"
+                },
+                "1": {
+                    "question": "如何开启或关闭宣礼（Adhan）通知？",
+                    "answer": "请进入\"通知\"部分。您可以为每次礼拜自定义提醒，选择完整宣礼声、简单提示音或静音模式。"
+                },
+                "2": {
+                    "question": "为什么应用需要我的位置信息？",
+                    "answer": "我们需要您的精确位置来根据太阳位置计算准确的礼拜时间，并确定您所在区域的正确麦加朝向（Qibla）。"
+                },
+                "3": {
+                    "question": "朝向指南针似乎不准确。我该怎么办？",
+                    "answer": "请确保您的 GPS 已开启，且设备附近没有磁场干扰。通过在空中移动手机画\"8\"字形来校准指南针。"
+                },
+                "4": {
+                    "question": "我可以手动调整回历（伊历）日期吗？",
+                    "answer": "可以。由于回历取决于月相观察，可能会有 1-2 天的差异。您可以在\"设置\"菜单中手动调整日期偏差。"
+                },
+                "5": {
+                    "question": "应用可以离线使用吗？",
+                    "answer": "可以。一旦您打开应用并下载了月度时间表，您无需互联网连接即可查看礼拜时间。"
+                },
+                "6": {
+                    "question": "如何更改应用语言？",
+                    "answer": "应用会自动检测您的系统语言。不过，您也可以在“设置 > 常规”菜单中手动选择您偏好的语言。"
+                }
+            }
+        },
+        "contact": {
+            "title": "联系我们",
+            "description": "如有任何问题、建议或反馈，请随时与我们联系。我们很乐意为您提供帮助。"
+        }
+    },
+    "guides": {
+        "nav": "指南",
+        "home": "首页",
+        "title": "礼拜指南",
+        "description": "清晰解答穆斯林关于礼拜时间、朝向（基卜拉）和斋月的常见问题。",
+        "metaTitle": "礼拜时间、朝向与斋月指南 | WAQT",
+        "metaDescription": "礼拜时间为何不同、如何找到朝向（基卜拉）、高纬度地区如何礼拜，以及封斋、封斋饭和开斋时间详解。",
+        "readingTime": "阅读约 {minutes} 分钟",
+        "ctaTitle": "无论身在何处，都能信赖的礼拜时间",
+        "ctaDescription": "WAQT 用 25 种算法为您的位置计算每次礼拜时间，准时播放宣礼，并用实时罗盘找到朝向。"
     }
-  },
-  "guides": {
-    "nav": "指南",
-    "home": "首页",
-    "title": "礼拜指南",
-    "description": "清晰解答穆斯林关于礼拜时间、朝向（基卜拉）和斋月的常见问题。",
-    "metaTitle": "礼拜时间、朝向与斋月指南 | WAQT",
-    "metaDescription": "礼拜时间为何不同、如何找到朝向（基卜拉）、高纬度地区如何礼拜，以及封斋、封斋饭和开斋时间详解。",
-    "readingTime": "阅读约 {minutes} 分钟",
-    "ctaTitle": "无论身在何处，都能信赖的礼拜时间",
-    "ctaDescription": "WAQT 用 25 种算法为您的位置计算每次礼拜时间，准时播放宣礼，并用实时罗盘找到朝向。"
-  }
 }

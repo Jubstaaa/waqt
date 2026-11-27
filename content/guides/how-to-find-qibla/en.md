@@ -13,12 +13,12 @@ This is why the Qibla often looks "wrong" on a flat map. On a typical world map,
 
 A few approximate Qibla bearings, measured clockwise from true north:
 
-| City | Qibla bearing | Roughly |
-|---|---|---|
-| New York | 58° | Northeast |
-| London | 119° | Southeast |
-| Istanbul | 152° | South-southeast |
-| Jakarta | 295° | West-northwest |
+| City     | Qibla bearing | Roughly         |
+| -------- | ------------- | --------------- |
+| New York | 58°           | Northeast       |
+| London   | 119°          | Southeast       |
+| Istanbul | 152°          | South-southeast |
+| Jakarta  | 295°          | West-northwest  |
 
 Any good Qibla app or calculator does the great-circle math for you. What you have to get right is the other half: knowing which way your phone is actually pointing.
 

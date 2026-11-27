@@ -1,20 +1,7 @@
-import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+import { next } from '@jubstaaa/config/eslint/next'
+import { defineConfig, globalIgnores } from 'eslint/config'
 
-const eslintConfig = defineConfig([
-  ...nextVitals,
-  ...nextTs,
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-    "worker/worker-configuration.d.ts",
-    ".wrangler/**",
-  ]),
-]);
-
-export default eslintConfig;
+export default defineConfig([
+    globalIgnores(['worker/worker-configuration.d.ts']),
+    ...next({ tsconfigRootDir: import.meta.dirname }),
+])

@@ -1,257 +1,257 @@
 {
-  "metadata": {
-    "title": "WAQT - Aplikacion i Kohës së Namazit dhe Udhëzuesi Islamik",
-    "description": "Menaxhoni kohën e namazit tuaj me Waqt. Koha të sakta të namazit, drejtimi i Qiblës, Tasbih dixhital, Kurani i plotë dhe më shumë. Së shpejti në iOS & Android.",
-    "keywords": [
-      "koha e namazit",
-      "salah",
-      "namaz",
-      "qibla",
-      "aplikacion islamik",
-      "aplikacion mysliman",
-      "kurani",
-      "adhan",
-      "tasbih",
-      "dhikr",
-      "kalendari hijri"
-    ],
-    "openGraph": {
-      "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
-      "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik.",
-      "type": "website",
-      "locale": "sq_AL"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
-      "description": "Menaxhoni kohën e namazit tuaj me Waqt. Së shpejti në iOS & Android."
-    }
-  },
-  "hero": {
-    "badge": "Shokëtu i Besueshëm i Namazit",
-    "title": {
-      "part1": "Kurrë Mos",
-      "highlight": "Humbni",
-      "part2": "Namaz"
-    },
-    "description": "Koha e saktë e namazit, drejtimi i Qiblës dhe udhëzimi islamik në një aplikacion të bukur dhe falas.",
-    "imageAlt": "Aplikacioni WAQT i Kohës së Namazit",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Gjuhë"
-      },
-      "methods": {
-        "value": "25",
-        "label": "Metoda"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Falas"
-      }
-    }
-  },
-  "features": {
-    "title": "Gjithçka Që Ju Duhet",
-    "description": "Një shok islamik gjithëpërfshirës i projektuar për myslimanët modernë",
-    "items": {
-      "prayerTimes": {
-        "title": "Koha e Namazit dhe Kalendari",
-        "description": "Merrni kohë të sakta të namazit me numërues të kohës së mbetur dhe një pamje të plotë kalendari. Ndiqni datat gregoriane dhe hijri me oraret e integruara të namazit.",
-        "highlights": [
-          "Numërim i kohës së mbetur në kohë reale",
-          "25 metoda llogaritjeje",
-          "Pamje kalendari e dyfishtë",
-          "Kohë bazuar në vendndodhje"
-        ]
-      },
-      "qibla": {
-        "title": "Gjetësi i Qiblës dhe Më Shumë",
-        "description": "Gjeni menjëherë drejtimin drejt Mekës me busullën tonë të avancuar. Aksesoni kohën e namazit, gjurmuesin e namazeve të humbura dhe të gjitha veçoritë në një vend.",
-        "highlights": [
-          "Busull në kohë reale",
-          "Distanca deri në Mekë",
-          "Paneli i kohës së namazit",
-          "Gjurmuesi i namazeve të humbura"
-        ]
-      },
-      "quran": {
-        "title": "Kurani i Plotë",
-        "description": "Lexoni Kur'anin e Shenjtë me tipografi të bukur, përkthime dhe shënues vargjesh. Lëvizni lehtësisht përmes Xhuz dhe Sureve.",
-        "highlights": [
-          "Teksti i plotë i Kuranit",
-          "Shënues vargjesh",
-          "Lëvizje përmes Xhuz",
-          "Dizajn i bukur"
-        ]
-      },
-      "tracker": {
-        "title": "Gjurmuesi i Namazit",
-        "description": "Ndiqni namazet tuaja të humbura (Qada) me një ndërfaqe intuitive. Ndiqni namazet Fajr, Dhuhr, Asr, Maghrib, Isha dhe Witr.",
-        "highlights": [
-          "Të gjitha llojet e namazit",
-          "Rritje/ulje e lehtë",
-          "Ndiqje vizuale",
-          "Qëndroni konsistent"
-        ]
-      },
-      "share": {
-        "title": "Ndani dhe Frymëzoni",
-        "description": "Krijoni histori dhe postime të bukura islame me vargje kur'anore. Ndani besimin tuaj me sfond dhe dizajne të personalizueshme.",
-        "highlights": [
-          "Krijues historish",
-          "Vargje kur'anore",
-          "Sfond të bukur",
-          "Ndarje e lehtë"
-        ]
-      }
-    }
-  },
-  "additionalFeatures": {
-    "titlePart1": "Dhe Ka",
-    "titleHighlight": "Më Shumë",
-    "description": "Një shok islamik gjithëpërfshirës i mbushur me veçori për të mbështetur udhëtimin tuaj shpirtëror",
-    "items": {
-      "quran": {
-        "title": "Kurani i Plotë",
-        "description": "Lexoni me përkthim, faqerojtës dhe tema të shumta"
-      },
-      "calendar": {
-        "title": "Kalendari Hijri",
-        "description": "Ndiqni datat islame dhe ngjarjet speciale"
-      },
-      "mosques": {
-        "title": "Xhamitë e Afërta",
-        "description": "Gjeni xhamitë dhe vendet halal rreth jush"
-      },
-      "notifications": {
-        "title": "Njoftime të Mençura",
-        "description": "5 tinguj të ndryshëm të Adhan me njoftime të personalizuara"
-      },
-      "tracker": {
-        "title": "Gjurmuesi i Namazit",
-        "description": "Ndiqni namazet e humbura (Qada) dhe qëndroni konsistent"
-      },
-      "ramadan": {
-        "title": "Mënyra e Ramazanit",
-        "description": "Veçori speciale për muajin e bekuar"
-      }
-    }
-  },
-  "downloadButtons": {
-    "appStore": {
-      "label": "App Store",
-      "subLabel": "Shkarko në"
-    },
-    "googlePlay": {
-      "label": "Google Play",
-      "subLabel": "Merr në"
-    },
-    "huawei": {
-      "label": "AppGallery",
-      "subLabel": "Merr në",
-      "url": ""
-    }
-  },
-  "cta": {
-    "title": "Gati për të Filluar Udhëtimin Tuaj?",
-    "description": "Bashkohuni me mijëra myslimanë që u besojnë WAQT për namazet e tyre ditore dhe rritjen shpirtërore. Së shpejti në iOS dhe Android.",
-    "stats": {
-      "languages": {
-        "value": "34",
-        "label": "Gjuhë të Mbështetura"
-      },
-      "free": {
-        "value": "100%",
-        "label": "Falas për Përdorim"
-      },
-      "offline": {
-        "value": "Jashtë Linje",
-        "label": "Funksionon Kudo"
-      }
-    }
-  },
-  "footer": {
-    "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik. Falas, i bukur dhe i projektuar për myslimanët modernë.",
-    "quickLinks": {
-      "title": "Lidhje të Shpejta",
-      "support": "Mbështetje",
-      "privacy": "Politika e Privatësisë",
-      "terms": "Kushtet dhe Termat"
-    },
-    "copyright": "© {year} WAQT. Bërë me ❤️ nga"
-  },
-  "privacy": {
-    "title": "Politika e Privatësisë",
-    "backToHome": "Kthehu në Shtëpi",
     "metadata": {
-      "title": "Politika e Privatësisë - WAQT",
-      "description": "Lexoni Politikën e Privatësisë për aplikacionin WAQT. Mësoni se si mbledhim, përdorim dhe mbrojmë informacionin tuaj personal dhe të dhënat e vendndodhjes."
-    }
-  },
-  "terms": {
-    "title": "Kushtet dhe Termat",
-    "backToHome": "Kthehu në Shtëpi",
-    "metadata": {
-      "title": "Kushtet dhe Termat - WAQT",
-      "description": "Lexoni Kushtet dhe Termat për aplikacionin WAQT. Mësoni për pronësinë intelektuale, modifikimet e shërbimit, sigurinë e të dhënave dhe përgjegjësitë e përdoruesit."
-    }
-  },
-  "support": {
-    "title": "Mbështetje",
-    "backToHome": "Kthehu në Shtëpi",
-    "metadata": {
-      "title": "Mbështetje - WAQT",
-      "description": "Pyetje të bëra shpesh dhe mbështetje për aplikacionin WAQT. Na kontaktoni për çdo pyetje."
-    },
-    "faq": {
-      "title": "Pyetje të Bëra Shpesh",
-      "description": "Gjeni përgjigjet për pyetjet më të shpeshta rreth WAQT.",
-      "items": {
-        "0": {
-          "question": "Pse ndryshojnë kohët e namazit nga xhamia ime lokale?",
-          "answer": "Kohët e namazit varen nga metoda e llogaritjes dhe cilësimet juridike (Medhhebi). Ju mund t'i ndryshoni këto në menunë 'Cilësimet' për t'u përshtatur me xhaminë tuaj lokale."
+        "title": "WAQT - Aplikacion i Kohës së Namazit dhe Udhëzuesi Islamik",
+        "description": "Menaxhoni kohën e namazit tuaj me Waqt. Koha të sakta të namazit, drejtimi i Qiblës, Tasbih dixhital, Kurani i plotë dhe më shumë. Së shpejti në iOS & Android.",
+        "keywords": [
+            "koha e namazit",
+            "salah",
+            "namaz",
+            "qibla",
+            "aplikacion islamik",
+            "aplikacion mysliman",
+            "kurani",
+            "adhan",
+            "tasbih",
+            "dhikr",
+            "kalendari hijri"
+        ],
+        "openGraph": {
+            "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
+            "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik.",
+            "type": "website",
+            "locale": "sq_AL"
         },
-        "1": {
-          "question": "Si t'i aktivizoj ose çaktivizoj njoftimet e Ezanit?",
-          "answer": "Shkoni te seksioni 'Njoftimet'. Ju mund të personalizoni sinjalizimet për çdo kohë namazi, duke zgjedhur midis Ezanit të plotë, një tingulli të thjeshtë ose modalitetit të heshtur."
-        },
-        "2": {
-          "question": "Pse aplikacioni kërkon vendndodhjen time?",
-          "answer": "Vendndodhja juaj e saktë kërkohet për të llogaritur kohët e sakta të namazit bazuar në pozicionin e diellit dhe për të përcaktuar drejtimin e saktë të Kibles për zonën tuaj."
-        },
-        "3": {
-          "question": "Kompasi i Kibles duket i pasaktë. Çfarë duhet të bëj?",
-          "answer": "Ju lutemi sigurohuni që GPS-i juaj të jetë i ndezur dhe të mos ketë ndërhyrje magnetike pranë pajisjes. Kalibroni kompasin duke lëvizur telefonin tuaj në formën e numrit '8'."
-        },
-        "4": {
-          "question": "A mund ta rregulloj datën Hixhri manualisht?",
-          "answer": "Po. Meqenëse kalendari Hixhri varet nga shikimi i hënës, mund të ketë një ndryshim prej 1-2 ditësh. Ju mund ta rregulloni datën manualisht në menunë 'Cilësimet'."
-        },
-        "5": {
-          "question": "A punon aplikacioni pa internet?",
-          "answer": "Po. Sapo të hapni aplikacionin dhe të shkarkohet orari mujor, ju mund t'i shikoni kohët e namazit pa lidhje interneti."
-        },
-        "6": {
-          "question": "Si mund ta ndryshoj gjuhën e aplikacionit?",
-          "answer": "Aplikacioni zbulon automatikisht gjuhën e sistemit tuaj. Megjithatë, ju mund të zgjidhni gjuhën tuaj të preferuar manualisht nga menuja 'Cilësimet > Të përgjithshme'."
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
+            "description": "Menaxhoni kohën e namazit tuaj me Waqt. Së shpejti në iOS & Android."
         }
-      }
     },
-    "contact": {
-      "title": "Na Kontaktoni",
-      "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë."
+    "hero": {
+        "badge": "Shokëtu i Besueshëm i Namazit",
+        "title": {
+            "part1": "Kurrë Mos",
+            "highlight": "Humbni",
+            "part2": "Namaz"
+        },
+        "description": "Koha e saktë e namazit, drejtimi i Qiblës dhe udhëzimi islamik në një aplikacion të bukur dhe falas.",
+        "imageAlt": "Aplikacioni WAQT i Kohës së Namazit",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Gjuhë"
+            },
+            "methods": {
+                "value": "25",
+                "label": "Metoda"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Falas"
+            }
+        }
+    },
+    "features": {
+        "title": "Gjithçka Që Ju Duhet",
+        "description": "Një shok islamik gjithëpërfshirës i projektuar për myslimanët modernë",
+        "items": {
+            "prayerTimes": {
+                "title": "Koha e Namazit dhe Kalendari",
+                "description": "Merrni kohë të sakta të namazit me numërues të kohës së mbetur dhe një pamje të plotë kalendari. Ndiqni datat gregoriane dhe hijri me oraret e integruara të namazit.",
+                "highlights": [
+                    "Numërim i kohës së mbetur në kohë reale",
+                    "25 metoda llogaritjeje",
+                    "Pamje kalendari e dyfishtë",
+                    "Kohë bazuar në vendndodhje"
+                ]
+            },
+            "qibla": {
+                "title": "Gjetësi i Qiblës dhe Më Shumë",
+                "description": "Gjeni menjëherë drejtimin drejt Mekës me busullën tonë të avancuar. Aksesoni kohën e namazit, gjurmuesin e namazeve të humbura dhe të gjitha veçoritë në një vend.",
+                "highlights": [
+                    "Busull në kohë reale",
+                    "Distanca deri në Mekë",
+                    "Paneli i kohës së namazit",
+                    "Gjurmuesi i namazeve të humbura"
+                ]
+            },
+            "quran": {
+                "title": "Kurani i Plotë",
+                "description": "Lexoni Kur'anin e Shenjtë me tipografi të bukur, përkthime dhe shënues vargjesh. Lëvizni lehtësisht përmes Xhuz dhe Sureve.",
+                "highlights": [
+                    "Teksti i plotë i Kuranit",
+                    "Shënues vargjesh",
+                    "Lëvizje përmes Xhuz",
+                    "Dizajn i bukur"
+                ]
+            },
+            "tracker": {
+                "title": "Gjurmuesi i Namazit",
+                "description": "Ndiqni namazet tuaja të humbura (Qada) me një ndërfaqe intuitive. Ndiqni namazet Fajr, Dhuhr, Asr, Maghrib, Isha dhe Witr.",
+                "highlights": [
+                    "Të gjitha llojet e namazit",
+                    "Rritje/ulje e lehtë",
+                    "Ndiqje vizuale",
+                    "Qëndroni konsistent"
+                ]
+            },
+            "share": {
+                "title": "Ndani dhe Frymëzoni",
+                "description": "Krijoni histori dhe postime të bukura islame me vargje kur'anore. Ndani besimin tuaj me sfond dhe dizajne të personalizueshme.",
+                "highlights": [
+                    "Krijues historish",
+                    "Vargje kur'anore",
+                    "Sfond të bukur",
+                    "Ndarje e lehtë"
+                ]
+            }
+        }
+    },
+    "additionalFeatures": {
+        "titlePart1": "Dhe Ka",
+        "titleHighlight": "Më Shumë",
+        "description": "Një shok islamik gjithëpërfshirës i mbushur me veçori për të mbështetur udhëtimin tuaj shpirtëror",
+        "items": {
+            "quran": {
+                "title": "Kurani i Plotë",
+                "description": "Lexoni me përkthim, faqerojtës dhe tema të shumta"
+            },
+            "calendar": {
+                "title": "Kalendari Hijri",
+                "description": "Ndiqni datat islame dhe ngjarjet speciale"
+            },
+            "mosques": {
+                "title": "Xhamitë e Afërta",
+                "description": "Gjeni xhamitë dhe vendet halal rreth jush"
+            },
+            "notifications": {
+                "title": "Njoftime të Mençura",
+                "description": "5 tinguj të ndryshëm të Adhan me njoftime të personalizuara"
+            },
+            "tracker": {
+                "title": "Gjurmuesi i Namazit",
+                "description": "Ndiqni namazet e humbura (Qada) dhe qëndroni konsistent"
+            },
+            "ramadan": {
+                "title": "Mënyra e Ramazanit",
+                "description": "Veçori speciale për muajin e bekuar"
+            }
+        }
+    },
+    "downloadButtons": {
+        "appStore": {
+            "label": "App Store",
+            "subLabel": "Shkarko në"
+        },
+        "googlePlay": {
+            "label": "Google Play",
+            "subLabel": "Merr në"
+        },
+        "huawei": {
+            "label": "AppGallery",
+            "subLabel": "Merr në",
+            "url": ""
+        }
+    },
+    "cta": {
+        "title": "Gati për të Filluar Udhëtimin Tuaj?",
+        "description": "Bashkohuni me mijëra myslimanë që u besojnë WAQT për namazet e tyre ditore dhe rritjen shpirtërore. Së shpejti në iOS dhe Android.",
+        "stats": {
+            "languages": {
+                "value": "34",
+                "label": "Gjuhë të Mbështetura"
+            },
+            "free": {
+                "value": "100%",
+                "label": "Falas për Përdorim"
+            },
+            "offline": {
+                "value": "Jashtë Linje",
+                "label": "Funksionon Kudo"
+            }
+        }
+    },
+    "footer": {
+        "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik. Falas, i bukur dhe i projektuar për myslimanët modernë.",
+        "quickLinks": {
+            "title": "Lidhje të Shpejta",
+            "support": "Mbështetje",
+            "privacy": "Politika e Privatësisë",
+            "terms": "Kushtet dhe Termat"
+        },
+        "copyright": "© {year} WAQT. Bërë me ❤️ nga"
+    },
+    "privacy": {
+        "title": "Politika e Privatësisë",
+        "backToHome": "Kthehu në Shtëpi",
+        "metadata": {
+            "title": "Politika e Privatësisë - WAQT",
+            "description": "Lexoni Politikën e Privatësisë për aplikacionin WAQT. Mësoni se si mbledhim, përdorim dhe mbrojmë informacionin tuaj personal dhe të dhënat e vendndodhjes."
+        }
+    },
+    "terms": {
+        "title": "Kushtet dhe Termat",
+        "backToHome": "Kthehu në Shtëpi",
+        "metadata": {
+            "title": "Kushtet dhe Termat - WAQT",
+            "description": "Lexoni Kushtet dhe Termat për aplikacionin WAQT. Mësoni për pronësinë intelektuale, modifikimet e shërbimit, sigurinë e të dhënave dhe përgjegjësitë e përdoruesit."
+        }
+    },
+    "support": {
+        "title": "Mbështetje",
+        "backToHome": "Kthehu në Shtëpi",
+        "metadata": {
+            "title": "Mbështetje - WAQT",
+            "description": "Pyetje të bëra shpesh dhe mbështetje për aplikacionin WAQT. Na kontaktoni për çdo pyetje."
+        },
+        "faq": {
+            "title": "Pyetje të Bëra Shpesh",
+            "description": "Gjeni përgjigjet për pyetjet më të shpeshta rreth WAQT.",
+            "items": {
+                "0": {
+                    "question": "Pse ndryshojnë kohët e namazit nga xhamia ime lokale?",
+                    "answer": "Kohët e namazit varen nga metoda e llogaritjes dhe cilësimet juridike (Medhhebi). Ju mund t'i ndryshoni këto në menunë 'Cilësimet' për t'u përshtatur me xhaminë tuaj lokale."
+                },
+                "1": {
+                    "question": "Si t'i aktivizoj ose çaktivizoj njoftimet e Ezanit?",
+                    "answer": "Shkoni te seksioni 'Njoftimet'. Ju mund të personalizoni sinjalizimet për çdo kohë namazi, duke zgjedhur midis Ezanit të plotë, një tingulli të thjeshtë ose modalitetit të heshtur."
+                },
+                "2": {
+                    "question": "Pse aplikacioni kërkon vendndodhjen time?",
+                    "answer": "Vendndodhja juaj e saktë kërkohet për të llogaritur kohët e sakta të namazit bazuar në pozicionin e diellit dhe për të përcaktuar drejtimin e saktë të Kibles për zonën tuaj."
+                },
+                "3": {
+                    "question": "Kompasi i Kibles duket i pasaktë. Çfarë duhet të bëj?",
+                    "answer": "Ju lutemi sigurohuni që GPS-i juaj të jetë i ndezur dhe të mos ketë ndërhyrje magnetike pranë pajisjes. Kalibroni kompasin duke lëvizur telefonin tuaj në formën e numrit '8'."
+                },
+                "4": {
+                    "question": "A mund ta rregulloj datën Hixhri manualisht?",
+                    "answer": "Po. Meqenëse kalendari Hixhri varet nga shikimi i hënës, mund të ketë një ndryshim prej 1-2 ditësh. Ju mund ta rregulloni datën manualisht në menunë 'Cilësimet'."
+                },
+                "5": {
+                    "question": "A punon aplikacioni pa internet?",
+                    "answer": "Po. Sapo të hapni aplikacionin dhe të shkarkohet orari mujor, ju mund t'i shikoni kohët e namazit pa lidhje interneti."
+                },
+                "6": {
+                    "question": "Si mund ta ndryshoj gjuhën e aplikacionit?",
+                    "answer": "Aplikacioni zbulon automatikisht gjuhën e sistemit tuaj. Megjithatë, ju mund të zgjidhni gjuhën tuaj të preferuar manualisht nga menuja 'Cilësimet > Të përgjithshme'."
+                }
+            }
+        },
+        "contact": {
+            "title": "Na Kontaktoni",
+            "description": "Mos hezitoni të na kontaktoni për çdo pyetje, sugjerim ose reagim. Ne jemi të lumtur t'ju ndihmojmë."
+        }
+    },
+    "guides": {
+        "nav": "Udhëzues",
+        "home": "Kreu",
+        "title": "Udhëzues për namazin",
+        "description": "Përgjigje të qarta për pyetjet që bëjnë myslimanët për kohët e namazit, kiblen dhe Ramazanin.",
+        "metaTitle": "Udhëzues për kohët e namazit, kiblen dhe Ramazanin | WAQT",
+        "metaDescription": "Pse ndryshojnë kohët e namazit, si ta gjeni kiblen, namazi në gjerësi të larta gjeografike dhe kohët e imsakut, syfyrit dhe iftarit të shpjeguara.",
+        "readingTime": "{minutes} min lexim",
+        "ctaTitle": "Kohë namazi që mund t'u besoni, kudo që të jeni",
+        "ctaDescription": "WAQT llogarit çdo namaz për vendndodhjen tuaj me 25 metoda, lëshon ezanin në kohë dhe gjen kiblen me busull të drejtpërdrejtë."
     }
-  },
-  "guides": {
-    "nav": "Udhëzues",
-    "home": "Kreu",
-    "title": "Udhëzues për namazin",
-    "description": "Përgjigje të qarta për pyetjet që bëjnë myslimanët për kohët e namazit, kiblen dhe Ramazanin.",
-    "metaTitle": "Udhëzues për kohët e namazit, kiblen dhe Ramazanin | WAQT",
-    "metaDescription": "Pse ndryshojnë kohët e namazit, si ta gjeni kiblen, namazi në gjerësi të larta gjeografike dhe kohët e imsakut, syfyrit dhe iftarit të shpjeguara.",
-    "readingTime": "{minutes} min lexim",
-    "ctaTitle": "Kohë namazi që mund t'u besoni, kudo që të jeni",
-    "ctaDescription": "WAQT llogarit çdo namaz për vendndodhjen tuaj me 25 metoda, lëshon ezanin në kohë dhe gjen kiblen me busull të drejtpërdrejtë."
-  }
 }

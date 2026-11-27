@@ -1,35 +1,44 @@
-import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from 'next'
 
-import GuideArticle from "@/app/views/guides/guide-article";
-import { GUIDE_SLUGS, getGuide } from "@/lib/guides/guides";
-import { getGuideAlternates } from "@/lib/guides/guides.metadata";
+import { setRequestLocale } from 'next-intl/server'
+
+import GuideArticle from '@/app/views/guides/guide-article'
+import { getGuide, GUIDE_SLUGS } from '@/lib/guides/guides'
+import { getGuideAlternates } from '@/lib/guides/guides.metadata'
 
 interface GuidePageParams {
-  params: Promise<{ locale: string; slug: string }>;
+    params: Promise<{ locale: string; slug: string }>
 }
 
-export const dynamicParams = false;
+export const dynamicParams = false
+
+export async function generateMetadata({
+    params,
+}: GuidePageParams): Promise<Metadata> {
+    const { locale, slug } = await params
+    const guide = getGuide(slug, locale)
+
+    return {
+        description: guide.description,
+        title: `${guide.title} | WAQT`,
+        ...getGuideAlternates(locale, `/guides/${slug}`),
+        openGraph: {
+            description: guide.description,
+            siteName: 'WAQT',
+            title: guide.title,
+            type: 'article',
+        },
+    }
+}
 
 export function generateStaticParams() {
-  return GUIDE_SLUGS.map((slug) => ({ slug }));
-}
-
-export async function generateMetadata({ params }: GuidePageParams): Promise<Metadata> {
-  const { locale, slug } = await params;
-  const guide = getGuide(slug, locale);
-
-  return {
-    title: `${guide.title} | WAQT`,
-    description: guide.description,
-    ...getGuideAlternates(locale, `/guides/${slug}`),
-    openGraph: { title: guide.title, description: guide.description, type: "article", siteName: "WAQT" },
-  };
+    return GUIDE_SLUGS.map(slug => ({ slug }))
 }
 
 export default async function GuidePage({ params }: GuidePageParams) {
-  const { locale, slug } = await params;
-  setRequestLocale(locale);
+    const { locale, slug } = await params
+    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
+    setRequestLocale(locale)
 
-  return <GuideArticle guide={getGuide(slug, locale)} />;
+    return <GuideArticle guide={getGuide(slug, locale)} />
 }

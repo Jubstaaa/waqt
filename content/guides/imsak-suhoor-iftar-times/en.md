@@ -11,7 +11,7 @@ The daily fast runs from **true dawn** to **sunset**. The Quran describes the st
 
 In practice, this means:
 
-- **The fast begins at true dawn (al-fajr al-sadiq)** — the moment a horizontal band of light spreads along the eastern horizon. This is also the start of the Fajr prayer time. Turkish speakers call it *sabah sadık*.
+- **The fast begins at true dawn (al-fajr al-sadiq)** — the moment a horizontal band of light spreads along the eastern horizon. This is also the start of the Fajr prayer time. Turkish speakers call it _sabah sadık_.
 - **The fast ends at sunset**, when the upper edge of the sun disappears below the horizon. This is the start of Maghrib, and the moment of iftar.
 
 True dawn is distinguished from "false dawn" (al-fajr al-kadhib), a faint vertical glow that appears earlier and then fades. The fast is tied to true dawn, not the false one.
@@ -20,7 +20,7 @@ Because nobody watches the horizon every morning anymore, timetables calculate d
 
 ## What "imsak" means — it depends on where you are
 
-*Imsak* literally means "to hold back" or "to abstain". The word is used everywhere, but it does not point to the same minute in every country.
+_Imsak_ literally means "to hold back" or "to abstain". The word is used everywhere, but it does not point to the same minute in every country.
 
 ### Turkey and Turkish communities abroad
 
@@ -32,18 +32,18 @@ In Southeast Asia, **Imsak is a precautionary time about 10 minutes before Subuh
 
 ### Why this matters
 
-If you move between these conventions — for example, an Indonesian student in Istanbul or a Turkish family visiting Malaysia — the word "imsak" can mislead you by about ten minutes. Always check whether your timetable's imsak *is* Fajr or comes *before* Fajr.
+If you move between these conventions — for example, an Indonesian student in Istanbul or a Turkish family visiting Malaysia — the word "imsak" can mislead you by about ten minutes. Always check whether your timetable's imsak _is_ Fajr or comes _before_ Fajr.
 
-| Convention | What "imsak" shows | When the fast actually starts |
-|---|---|---|
-| Diyanet (Turkey) | Start of Fajr | At imsak |
-| Kemenag (Indonesia), Malaysia, Singapore | About 10 min before Subuh | At Subuh |
+| Convention                               | What "imsak" shows        | When the fast actually starts |
+| ---------------------------------------- | ------------------------- | ----------------------------- |
+| Diyanet (Turkey)                         | Start of Fajr             | At imsak                      |
+| Kemenag (Indonesia), Malaysia, Singapore | About 10 min before Subuh | At Subuh                      |
 
 ## Suhoor: eat, and don't rush it
 
-Suhoor (Turkish *sahur*, Indonesian *sahur*) is the pre-dawn meal. Two themes from the Sunnah are well known:
+Suhoor (Turkish _sahur_, Indonesian _sahur_) is the pre-dawn meal. Two themes from the Sunnah are well known:
 
-- **Suhoor is encouraged.** In a hadith reported by al-Bukhari and Muslim, the Prophet ﷺ said that there is blessing (*barakah*) in suhoor.
+- **Suhoor is encouraged.** In a hadith reported by al-Bukhari and Muslim, the Prophet ﷺ said that there is blessing (_barakah_) in suhoor.
 - **It is recommended to delay it** toward the end of the night. In a narration in Sahih al-Bukhari, Zayd ibn Thabit described the gap between finishing suhoor and standing for the prayer as roughly the time it takes to recite fifty verses.
 
 Delaying suhoor does not mean eating up to the last second. A sensible approach is to finish a few minutes before your local imsak or Fajr time, especially if your calendar's method differs from your mosque's. If you wake up late and dawn has clearly arrived, scholars discuss the ruling in detail; ask your local imam rather than guessing.
@@ -68,7 +68,7 @@ Calculations usually assume a flat horizon at sea level. If you are on a high fl
 
 ### Safety margins (temkin / ihtiyat)
 
-Many authorities add a few precautionary minutes to the calculated sunset so that nobody breaks the fast too early anywhere in the city. Diyanet calls this *temkin*; in Indonesia, Kemenag applies an *ihtiyat* of about two minutes. A calendar that applies no margin will show an earlier iftar time than one that does.
+Many authorities add a few precautionary minutes to the calculated sunset so that nobody breaks the fast too early anywhere in the city. Diyanet calls this _temkin_; in Indonesia, Kemenag applies an _ihtiyat_ of about two minutes. A calendar that applies no margin will show an earlier iftar time than one that does.
 
 ### City boundaries and rounding
 

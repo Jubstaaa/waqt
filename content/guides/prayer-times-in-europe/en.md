@@ -44,11 +44,11 @@ The fraction of the night used depends on the angle of the method: the angle div
 
 Here is how the three rules compare for Berlin on 21 June (sunset about 21:33, sunrise about 04:43, a night of roughly 7 hours 10 minutes), before any mosque-specific minute adjustments:
 
-| Rule | Isha (approx.) | Fajr (approx.) |
-|---|---|---|
-| Middle of the night | 01:08 | 01:08 |
-| One-seventh of the night | 22:34 | 03:42 |
-| Angle-based (17° / 18°) | 23:35 | 02:34 |
+| Rule                     | Isha (approx.) | Fajr (approx.) |
+| ------------------------ | -------------- | -------------- |
+| Middle of the night      | 01:08          | 01:08          |
+| One-seventh of the night | 22:34          | 03:42          |
+| Angle-based (17° / 18°)  | 23:35          | 02:34          |
 
 ### Nearest latitude and nearest day
 

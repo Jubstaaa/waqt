@@ -15,12 +15,12 @@ Hal yang sama berlaku di Indonesia. Kiblat di Indonesia bukan tepat ke barat, me
 
 Beberapa arah kiblat perkiraan (diukur searah jarum jam dari utara sejati):
 
-| Kota | Arah kiblat | Kira-kira |
-|---|---|---|
-| New York | 58° | Timur laut |
-| London | 119° | Tenggara |
-| Istanbul | 152° | Selatan-tenggara |
-| Jakarta | 295° | Barat serong ke utara |
+| Kota     | Arah kiblat | Kira-kira             |
+| -------- | ----------- | --------------------- |
+| New York | 58°         | Timur laut            |
+| London   | 119°        | Tenggara              |
+| Istanbul | 152°        | Selatan-tenggara      |
+| Jakarta  | 295°        | Barat serong ke utara |
 
 Aplikasi kiblat yang baik akan menghitung semua ini untuk Anda. Yang perlu Anda pastikan adalah bagian lainnya: ke mana HP Anda sebenarnya menghadap.
 

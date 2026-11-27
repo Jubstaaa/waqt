@@ -44,11 +44,11 @@ Porsi malam yang dipakai bergantung pada sudut metode: sudut dibagi 60. Dengan s
 
 Perbandingan ketiga kaidah untuk Berlin pada 21 Juni (matahari terbenam sekitar 21.33, terbit sekitar 04.43, malam kira-kira 7 jam 10 menit), sebelum tambahan menit ihtiyat dari masjid:
 
-| Kaidah | Isya (perkiraan) | Subuh (perkiraan) |
-|---|---|---|
-| Tengah malam | 01.08 | 01.08 |
-| Sepertujuh malam | 22.34 | 03.42 |
-| Berbasis sudut (17° / 18°) | 23.35 | 02.34 |
+| Kaidah                     | Isya (perkiraan) | Subuh (perkiraan) |
+| -------------------------- | ---------------- | ----------------- |
+| Tengah malam               | 01.08            | 01.08             |
+| Sepertujuh malam           | 22.34            | 03.42             |
+| Berbasis sudut (17° / 18°) | 23.35            | 02.34             |
 
 ### Lintang terdekat dan hari terdekat
 
