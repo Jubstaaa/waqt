@@ -1,4 +1,4 @@
-import { next } from '@jubstaaa/config/eslint/next'
+import { next } from '@jubstaa/config/eslint/next'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
