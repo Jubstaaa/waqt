@@ -1,50 +1,18 @@
 name: CI
 
 on:
-    push:
-        branches: [main]
     pull_request:
-        branches: [main]
-    workflow_dispatch:
 
-concurrency:
-    group: ci-${{ github.ref }}
-    cancel-in-progress: true
+permissions:
+    contents: read
 
 jobs:
-    build:
-        runs-on: ubuntu-latest
-        steps:
-            - uses: actions/checkout@v7
-            - uses: oven-sh/setup-bun@v2
-              with:
-                  bun-version: latest
-
-            # --ignore-scripts because husky/sharp postinstalls are not needed to
-            # produce a static export and only slow the job down.
-            - run: bun install --frozen-lockfile --ignore-scripts
-            # `output: "export"` means this writes plain files to out/ — there is
-            # no server to run and nothing to containerise.
-            - run: bun run build
-            - run: bunx tsc -p worker/tsconfig.json
-            - run: bunx tsc -p app-links/tsconfig.json
-
-            # Guards before `bun run deploy`: an empty or half-written export would
-            # otherwise replace the live site. There is no out/index.html because
-            # every locale is prefixed, so /en/ is the real entry point. The page
-            # count check catches a build that silently drops locales — there are
-            # 34 locales × 4 routes, plus 404 and _not-found.
-            #
-            # The CDN grep matters most. Screenshots live in the haccoo-waqt R2 bucket, so if
-            # that base ever falls out of the bundle every image on the page 404s
-            # while the build still looks perfectly healthy. The second grep is
-            # its mirror: nothing should be requesting /images/ locally any more.
-            - name: Sanity-check the export
-              run: |
-                  test -s out/en/index.html
-                  test -s out/tr/index.html
-                  test -s out/en/support/index.html
-                  test "$(find out -name index.html | wc -l)" -ge 136
-                  grep -q 'WAQT' out/en/index.html
-                  grep -q 'cdn.haccoo.dev' out/en/index.html
-                  ! grep -rq 'src="/images/' out/
+    check:
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@1664882ede71ddc6aca9cffdf9a7e46fce56d1dc
+        with:
+            test: false
+            knip: false
+            jscpd: false
+            depcruise: false
+            scripts: |
+                verify:export

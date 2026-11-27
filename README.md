@@ -38,3 +38,20 @@ CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy
 ```sh
 CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy:app-links
 ```
+
+## Deploy
+
+A push to `main` runs
+[`Jubstaaa/deploy-actions/cloudflare-deploy`](https://github.com/Jubstaaa/deploy-actions):
+it installs, builds the static export, runs `verify:export` and hands the result
+to `wrangler deploy`. Until this existed the deploy ran from a laptop, so
+nothing recorded which commit was live.
+
+`verify:export` is a script rather than a block of shell inside the workflow
+because the thing it guards against is real: a half-written export replaces the
+live site exactly as happily as a whole one. Being a script, it also runs
+locally before you push.
+
+## License
+
+MIT
