@@ -2,6 +2,7 @@
     "name": "waqt",
     "version": "0.1.0",
     "private": true,
+    "type": "commonjs",
     "scripts": {
         "dev": "next dev",
         "build": "next build",
@@ -26,14 +27,14 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaaa/config": "github:Jubstaaa/configs#80d67f7e1374bd492a10ffdc5409d8ca51cdc723",
+        "@jubstaa/config": "^1.6.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
         "@types/node": "^20",
         "@types/react": "^19",
         "@types/react-dom": "^19",
-        "eslint": "^9",
+        "eslint": "^10",
         "eslint-config-next": "16.4.3",
         "eslint-plugin-jsx-a11y": "^6.10.2",
         "tailwindcss": "^4",
