@@ -10,7 +10,7 @@ permissions:
 
 jobs:
     deploy:
-        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@1664882ede71ddc6aca9cffdf9a7e46fce56d1dc
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@2ab539d8d52edc5455a6e36e3846d9670c9d5bfc # v1.10.1
         with:
             verify: verify:export
         secrets:

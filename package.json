@@ -31,7 +31,7 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^1.6.0",
+        "@jubstaa/config": "^2.0.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
