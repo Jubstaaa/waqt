@@ -3,12 +3,17 @@
     "version": "0.1.0",
     "private": true,
     "scripts": {
-        "dev": "next dev",
+        "audit": "bun audit --audit-level=high",
         "build": "next build",
-        "start": "next start",
-        "lint": "eslint",
         "deploy": "next build && wrangler deploy",
-        "deploy:app-links": "wrangler deploy -c app-links/wrangler.jsonc"
+        "deploy:app-links": "wrangler deploy -c app-links/wrangler.jsonc",
+        "dev": "next dev",
+        "format": "prettier . --write",
+        "format:check": "prettier . --check",
+        "lint": "eslint",
+        "start": "next start",
+        "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json && tsc -p app-links/tsconfig.json",
+        "verify:export": "sh scripts/verify-export.sh"
     },
     "dependencies": {
         "@formatjs/intl-localematcher": "^0.9.0",
@@ -26,7 +31,7 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^1.6.0",
+        "@jubstaa/config": "^2.0.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
@@ -35,7 +40,7 @@
         "@types/react-dom": "^19",
         "eslint": "^10",
         "eslint-config-next": "16.4.3",
-        "eslint-plugin-jsx-a11y": "^6.10.2",
+        "prettier": "^3.10.1",
         "tailwindcss": "^4",
         "typescript": "^5",
         "wrangler": "^4.152.0"
@@ -55,5 +60,11 @@
         "Edge >= 90",
         "iOS >= 14",
         "not dead"
-    ]
+    ],
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Jubstaaa/waqt.git"
+    },
+    "packageManager": "bun@1.4.4"
 }
