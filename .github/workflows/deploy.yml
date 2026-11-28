@@ -8,18 +8,14 @@ on:
 permissions:
     contents: read
 
+concurrency:
+    group: deploy-${{ github.workflow }}
+    cancel-in-progress: false
+
 jobs:
     deploy:
-        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@2ab539d8d52edc5455a6e36e3846d9670c9d5bfc # v1.10.1
-        with:
-            verify: verify:export
-        secrets:
-            CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-            CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-
-    app-links:
         runs-on: ubuntu-latest
-        timeout-minutes: 10
+        timeout-minutes: 20
         steps:
             - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
               with:
@@ -28,8 +24,15 @@ jobs:
               with:
                   bun-version-file: package.json
             - run: bun install --frozen-lockfile
+            - run: bun run build
+            - run: bun run verify:export
+            - uses: Jubstaaa/deploy-actions/cloudflare@478f6cf63cc24a7e830d88bb7d236057e2751e99 # v2.0.0
+              with:
+                  api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+                  account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
             - name: Deploy the app-links worker
-              env:
-                  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-                  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-              run: bunx wrangler deploy -c app-links/wrangler.jsonc
+              uses: Jubstaaa/deploy-actions/cloudflare@478f6cf63cc24a7e830d88bb7d236057e2751e99 # v2.0.0
+              with:
+                  api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+                  account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+                  config: app-links/wrangler.jsonc
