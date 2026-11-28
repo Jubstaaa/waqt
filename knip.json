@@ -1,0 +1,8 @@
+{
+    "$schema": "https://unpkg.com/knip@6/schema.json",
+    "ignoreBinaries": ["tsc"],
+    "ignoreUnresolved": [
+        "./worker-configuration.d.ts",
+        "../worker/worker-configuration.d.ts"
+    ]
+}
