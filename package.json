@@ -8,7 +8,7 @@
     "scripts": {
         "audit": "bun audit --audit-level=high",
         "build": "next build",
-        "depcruise": "depcruise app app-links i18n lib worker",
+        "depcruise": "depcruise --config .dependency-cruiser.ts app app-links i18n lib worker",
         "deploy": "next build && wrangler deploy",
         "deploy:app-links": "wrangler deploy -c app-links/wrangler.jsonc",
         "dev": "next dev",
@@ -35,7 +35,7 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.3.0",
+        "@jubstaa/config": "^3.5.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",

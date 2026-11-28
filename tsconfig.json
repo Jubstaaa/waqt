@@ -8,6 +8,7 @@
         }
     },
     "include": [
+        ".dependency-cruiser.ts",
         "prettier.config.mts",
         "eslint.config.mts",
         "next-env.d.ts",
