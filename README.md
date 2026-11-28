@@ -2,7 +2,18 @@
 
 Marketing website for Waqt, a free prayer times app for iOS, Android and Huawei AppGallery. It is a statically exported Next.js site with a landing page (features, app screenshots, store download links) plus privacy, terms and support pages, translated into 34 locales.
 
-## Stack
+## Getting started
+
+```sh
+bun install
+bun run dev
+```
+
+No environment variables are needed to build the site.
+
+## Development
+
+Built with:
 
 - Next.js 16 (App Router, `output: "export"`)
 - React 19, TypeScript
@@ -10,22 +21,27 @@ Marketing website for Waqt, a free prayer times app for iOS, Android and Huawei 
 - Tailwind CSS 4
 - Bun as package manager
 
-## Running it
-
 ```sh
-bun install
-bun run dev
 bun run build    # static export to out/
 bun run lint
 ```
-
-No environment variables are needed to build the site.
 
 ## Deployment
 
 The site is served by Cloudflare Workers static assets (`wrangler.jsonc`) on the `waqt.haccoo.dev` custom domain. `worker/index.ts` only handles the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; everything else is a file from `out/`, with headers from `public/_headers`.
 
-Deploys happen automatically through Cloudflare Workers Builds on every push to `main`, so no GitHub secret is needed. `.github/workflows/ci.yml` only builds and sanity-checks the export on every push and pull request. As a fallback, deploy by hand with:
+A push to `main` runs
+[`Jubstaaa/deploy-actions/cloudflare`](https://github.com/Jubstaaa/deploy-actions):
+it installs, builds the static export, runs `verify:export` and hands the result
+to `wrangler deploy`. Until this existed the deploy ran from a laptop, so
+nothing recorded which commit was live.
+
+`verify:export` is a script rather than a block of shell inside the workflow
+because the thing it guards against is real: a half-written export replaces the
+live site exactly as happily as a whole one. Being a script, it also runs
+locally before you push.
+
+As a fallback, deploy by hand with:
 
 ```sh
 CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy
@@ -38,19 +54,6 @@ CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy
 ```sh
 CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy:app-links
 ```
-
-## Deploy
-
-A push to `main` runs
-[`Jubstaaa/deploy-actions/cloudflare-deploy`](https://github.com/Jubstaaa/deploy-actions):
-it installs, builds the static export, runs `verify:export` and hands the result
-to `wrangler deploy`. Until this existed the deploy ran from a laptop, so
-nothing recorded which commit was live.
-
-`verify:export` is a script rather than a block of shell inside the workflow
-because the thing it guards against is real: a half-written export replaces the
-live site exactly as happily as a whole one. Being a script, it also runs
-locally before you push.
 
 ## License
 
