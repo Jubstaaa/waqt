@@ -9,42 +9,42 @@ export function cn(...inputs: ClassValue[]) {
 
 export const CDN_BASE_URL = 'https://cdn.haccoo.dev'
 
-const SCREENSHOT_LOCALES: string[] = [
+const SCREENSHOT_LOCALES = new Set<string>([
+    'am',
     'ar',
     'az',
     'bn',
     'bs',
-    'en',
-    'zh',
-    'fr',
+    'ckb',
     'de',
+    'en',
     'es',
     'fa',
+    'fr',
+    'ha',
     'hi',
     'id',
-    'ckb',
+    'it',
     'ml',
     'ms',
     'nl',
     'pt',
     'ru',
+    'so',
     'sq',
     'sw',
     'ta',
     'tr',
     'ur',
     'uz',
-    'it',
-    'am',
-    'ha',
-    'so',
-]
+    'zh',
+])
 
 export function getLocalizedImagePath(
     locale: string,
     filename: string
 ): string {
-    const imageLocale = SCREENSHOT_LOCALES.includes(locale)
+    const imageLocale = SCREENSHOT_LOCALES.has(locale)
         ? locale
         : routing.defaultLocale
 
