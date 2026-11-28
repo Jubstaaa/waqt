@@ -21,7 +21,7 @@ export function generateHreflangAlternates(
     return languages
 }
 
-export function localePath(locale: string, path: string) {
+function localePath(locale: string, path: string) {
     const cleanPath = path.startsWith('/') ? path : `/${path}`
     const suffix = cleanPath === '/' ? '/' : `${cleanPath}/`
 

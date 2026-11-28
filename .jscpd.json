@@ -1,0 +1,8 @@
+{
+    "minTokens": 60,
+    "threshold": 3,
+    "path": ["app", "app-links", "i18n", "lib", "worker"],
+    "ignore": ["**/*.d.ts"],
+    "gitignore": true,
+    "reporters": ["console"]
+}
