@@ -31,14 +31,14 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^2.0.0",
+        "@jubstaa/config": "^2.1.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
         "@types/node": "^20",
         "@types/react": "^19",
         "@types/react-dom": "^19",
-        "eslint": "^10",
+        "eslint": "^10.15.0",
         "eslint-config-next": "16.4.3",
         "prettier": "^3.10.1",
         "tailwindcss": "^4",
