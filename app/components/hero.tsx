@@ -1,15 +1,13 @@
-'use client'
-
 import { useLocale, useTranslations } from 'next-intl'
 import * as React from 'react'
 import { FaStar } from 'react-icons/fa'
 
-import { getLocalizedImagePath } from '@/lib/utils'
+import { getLocalizedImagePath } from '@/lib/cdn'
 
-import AnimatedBackground from './ui/AnimatedBackground'
-import AppScreenshot from './ui/AppScreenshot'
-import DownloadButtons from './ui/DownloadButtons'
-import StatsGrid from './ui/StatsGrid'
+import AnimatedBackground from './ui/animated-background'
+import AppScreenshot from './ui/app-screenshot'
+import DownloadButtons from './ui/download-buttons'
+import StatsGrid from './ui/stats-grid'
 
 export default function Hero() {
     const t = useTranslations('hero')

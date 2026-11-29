@@ -1,8 +1,6 @@
-'use client'
-
 import type { IconType } from 'react-icons'
 
-import { cn } from '@/lib/utils'
+import { cn } from '@/lib/cn'
 
 interface IconBadgeProps {
     className?: string

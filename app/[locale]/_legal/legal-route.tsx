@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { Suspense } from 'react'
 
-import LegalPageHeader from '@/app/components/LegalPageHeader'
+import LegalPageHeader from '@/app/components/legal-page-header'
 import {
     generateCanonicalUrl,
     generateHreflangAlternates,

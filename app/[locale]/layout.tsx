@@ -15,10 +15,11 @@ import { getDirection } from '@/i18n/direction'
 import { languageNames } from '@/i18n/language-names'
 import { routing } from '@/i18n/routing'
 import { generateCanonicalUrl } from '@/lib/hreflang'
+import { HACCOO_URL } from '@/lib/site'
 
 import '../globals.css'
-import Footer from '../components/Footer'
-import LanguageSwitcher from '../components/LanguageSwitcher'
+import Footer from '../components/footer'
+import LanguageSwitcher from '../components/language-switcher'
 
 const nunito = Nunito({
     display: 'swap',
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const t = await getTranslations({ locale, namespace: 'metadata' })
 
     return {
-        authors: [{ name: 'Haccoo', url: 'https://haccoo.dev' }],
+        authors: [{ name: 'Haccoo', url: HACCOO_URL }],
         description: t('description'),
         keywords: t.raw('keywords') as string[],
         openGraph: {

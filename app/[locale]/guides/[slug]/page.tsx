@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { setRequestLocale } from 'next-intl/server'
 
-import GuideArticle from '@/app/views/guides/guide-article'
+import GuideArticle from '@/app/[locale]/guides/_components/guide-article'
 import { getGuide, GUIDE_SLUGS } from '@/lib/guides/guides'
 import { getGuideAlternates } from '@/lib/guides/guides.metadata'
 

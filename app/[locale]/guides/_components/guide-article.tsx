@@ -1,10 +1,11 @@
 import { getTranslations } from 'next-intl/server'
 
-import DownloadButtons from '@/app/components/ui/DownloadButtons'
+import type { GuideArticleProps } from '@/lib/guides/guides.types'
+
+import DownloadButtons from '@/app/components/ui/download-buttons'
 import { getDirection } from '@/i18n/direction'
 import { generateCanonicalUrl } from '@/lib/hreflang'
-
-import type { GuideArticleProps } from './guides.types'
+import { HACCOO_URL } from '@/lib/site'
 
 import GuidesHeader from './guides-header'
 
@@ -17,7 +18,7 @@ export default async function GuideArticle({ guide }: GuideArticleProps) {
         'author': {
             '@type': 'Organization',
             'name': 'Haccoo',
-            'url': 'https://haccoo.dev',
+            'url': HACCOO_URL,
         },
         'description': guide.description,
         'headline': guide.title,
@@ -29,7 +30,7 @@ export default async function GuideArticle({ guide }: GuideArticleProps) {
         'publisher': {
             '@type': 'Organization',
             'name': 'Haccoo',
-            'url': 'https://haccoo.dev',
+            'url': HACCOO_URL,
         },
     }
 

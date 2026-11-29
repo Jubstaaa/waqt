@@ -1,9 +1,6 @@
-'use client'
-
 import type { IconType } from 'react-icons'
 
 import { useTranslations } from 'next-intl'
-import * as React from 'react'
 import {
     FaBell,
     FaBook,
@@ -13,8 +10,8 @@ import {
     FaMoon,
 } from 'react-icons/fa'
 
-import IconBadge from './ui/IconBadge'
-import SectionHeader from './ui/SectionHeader'
+import IconBadge from './ui/icon-badge'
+import SectionHeader from './ui/section-header'
 
 interface AdditionalFeature {
     color: string
@@ -24,7 +21,6 @@ interface AdditionalFeature {
 }
 
 export default function AdditionalFeatures() {
-    const ref = React.useRef(null)
     const t = useTranslations('additionalFeatures')
 
     const additionalFeatures: AdditionalFeature[] = [
@@ -67,7 +63,7 @@ export default function AdditionalFeatures() {
     ]
 
     return (
-        <section className="relative py-32 bg-background" ref={ref}>
+        <section className="relative py-32 bg-background">
             <div className="container mx-auto px-6">
                 <SectionHeader
                     description={t('description')}

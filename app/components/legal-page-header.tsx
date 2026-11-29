@@ -6,7 +6,7 @@ import { useSearchParams } from 'next/navigation'
 import { FaArrowLeft } from 'react-icons/fa'
 
 import { Link } from '@/i18n/navigation'
-import { CDN_BASE_URL } from '@/lib/utils'
+import { CDN_BASE_URL } from '@/lib/cdn'
 
 interface LegalPageHeaderProps {
     namespace: 'privacy' | 'support' | 'terms'

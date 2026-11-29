@@ -20,7 +20,7 @@ Built with:
 - next-intl for localized routes and messages (`messages/*.json`)
 - Tailwind CSS 4
 - marked and yaml render the markdown in `content/` (guides in `content/guides/<slug>/<locale>.md` with YAML frontmatter `title` and `description`, quote values that contain a colon; the privacy and terms text in `content/legal/<page>/en.md`)
-- Vitest for the content loaders
+- Vitest for the shared helpers and content loaders
 - Bun as package manager
 
 ```sh
@@ -28,6 +28,12 @@ bun run build    # static export to out/
 bun run lint
 bun run test
 ```
+
+Layout:
+
+- `app/components/` kebab-case components (`ui/` holds the small shared ones), `app/[locale]/guides/_components/` the guide views
+- `lib/` helpers by responsibility: `cn.ts`, `cdn.ts` (CDN URL and localized screenshots), `site.ts` (origins and contact email), `hreflang.ts`, `guides/`
+- `i18n/` routing and navigation
 
 ## Deployment
 
