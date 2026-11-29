@@ -1,5 +1,5 @@
 ---
-title: Almanya'da Yatsı ve İmsak Vakti: Avrupa'da Namaz Vakitleri
+title: "Almanya'da Yatsı ve İmsak Vakti: Avrupa'da Namaz Vakitleri"
 description: Yazın Almanya, Hollanda, İngiltere ve İskandinavya'da yatsı ve imsak neden hesaplanamaz? Gecenin 1/7'si, gecenin yarısı ve açı bazlı yöntemler.
 ---
 

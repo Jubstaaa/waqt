@@ -1,5 +1,5 @@
 ---
-title: İmsak, Sahur ve İftar Vakitleri: Oruç Ne Zaman Başlar?
+title: 'İmsak, Sahur ve İftar Vakitleri: Oruç Ne Zaman Başlar?'
 description: Oruç ne zaman başlar, ne zaman biter? Diyanet'te imsak ne demek, iftar saatleri takvimden takvime neden farklı ve sahura nasıl hazırlanılır?
 ---
 
