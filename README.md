@@ -19,11 +19,14 @@ Built with:
 - React 19, TypeScript
 - next-intl for localized routes and messages (`messages/*.json`)
 - Tailwind CSS 4
+- marked renders the markdown in `content/` (guides and the privacy and terms text in `content/legal/<page>/en.md`)
+- Vitest for the content loaders
 - Bun as package manager
 
 ```sh
 bun run build    # static export to out/
 bun run lint
+bun run test
 ```
 
 ## Deployment
