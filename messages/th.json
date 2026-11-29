@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - เวลาละหมาดและแนวทางอิสลาม",
             "description": "คู่หูที่คุณไว้วางใจสำหรับเวลาละหมาดที่แม่นยำ ทิศกิบลัต และแนวทางอิสลาม",
-            "type": "website",
             "locale": "th_TH"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - เวลาละหมาดและแนวทางอิสลาม",
             "description": "จัดการเวลาละหมาดของคุณด้วย Waqt พร้อมใช้งานบน iOS, Android และ Huawei AppGallery"
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - नमाज़ समय और इस्लामी मार्गदर्शन",
             "description": "सटीक नमाज़ समय, क़िबला दिशा और इस्लामी मार्गदर्शन के लिए आपका विश्वसनीय साथी।",
-            "type": "website",
             "locale": "hi_IN"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - नमाज़ समय और इस्लामी मार्गदर्शन",
             "description": "Waqt के साथ अपने नमाज़ समय को प्रबंधित करें। जल्द ही iOS और Android पर।"
         }

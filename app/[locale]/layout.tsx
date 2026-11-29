@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             locale: t('openGraph.locale'),
             siteName: 'WAQT',
             title: t('openGraph.title'),
-            type: t('openGraph.type') as 'website',
+            type: 'website',
             url: generateCanonicalUrl(locale, '/'),
         },
         robots: {
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
         title: t('title'),
         twitter: {
-            card: t('twitter.card') as 'summary_large_image',
+            card: 'summary_large_image',
             description: t('twitter.description'),
             title: t('twitter.title'),
         },

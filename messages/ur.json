@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - نماز کے اوقات اور اسلامی رہنمائی",
             "description": "درست نماز کے اوقات، قبلہ کی سمت اور اسلامی رہنمائی کے لیے آپ کا قابل اعتماد ساتھی۔",
-            "type": "website",
             "locale": "ur_PK"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - نماز کے اوقات اور اسلامی رہنمائی",
             "description": "Waqt کے ساتھ اپنے نماز کے اوقات کو منظم کریں۔ جلد iOS اور Android پر۔"
         }

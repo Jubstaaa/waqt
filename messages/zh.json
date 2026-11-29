@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - 礼拜时间和伊斯兰指导",
             "description": "您值得信赖的准确礼拜时间、朝向方向和伊斯兰指导的伙伴。",
-            "type": "website",
             "locale": "zh_CN"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - 礼拜时间和伊斯兰指导",
             "description": "使用 Waqt 管理您的礼拜时间。即将在 iOS 和 Android 上推出。"
         }

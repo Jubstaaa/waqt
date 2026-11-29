@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Waktu Solat & Panduan Islam",
             "description": "Rakan terpercaya anda untuk masa solat yang tepat, arah Qibla, dan panduan Islam.",
-            "type": "website",
             "locale": "ms_MY"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Waktu Solat & Panduan Islam",
             "description": "Urus waktu solat anda dengan Waqt. Akan datang di iOS & Android."
         }

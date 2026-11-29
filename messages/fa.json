@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - اوقات نماز و راهنمای اسلامی",
             "description": "همراه قابل اعتماد شما برای اوقات نماز دقیق، جهت قبله و راهنمای اسلامی.",
-            "type": "website",
             "locale": "fa_IR"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - اوقات نماز و راهنمای اسلامی",
             "description": "اوقات نماز خود را با Waqt مدیریت کنید. به زودی در iOS و Android."
         }

@@ -17,11 +17,9 @@
         "openGraph": {
             "title": "WAQT - أوقات الصلاة والإرشاد الإسلامي",
             "description": "رفيقك الموثوق لأوقات الصلاة الدقيقة، اتجاه القبلة، والإرشاد الإسلامي.",
-            "type": "website",
             "locale": "ar_SA"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - أوقات الصلاة والإرشاد الإسلامي",
             "description": "أتقن أوقات صلاتك مع Waqt. قريباً على iOS و Android."
         }

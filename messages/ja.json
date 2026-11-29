@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - 礼拝時間＆イスラムガイダンス",
             "description": "正確な礼拝時間、キブラの方向、イスラムガイダンスのための信頼できるパートナーです。",
-            "type": "website",
             "locale": "ja_JP"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - 礼拝時間＆イスラムガイダンス",
             "description": "Waqtで礼拝時間をマスターしましょう。iOS、Android、Huawei AppGalleryで利用可能です。"
         }

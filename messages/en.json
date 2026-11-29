@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Prayer Times & Islamic Guidance",
             "description": "Your trusted companion for accurate prayer times, Qibla direction, and Islamic guidance.",
-            "type": "website",
             "locale": "en_US"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Prayer Times & Islamic Guidance",
             "description": "Master your prayer times with Waqt. Available on iOS, Android & Huawei AppGallery."
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Heures de Prière et Guide Islamique",
             "description": "Votre compagnon de confiance pour des heures de prière précises, la direction de la Qibla et les conseils islamiques.",
-            "type": "website",
             "locale": "fr_FR"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Heures de Prière et Guide Islamique",
             "description": "Maîtrisez vos heures de prière avec Waqt. Bientôt sur iOS et Android."
         }

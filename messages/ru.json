@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Время Намаза и Исламское Руководство",
             "description": "Ваш надежный спутник для точного времени намаза, направления Киблы и исламского руководства.",
-            "type": "website",
             "locale": "ru_RU"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Время Намаза и Исламское Руководство",
             "description": "Управляйте временем намаза с Waqt. Скоро на iOS и Android."
         }

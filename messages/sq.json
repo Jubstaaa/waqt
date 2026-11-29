@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
             "description": "Shokëtu i besueshëm për kohë të sakta të namazit, drejtimin e Qiblës dhe udhëzimin islamik.",
-            "type": "website",
             "locale": "sq_AL"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Koha e Namazit dhe Udhëzuesi Islamik",
             "description": "Menaxhoni kohën e namazit tuaj me Waqt. Së shpejti në iOS & Android."
         }

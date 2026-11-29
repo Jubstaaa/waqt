@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - د لمانځه وختونه او اسلامي لارښود",
             "description": "د دقیقو لمانځه وختونو، قبلې لور او اسلامي لارښود لپاره ستاسو د باور وړ ملګری.",
-            "type": "website",
             "locale": "ps_AF"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - د لمانځه وختونه او اسلامي لارښود",
             "description": "د وخت (WAQT) سره خپل د لمانځه وختونه تنظیم کړئ. په iOS، Android او Huawei AppGallery کې شتون لري."
         }
