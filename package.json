@@ -2,10 +2,12 @@
     "name": "waqt",
     "version": "0.1.0",
     "private": true,
-    "type": "module",
-    "engines": {
-        "node": ">=26"
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Jubstaaa/waqt.git"
     },
+    "license": "MIT",
+    "type": "module",
     "scripts": {
         "audit": "bun audit --audit-level=high",
         "build": "next build",
@@ -22,6 +24,14 @@
         "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json && tsc -p app-links/tsconfig.json",
         "verify:export": "sh scripts/verify-export.sh"
     },
+    "browserslist": [
+        "Chrome >= 90",
+        "Firefox >= 90",
+        "Safari >= 14",
+        "Edge >= 90",
+        "iOS >= 14",
+        "not dead"
+    ],
     "dependencies": {
         "@formatjs/intl-localematcher": "^0.9.0",
         "clsx": "^2.1.1",
@@ -36,11 +46,11 @@
         "tailwind-merge": "^3.4.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.5.0",
+        "@jubstaa/config": "^3.7.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
-        "@types/node": "^20",
+        "@types/node": "^26",
         "@types/react": "^19",
         "@types/react-dom": "^19",
         "dependency-cruiser": "^18.8.0",
@@ -53,6 +63,10 @@
         "typescript": "npm:@typescript/typescript6@^6.0.2",
         "wrangler": "^4.152.0"
     },
+    "packageManager": "bun@1.4.4",
+    "engines": {
+        "node": ">=26"
+    },
     "ignoreScripts": [
         "sharp",
         "unrs-resolver"
@@ -60,19 +74,5 @@
     "trustedDependencies": [
         "sharp",
         "unrs-resolver"
-    ],
-    "browserslist": [
-        "Chrome >= 90",
-        "Firefox >= 90",
-        "Safari >= 14",
-        "Edge >= 90",
-        "iOS >= 14",
-        "not dead"
-    ],
-    "license": "MIT",
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Jubstaaa/waqt.git"
-    },
-    "packageManager": "bun@1.4.4"
+    ]
 }
