@@ -7,6 +7,7 @@ import {
     generateCanonicalUrl,
     generateHreflangAlternates,
 } from '@/lib/hreflang'
+import { jsonLdScript } from '@/lib/site'
 import { FAQ_INDEXES } from '@/lib/support'
 
 import LegalPageHeader from '../../components/legal-page-header'
@@ -56,7 +57,7 @@ export default async function SupportPage({
     return (
         <div className="min-h-screen bg-background">
             <script
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+                dangerouslySetInnerHTML={{ __html: jsonLdScript(faqJsonLd) }}
                 type="application/ld+json"
             />
 
