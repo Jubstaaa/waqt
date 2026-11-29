@@ -1,5 +1,5 @@
 ---
-title: Jadwal Sholat di Eropa: Waktu Subuh dan Isya di Musim Panas
+title: 'Jadwal Sholat di Eropa: Waktu Subuh dan Isya di Musim Panas'
 description: Mengapa Subuh dan Isya sulit dihitung di Belanda, Jerman, Inggris dan Skandinavia saat musim panas, serta cara kerja kaidah 1/7 malam dan sudut.
 ---
 

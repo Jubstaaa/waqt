@@ -1,14 +1,15 @@
 import { marked } from 'marked'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { parse } from 'yaml'
 
 import { routing } from '@/i18n/routing'
 
 import type { Guide, GuideMeta } from './guides.types'
 
 const CONTENT_DIR = join(process.cwd(), 'content', 'guides')
-
-export const GUIDE_LOCALES = ['en', 'tr', 'ar', 'id']
+const FENCE = '---\n'
+const WORDS_PER_MINUTE = 200
 
 export const GUIDE_SLUGS = [
     'why-prayer-times-differ',
@@ -17,10 +18,22 @@ export const GUIDE_SLUGS = [
     'imsak-suhoor-iftar-times',
 ]
 
-const WORDS_PER_MINUTE = 200
+export const GUIDE_LOCALES: string[] = routing.locales.filter(locale =>
+    GUIDE_SLUGS.every(slug =>
+        existsSync(join(CONTENT_DIR, slug, `${locale}.md`))
+    )
+)
 
 export function getGuide(slug: string, locale: string) {
-    return parseGuide(slug, getGuideLocale(locale))
+    const guideLocale = getGuideLocale(locale)
+    return parseGuideSource(
+        readFileSync(join(CONTENT_DIR, slug, `${guideLocale}.md`), 'utf8'),
+        {
+            locale: guideLocale,
+            origin: `content/guides/${slug}/${guideLocale}.md`,
+            slug,
+        }
+    )
 }
 
 export function getGuideLocale(locale: string) {
@@ -39,28 +52,24 @@ export function getGuides(locale: string): GuideMeta[] {
     })
 }
 
-function parseGuide(slug: string, locale: string): Guide {
-    const source = readFileSync(join(CONTENT_DIR, slug, `${locale}.md`), 'utf8')
-    const [, frontmatter, body] =
-        /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(source) ?? []
-    if (!frontmatter || body === undefined)
-        throw new Error(
-            `content/guides/${slug}/${locale}.md has no frontmatter`
-        )
+export function parseGuideSource(
+    source: string,
+    { locale, origin, slug }: { locale: string; origin: string; slug: string }
+): Guide {
+    const end = source.indexOf(`\n${FENCE}`)
+    if (!source.startsWith(FENCE) || end === -1)
+        throw new Error(`${origin} has no frontmatter`)
 
-    const fields = Object.fromEntries(
-        frontmatter.split('\n').map(line => {
-            const index = line.indexOf(':')
-            return [line.slice(0, index).trim(), line.slice(index + 1).trim()]
-        })
-    )
+    const body = source.slice(end + FENCE.length + 1)
+    const fields: unknown = parse(source.slice(FENCE.length, end))
 
     const required = (name: string): string => {
-        const value = fields[name]
-        if (value === undefined)
-            throw new Error(
-                `content/guides/${slug}/${locale}.md has no ${name}`
-            )
+        const value: unknown =
+            typeof fields === 'object' && fields !== null
+                ? Reflect.get(fields, name)
+                : undefined
+        if (typeof value !== 'string')
+            throw new TypeError(`${origin} has no ${name}`)
 
         return value
     }
@@ -71,9 +80,19 @@ function parseGuide(slug: string, locale: string): Guide {
         locale,
         readingMinutes: Math.max(
             1,
-            Math.round(body.split(/\s+/).length / WORDS_PER_MINUTE)
+            Math.round(countWords(body, locale) / WORDS_PER_MINUTE)
         ),
         slug,
         title: required('title'),
     }
+}
+
+function countWords(text: string, locale: string) {
+    let count = 0
+    for (const { isWordLike } of new Intl.Segmenter(locale, {
+        granularity: 'word',
+    }).segment(text))
+        if (isWordLike) count++
+
+    return count
 }
