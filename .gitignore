@@ -44,3 +44,7 @@ next-env.d.ts
 /public/images/
 /public/logo.png
 .wrangler
+
+# local agent files
+.mcp.json
+.claude
