@@ -10,8 +10,6 @@ interface AppScreenshotProps {
     src: string
 }
 
-const IMAGE_SIZES = '(max-width: 640px) 320px, (max-width: 768px) 384px, 448px'
-
 export default function AppScreenshot({
     alt,
     className,
@@ -40,8 +38,6 @@ export default function AppScreenshot({
                         fetchPriority={priority ? 'high' : 'auto'}
                         fill
                         priority={priority}
-                        quality={80}
-                        sizes={IMAGE_SIZES}
                         src={src}
                     />
                 </div>

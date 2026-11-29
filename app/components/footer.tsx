@@ -5,8 +5,8 @@ import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
 import { FaEnvelope, FaInstagram, FaTiktok } from 'react-icons/fa'
 
+import logo from '@/app/assets/logo.webp'
 import { Link } from '@/i18n/navigation'
-import { CDN_BASE_URL } from '@/lib/cdn'
 import { CONTACT_EMAIL, HACCOO_URL } from '@/lib/site'
 
 const SOCIAL_LINK_CLASS =
@@ -47,7 +47,7 @@ function FooterBrand() {
                         alt="WAQT"
                         className="w-full h-full object-contain"
                         height={48}
-                        src={`${CDN_BASE_URL}/logo.png`}
+                        src={logo}
                         width={48}
                     />
                 </div>
