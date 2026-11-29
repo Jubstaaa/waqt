@@ -1,6 +1,4 @@
-'use client'
-
-import { cn } from '@/lib/utils'
+import { cn } from '@/lib/cn'
 
 interface Stat {
     label: string

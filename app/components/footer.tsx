@@ -6,7 +6,8 @@ import { useSearchParams } from 'next/navigation'
 import { FaEnvelope, FaInstagram, FaTiktok } from 'react-icons/fa'
 
 import { Link } from '@/i18n/navigation'
-import { CDN_BASE_URL } from '@/lib/utils'
+import { CDN_BASE_URL } from '@/lib/cdn'
+import { CONTACT_EMAIL, HACCOO_URL } from '@/lib/site'
 
 export default function Footer() {
     const searchParams = useSearchParams()
@@ -64,7 +65,7 @@ export default function Footer() {
                             <a
                                 aria-label="Email"
                                 className="w-12 h-12 bg-neutral-800 hover:bg-waqt-primary rounded-xl flex items-center justify-center text-neutral-400 hover:text-white transition-all"
-                                href="mailto:info@haccoo.dev">
+                                href={`mailto:${CONTACT_EMAIL}`}>
                                 <FaEnvelope className="w-5 h-5" />
                             </a>
                         </div>
@@ -113,7 +114,7 @@ export default function Footer() {
                             {t('copyright', { year: currentYear })}{' '}
                             <Link
                                 className="text-waqt-primary hover:text-waqt-green-accent underline"
-                                href="https://haccoo.dev"
+                                href={HACCOO_URL}
                                 rel="noopener noreferrer"
                                 target="_blank">
                                 Haccoo

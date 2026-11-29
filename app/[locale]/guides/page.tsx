@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-import GuidesList from '@/app/views/guides/guides-list'
+import GuidesList from '@/app/[locale]/guides/_components/guides-list'
 import { getGuideAlternates } from '@/lib/guides/guides.metadata'
 
 export async function generateMetadata({

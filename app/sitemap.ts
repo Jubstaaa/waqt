@@ -4,47 +4,44 @@ import { routing } from '@/i18n/routing'
 import { GUIDE_LOCALES, GUIDE_SLUGS } from '@/lib/guides/guides'
 import { generateCanonicalUrl } from '@/lib/hreflang'
 
-const lastModifiedDate = new Date('2025-05-01')
-const guidesModifiedDate = new Date('2026-10-26')
-
 export const dynamic = 'force-static'
 
+type Entry = MetadataRoute.Sitemap[number]
+
+const LEGAL_PAGES = ['/privacy', '/terms', '/support']
+const GUIDE_PAGES = ['/guides', ...GUIDE_SLUGS.map(slug => `/guides/${slug}`)]
+
 export default function sitemap(): MetadataRoute.Sitemap {
-    const sitemapEntries: MetadataRoute.Sitemap = []
-
-    routing.locales.forEach(locale => {
-        sitemapEntries.push({
-            changeFrequency: 'daily',
-            lastModified: lastModifiedDate,
-            priority: 1.0,
-            url: generateCanonicalUrl(locale, '/'),
-        })
+    const lastModified = new Date()
+    const entry = (
+        locale: string,
+        route: string,
+        rest: Pick<Entry, 'changeFrequency' | 'priority'>
+    ): Entry => ({
+        lastModified,
+        url: generateCanonicalUrl(locale, route),
+        ...rest,
     })
 
-    const legalPages = ['/privacy', '/terms', '/support']
-    routing.locales.forEach(locale => {
-        legalPages.forEach(route => {
-            sitemapEntries.push({
-                changeFrequency: 'monthly',
-                lastModified: guidesModifiedDate,
-                priority: 0.8,
-                url: generateCanonicalUrl(locale, route),
-            })
-        })
-    })
-
-    GUIDE_LOCALES.forEach(locale => {
-        ;['/guides', ...GUIDE_SLUGS.map(slug => `/guides/${slug}`)].forEach(
-            route => {
-                sitemapEntries.push({
+    return [
+        ...routing.locales.map(locale =>
+            entry(locale, '/', { changeFrequency: 'daily', priority: 1 })
+        ),
+        ...routing.locales.flatMap(locale =>
+            LEGAL_PAGES.map(route =>
+                entry(locale, route, {
                     changeFrequency: 'monthly',
-                    lastModified: guidesModifiedDate,
                     priority: 0.8,
-                    url: generateCanonicalUrl(locale, route),
                 })
-            }
-        )
-    })
-
-    return sitemapEntries
+            )
+        ),
+        ...GUIDE_LOCALES.flatMap(locale =>
+            GUIDE_PAGES.map(route =>
+                entry(locale, route, {
+                    changeFrequency: 'monthly',
+                    priority: 0.8,
+                })
+            )
+        ),
+    ]
 }

@@ -1,14 +1,12 @@
-'use client'
-
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import * as React from 'react'
 
-import { CDN_BASE_URL } from '@/lib/utils'
+import { CDN_BASE_URL } from '@/lib/cdn'
 
-import AnimatedBackground from './ui/AnimatedBackground'
-import DownloadButtons from './ui/DownloadButtons'
-import StatsGrid from './ui/StatsGrid'
+import AnimatedBackground from './ui/animated-background'
+import DownloadButtons from './ui/download-buttons'
+import StatsGrid from './ui/stats-grid'
 
 export default function CTA() {
     const t = useTranslations('cta')

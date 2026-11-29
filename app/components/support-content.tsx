@@ -5,12 +5,12 @@ import * as React from 'react'
 import { useState } from 'react'
 import { FaChevronDown, FaChevronUp, FaEnvelope } from 'react-icons/fa'
 
+import { CONTACT_EMAIL } from '@/lib/site'
+
 interface FAQItem {
     answer: string
     question: string
 }
-
-const CONTACT_EMAIL = 'info@haccoo.dev'
 
 export default function SupportContent() {
     const t = useTranslations('support')

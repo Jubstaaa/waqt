@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl'
 import * as React from 'react'
 import { SiAppgallery, SiAppstore, SiGoogleplay } from 'react-icons/si'
 
-import { cn } from '@/lib/utils'
+import { cn } from '@/lib/cn'
 
 interface DownloadButtonsProps {
     className?: string

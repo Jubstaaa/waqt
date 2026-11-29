@@ -1,8 +1,8 @@
 import { getTranslations } from 'next-intl/server'
 
-import { Link } from '@/i18n/navigation'
+import type { GuidesHeaderProps } from '@/lib/guides/guides.types'
 
-import type { GuidesHeaderProps } from './guides.types'
+import { Link } from '@/i18n/navigation'
 
 export default async function GuidesHeader({
     current,

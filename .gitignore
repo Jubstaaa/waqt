@@ -40,7 +40,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Screenshots and the logo live in the haccoo-waqt R2 bucket, not here — see lib/utils.ts.
+# Screenshots and the logo live in the haccoo-waqt R2 bucket, not here — see lib/cdn.ts.
 /public/images/
 /public/logo.png
 .wrangler

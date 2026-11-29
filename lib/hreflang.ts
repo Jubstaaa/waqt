@@ -1,6 +1,6 @@
 import { routing } from '@/i18n/routing'
 
-const baseUrl = 'https://waqt.haccoo.dev'
+import { SITE_URL } from './site'
 
 export function generateCanonicalUrl(locale: string, path: string) {
     return localeUrl(locale, path)
@@ -29,5 +29,5 @@ function localePath(locale: string, path: string) {
 }
 
 function localeUrl(locale: string, path: string) {
-    return `${baseUrl}${localePath(locale, path)}`
+    return `${SITE_URL}${localePath(locale, path)}`
 }

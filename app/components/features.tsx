@@ -1,9 +1,6 @@
-'use client'
-
 import type { IconType } from 'react-icons'
 
 import { useLocale, useTranslations } from 'next-intl'
-import * as React from 'react'
 import {
     FaBook,
     FaChartBar,
@@ -13,11 +10,11 @@ import {
     FaShareAlt,
 } from 'react-icons/fa'
 
-import { getLocalizedImagePath } from '@/lib/utils'
+import { getLocalizedImagePath } from '@/lib/cdn'
 
-import AppScreenshot from './ui/AppScreenshot'
-import IconBadge from './ui/IconBadge'
-import SectionHeader from './ui/SectionHeader'
+import AppScreenshot from './ui/app-screenshot'
+import IconBadge from './ui/icon-badge'
+import SectionHeader from './ui/section-header'
 
 interface Feature {
     color: string
@@ -35,7 +32,6 @@ interface FeatureCardProps {
 }
 
 export default function Features() {
-    const ref = React.useRef(null)
     const t = useTranslations('features')
     const locale = useLocale()
 
@@ -113,7 +109,7 @@ export default function Features() {
     ]
 
     return (
-        <section className="relative py-32 bg-background" ref={ref}>
+        <section className="relative py-32 bg-background">
             <SectionHeader description={t('description')} title={t('title')} />
 
             <div className="container mx-auto px-6">
@@ -130,15 +126,13 @@ export default function Features() {
 }
 
 function FeatureCard({ feature, index }: FeatureCardProps) {
-    const ref = React.useRef(null)
     const isEven = index % 2 === 1
 
     return (
         <div
             className={`grid lg:grid-cols-2 gap-12 items-center mb-32 ${
                 isEven ? 'lg:flex-row-reverse' : ''
-            }`}
-            ref={ref}>
+            }`}>
             <div className={`${isEven ? 'lg:order-2' : ''} space-y-6`}>
                 <IconBadge
                     gradientColor={feature.color}

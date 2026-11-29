@@ -9,8 +9,8 @@ import {
     generateHreflangAlternates,
 } from '@/lib/hreflang'
 
-import LegalPageHeader from '../../components/LegalPageHeader'
-import SupportContent from '../../components/SupportContent'
+import LegalPageHeader from '../../components/legal-page-header'
+import SupportContent from '../../components/support-content'
 
 export async function generateMetadata({
     params,
