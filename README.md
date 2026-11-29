@@ -19,8 +19,8 @@ Built with:
 - React 19, TypeScript
 - next-intl for localized routes and messages (`messages/*.json`)
 - Tailwind CSS 4
-- marked and yaml render the markdown guides in `content/guides/<slug>/<locale>.md` (YAML frontmatter with `title` and `description`; quote values that contain a colon)
-- Vitest for the content loader
+- marked and yaml render the markdown in `content/` (guides in `content/guides/<slug>/<locale>.md` with YAML frontmatter `title` and `description`, quote values that contain a colon; the privacy and terms text in `content/legal/<page>/en.md`)
+- Vitest for the content loaders
 - Bun as package manager
 
 ```sh
