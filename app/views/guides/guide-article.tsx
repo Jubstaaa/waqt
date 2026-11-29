@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server'
 
 import DownloadButtons from '@/app/components/ui/DownloadButtons'
-import { rtlLocales } from '@/i18n/routing'
+import { getDirection } from '@/i18n/direction'
 import { generateCanonicalUrl } from '@/lib/hreflang'
 
 import type { GuideArticleProps } from './guides.types'
@@ -50,7 +50,7 @@ export default async function GuideArticle({ guide }: GuideArticleProps) {
                 <article
                     className="prose max-w-none"
                     dangerouslySetInnerHTML={{ __html: guide.html }}
-                    dir={rtlLocales.includes(guide.locale) ? 'rtl' : 'ltr'}
+                    dir={getDirection(guide.locale)}
                     lang={guide.locale}
                 />
                 <section className="mt-16 rounded-3xl bg-waqt-primary/10 border border-waqt-primary/30 p-6 md:p-10 text-center">
