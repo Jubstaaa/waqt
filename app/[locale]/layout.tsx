@@ -11,7 +11,9 @@ import { Nunito } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import * as React from 'react'
 
-import { routing, rtlLocales } from '@/i18n/routing'
+import { getDirection } from '@/i18n/direction'
+import { languageNames } from '@/i18n/language-names'
+import { routing } from '@/i18n/routing'
 import { generateCanonicalUrl } from '@/lib/hreflang'
 
 import '../globals.css'
@@ -83,14 +85,14 @@ export default async function LocaleLayout({ children, params }: Props) {
 
     const messages = await getMessages()
 
-    const dir = rtlLocales.includes(locale) ? 'rtl' : 'ltr'
+    const dir = getDirection(locale)
 
     return (
         <html dir={dir} lang={locale}>
             <body className={`${nunito.variable} antialiased`}>
                 <NextIntlClientProvider messages={messages}>
                     <React.Suspense fallback={null}>
-                        <LanguageSwitcher />
+                        <LanguageSwitcher dir={dir} names={languageNames} />
                     </React.Suspense>
                     {children}
                     <React.Suspense fallback={null}>
