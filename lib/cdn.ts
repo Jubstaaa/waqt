@@ -1,6 +1,6 @@
 import { routing } from '@/i18n/routing'
 
-export const CDN_BASE_URL = 'https://cdn.haccoo.dev'
+const CDN_BASE_URL = 'https://cdn.haccoo.dev'
 
 const NO_SCREENSHOTS = new Set<string>(['ja', 'ko', 'nb', 'ps', 'sv', 'th'])
 

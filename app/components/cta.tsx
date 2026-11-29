@@ -2,7 +2,7 @@ import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import * as React from 'react'
 
-import { CDN_BASE_URL } from '@/lib/cdn'
+import logo from '@/app/assets/logo.webp'
 
 import AnimatedBackground from './ui/animated-background'
 import DownloadButtons from './ui/download-buttons'
@@ -31,7 +31,7 @@ export default function CTA() {
                             alt="WAQT"
                             className="w-full h-full object-contain"
                             height={96}
-                            src={`${CDN_BASE_URL}/logo.png`}
+                            src={logo}
                             width={96}
                         />
                     </div>

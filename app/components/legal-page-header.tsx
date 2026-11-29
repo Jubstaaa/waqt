@@ -5,8 +5,8 @@ import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
 import { FaArrowLeft } from 'react-icons/fa'
 
+import logo from '@/app/assets/logo.webp'
 import { Link } from '@/i18n/navigation'
-import { CDN_BASE_URL } from '@/lib/cdn'
 
 interface LegalPageHeaderProps {
     namespace: 'privacy' | 'support' | 'terms'
@@ -40,7 +40,7 @@ export default function LegalPageHeader({
                                 alt="WAQT Logo"
                                 className="w-full h-full object-contain"
                                 height={64}
-                                src={`${CDN_BASE_URL}/logo.png`}
+                                src={logo}
                                 width={64}
                             />
                         </div>
