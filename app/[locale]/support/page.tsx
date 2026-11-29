@@ -3,11 +3,11 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { Suspense } from 'react'
 
-import { routing } from '@/i18n/routing'
 import {
     generateCanonicalUrl,
     generateHreflangAlternates,
 } from '@/lib/hreflang'
+import { FAQ_INDEXES } from '@/lib/support'
 
 import LegalPageHeader from '../../components/LegalPageHeader'
 import SupportContent from '../../components/SupportContent'
@@ -20,18 +20,10 @@ export async function generateMetadata({
     const { locale } = await params
     const t = await getTranslations({ locale, namespace: 'support.metadata' })
 
-    const hreflangAlternates = generateHreflangAlternates('/support')
-
     return {
         alternates: {
             canonical: generateCanonicalUrl(locale, '/support'),
-            languages: {
-                ...hreflangAlternates,
-                'x-default': generateCanonicalUrl(
-                    routing.defaultLocale,
-                    '/support'
-                ),
-            },
+            languages: generateHreflangAlternates('/support'),
         },
         description: t('description'),
         title: t('title'),
@@ -46,17 +38,14 @@ export default async function SupportPage({
     const { locale } = await params
     const t = await getTranslations({ locale, namespace: 'support' })
 
-    const faqItems = []
-    for (let i = 0; i < 7; i++) {
-        faqItems.push({
-            '@type': 'Question',
-            'acceptedAnswer': {
-                '@type': 'Answer',
-                'text': t(`faq.items.${i}.answer`),
-            },
-            'name': t(`faq.items.${i}.question`),
-        })
-    }
+    const faqItems = FAQ_INDEXES.map(index => ({
+        '@type': 'Question',
+        'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': t(`faq.items.${index}.answer`),
+        },
+        'name': t(`faq.items.${index}.question`),
+    }))
 
     const faqJsonLd = {
         '@context': 'https://schema.org',
