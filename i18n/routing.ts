@@ -46,5 +46,3 @@ export const routing = defineRouting({
         'th',
     ],
 })
-
-export const rtlLocales: string[] = ['ar', 'fa', 'ur', 'ckb', 'ps']

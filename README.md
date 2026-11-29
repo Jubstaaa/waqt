@@ -19,7 +19,7 @@ Built with:
 - React 19, TypeScript
 - next-intl for localized routes and messages (`messages/*.json`)
 - Tailwind CSS 4
-- marked renders the markdown in `content/` (guides and the privacy and terms text in `content/legal/<page>/en.md`)
+- marked and yaml render the markdown in `content/` (guides in `content/guides/<slug>/<locale>.md` with YAML frontmatter `title` and `description`, quote values that contain a colon; the privacy and terms text in `content/legal/<page>/en.md`)
 - Vitest for the shared helpers and content loaders
 - Bun as package manager
 

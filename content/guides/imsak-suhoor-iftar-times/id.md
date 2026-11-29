@@ -1,5 +1,5 @@
 ---
-title: Jadwal Imsak, Sahur dan Buka Puasa: Penjelasan Lengkap
+title: 'Jadwal Imsak, Sahur dan Buka Puasa: Penjelasan Lengkap'
 description: Kapan puasa dimulai dan berakhir? Apa itu Imsak, kenapa jadwal Maghrib bisa beda 1–2 menit antar kalender, dan tips mengatur sahur selama Ramadan.
 ---
 

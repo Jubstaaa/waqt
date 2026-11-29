@@ -1,5 +1,5 @@
 ---
-title: Prayer Times in Europe: Fajr and Isha at High Latitudes
+title: 'Prayer Times in Europe: Fajr and Isha at High Latitudes'
 description: Why Fajr and Isha are hard to calculate in Germany, the UK, the Netherlands and Scandinavia in summer, and how 1/7, middle-of-night and angle rules work.
 ---
 
