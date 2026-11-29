@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
             "description": "Mshirika wako wa kuaminika kwa nyakati sahihi za swala, mwelekeo wa Qibla, na mwongozo wa kiislamu.",
-            "type": "website",
             "locale": "sw_KE"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Nyakati za Swala na Mwongozo wa Kiislamu",
             "description": "Simamia nyakati za swala zako na Waqt. Hivi karibuni kwenye iOS & Android."
         }

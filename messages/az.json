@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
             "description": "Dəqiq namaz vaxtları, Qiblə istiqaməti və İslami təlimat üçün etibarlı yoldaşınız.",
-            "type": "website",
             "locale": "az_AZ"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Namaz Vaxtları və İslami Təlimat",
             "description": "Waqt ilə namaz vaxtlarınızı idarə edin. Tezliklə iOS və Android-də."
         }

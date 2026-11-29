@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - کاتی نوێژ و ڕێنمایی ئیسلامی",
             "description": "هاورێی دڵسۆزەکەت بۆ کاتی نوێژی ورد، ئاراستەی قیبلە و ڕێنمایی ئیسلامی.",
-            "type": "website",
             "locale": "ckb"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - کاتی نوێژ و ڕێنمایی ئیسلامی",
             "description": "کاتی نوێژەکانت بە Waqt بەڕێوەبەر. بەزووی لە iOS و Android."
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
             "description": "Vaš pouzdani pratilac za tačna vremena namaza, smjer Kible i islamski vodič.",
-            "type": "website",
             "locale": "bs_BA"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Vrijeme Namaza i Islamski Vodič",
             "description": "Upravljajte svojim vremenom namaza sa Waqt. Uskoro na iOS i Android."
         }

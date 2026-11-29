@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Waqtiga Salaadda iyo Hanuunka Islaamiga",
             "description": "Saaxiibkaaga aamin ah ee waqtiga salaadda saxda ah, jihada Qibla, iyo hanuunka islaamiga.",
-            "type": "website",
             "locale": "so_SO"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Waqtiga Salaadda iyo Hanuunka Islaamiga",
             "description": "Maamul waqtiga salaaddadaada adoo adeegsanaya Waqt. Waa la heli doonaa dhowaan iOS iyo Android."
         }

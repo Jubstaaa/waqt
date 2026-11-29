@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
             "description": "Abokin ku na aminci don madaidaicin lokutan salla, shugaban Qibla, da jagorar musulunci.",
-            "type": "website",
             "locale": "ha_NG"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Lokutan Salla da Jagorar Musulunci",
             "description": "Sarrafa lokutan sallarku tare da Waqt. Ana samuwa nan ba da jimawa ba akan iOS da Android."
         }

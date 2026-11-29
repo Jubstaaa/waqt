@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Bönetider och islamisk vägledning",
             "description": "Din pålitliga följeslagare för exakta bönetider, Qibla-riktning och islamisk vägledning.",
-            "type": "website",
             "locale": "sv_SE"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Bönetider och islamisk vägledning",
             "description": "Bemästra dina bönetider med Waqt. Tillgänglig på iOS, Android och Huawei AppGallery."
         }

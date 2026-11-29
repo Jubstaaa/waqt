@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - የጸሎት ጊዜያት እና የእስላም መሪነት",
             "description": "ትክክለኛ የጸሎት ጊዜያት፣ ቅብላ አቅጣጫ እና የእስላም መሪነት ለሚሆን አስተማማኝ ጓደኛዎ።",
-            "type": "website",
             "locale": "am_ET"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - የጸሎት ጊዜያት እና የእስላም መሪነት",
             "description": "በ Waqt የጸሎት ጊዜዎችዎን ይቆጣጠሩ። በቅርቡ በ iOS እና Android ላይ።"
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - নামাজের সময় এবং ইসলামী নির্দেশিকা",
             "description": "সঠিক নামাজের সময়, কিবলা দিক এবং ইসলামী নির্দেশিকার জন্য আপনার বিশ্বস্ত সঙ্গী।",
-            "type": "website",
             "locale": "bn_BD"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - নামাজের সময় এবং ইসলামী নির্দেশিকা",
             "description": "Waqt দিয়ে আপনার নামাজের সময় পরিচালনা করুন। শীঘ্রই iOS এবং Android এ।"
         }

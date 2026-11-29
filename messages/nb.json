@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Bønnetider og islamsk veiledning",
             "description": "Din pålitelige følgesvenn for nøyaktige bønnetider, Qibla-retning og islamsk veiledning.",
-            "type": "website",
             "locale": "nb_NO"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Bønnetider og islamsk veiledning",
             "description": "Mestre bønnetidene dine med Waqt. Tilgjengelig på iOS, Android og Huawei AppGallery."
         }

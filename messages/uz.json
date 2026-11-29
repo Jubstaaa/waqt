@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Namoz Vaqtlari va Islomiy Yo'riqnoma",
             "description": "Aniq namoz vaqtlari, Qibla yo'nalishi va islomiy yo'riqnoma uchun ishonchli hamrohingiz.",
-            "type": "website",
             "locale": "uz_UZ"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Namoz Vaqtlari va Islomiy Yo'riqnoma",
             "description": "Waqt bilan namoz vaqtlaringizni boshqaring. Tez orada iOS va Android'da."
         }

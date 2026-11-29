@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Horários de Oração e Guia Islâmico",
             "description": "Seu companheiro confiável para horários de oração precisos, direção da Qibla e orientação islâmica.",
-            "type": "website",
             "locale": "pt_PT"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Horários de Oração e Guia Islâmico",
             "description": "Gerencie seus horários de oração com Waqt. Em breve no iOS e Android."
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Gebedstijden & Islamitische Gids",
             "description": "Je betrouwbare metgezel voor nauwkeurige gebedstijden, Qibla-richting en islamitische begeleiding.",
-            "type": "website",
             "locale": "nl_NL"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Gebedstijden & Islamitische Gids",
             "description": "Beheer je gebedstijden met Waqt. Binnenkort op iOS & Android."
         }

@@ -18,11 +18,9 @@
         "openGraph": {
             "title": "WAQT - Namaz Vakitleri ve İslami Rehberlik",
             "description": "Doğru namaz vakitleri, Kıble yönü ve İslami rehberlik için güvenilir arkadaşınız.",
-            "type": "website",
             "locale": "tr_TR"
         },
         "twitter": {
-            "card": "summary_large_image",
             "title": "WAQT - Namaz Vakitleri ve İslami Rehberlik",
             "description": "Waqt ile namaz vakitlerinizi yönetin. Yakında iOS ve Android'de."
         }
