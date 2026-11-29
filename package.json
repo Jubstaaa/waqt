@@ -49,7 +49,7 @@
         "yaml": "^2.9.1"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.9.0",
+        "@jubstaa/config": "^3.11.0",
         "@tailwindcss/postcss": "^4",
         "@tailwindcss/typography": "^0.5.19",
         "@types/negotiator": "^0.6.5",
