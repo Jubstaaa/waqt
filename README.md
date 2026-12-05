@@ -50,6 +50,8 @@ because the thing it guards against is real: a half-written export replaces the
 live site exactly as happily as a whole one. Being a script, it also runs
 locally before you push.
 
+Pull requests run the quality gate (with `verify:export`) and Lighthouse CI. Lighthouse CI (`bun run lighthouse` after a build; `lighthouserc.json`) audits the English and Arabic home pages, the guides index, a guide, the support page and the privacy page from `out/`, and fails below 0.9 for performance, 0.95 for accessibility and best practices, and 1 for SEO. CI runs it through the shared `lighthouse` workflow of deploy-actions, one parallel job per page.
+
 As a fallback, deploy by hand with:
 
 ```sh
