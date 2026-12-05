@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 
 import { getTranslations } from 'next-intl/server'
-import { Suspense } from 'react'
 
 import LegalPageHeader from '@/app/components/legal-page-header'
 import {
@@ -40,9 +39,7 @@ export function createLegalRoute(page: LegalPage) {
 
             return (
                 <div className="min-h-screen bg-background">
-                    <Suspense>
-                        <LegalPageHeader namespace={page} title={t('title')} />
-                    </Suspense>
+                    <LegalPageHeader namespace={page} title={t('title')} />
 
                     <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
                         <div className="max-w-4xl mx-auto">

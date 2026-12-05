@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 
 import { getTranslations } from 'next-intl/server'
-import { Suspense } from 'react'
 
 import LegalPageHeader from '@/app/components/legal-page-header'
 import SupportContent from '@/app/components/support-content'
@@ -60,9 +59,7 @@ export default async function SupportPage({
                 type="application/ld+json"
             />
 
-            <Suspense>
-                <LegalPageHeader namespace="support" title={t('title')} />
-            </Suspense>
+            <LegalPageHeader namespace="support" title={t('title')} />
 
             <SupportContent />
         </div>
