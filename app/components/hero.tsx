@@ -1,6 +1,6 @@
+import { Star } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import * as React from 'react'
-import { FaStar } from 'react-icons/fa'
 
 import { getLocalizedImagePath } from '@/lib/cdn'
 
@@ -30,7 +30,7 @@ export default function Hero() {
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
                         <div className="text-center lg:text-left space-y-8">
                             <div className="inline-flex items-center gap-2 px-4 py-2 bg-waqt-primary/10 rounded-full text-waqt-primary font-semibold text-sm mb-4">
-                                <FaStar className="w-4 h-4" />
+                                <Star className="w-4 h-4" />
                                 <span>{t('badge')}</span>
                             </div>
 
@@ -76,7 +76,7 @@ export default function Hero() {
                             />
 
                             <div className="absolute -top-8 -right-8 w-20 h-20 bg-waqt-primary/20 rounded-2xl backdrop-blur-sm flex items-center justify-center">
-                                <FaStar className="w-10 h-10 text-waqt-primary" />
+                                <Star className="w-10 h-10 text-waqt-primary" />
                             </div>
                         </div>
                     </div>

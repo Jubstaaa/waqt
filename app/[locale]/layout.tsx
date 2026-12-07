@@ -89,7 +89,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     const dir = getDirection(locale)
 
     return (
-        <html dir={dir} lang={locale}>
+        <html className="dark" dir={dir} lang={locale}>
             <body className={`${nunito.variable} antialiased`}>
                 <NextIntlClientProvider messages={messages}>
                     <React.Suspense fallback={null}>

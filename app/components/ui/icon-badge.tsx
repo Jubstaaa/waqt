@@ -1,11 +1,11 @@
-import type { IconType } from 'react-icons'
+import type { LucideIcon } from 'lucide-react'
 
-import { cn } from '@/lib/cn'
+import { cn } from 'cn'
 
 interface IconBadgeProps {
     className?: string
     gradientColor: string
-    icon: IconType
+    icon: LucideIcon
     size?: 'large' | 'medium' | 'small'
 }
 

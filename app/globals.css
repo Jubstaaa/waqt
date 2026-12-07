@@ -1,4 +1,8 @@
 @import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
 @plugin "@tailwindcss/typography";
 
 :root {
@@ -48,6 +52,23 @@
     /* Prose Colors */
     --prose-text: #d1d5db;
     --prose-heading: #ecf0ee;
+
+    /* shadcn/ui tokens mapped to the Waqt palette */
+    --card: var(--surface);
+    --card-foreground: var(--foreground);
+    --popover: var(--surface);
+    --popover-foreground: var(--foreground);
+    --primary: var(--waqt-primary);
+    --primary-foreground: var(--background);
+    --secondary: var(--border-light);
+    --secondary-foreground: var(--foreground);
+    --muted: var(--border-light);
+    --muted-foreground: var(--foreground-secondary);
+    --accent: var(--border-light);
+    --accent-foreground: var(--foreground);
+    --destructive: #ef4444;
+    --input: var(--border);
+    --ring: var(--waqt-primary);
 }
 
 @theme inline {
@@ -61,6 +82,21 @@
     --color-foreground-secondary: var(--foreground-secondary);
     --color-border: var(--border);
     --color-border-light: var(--border-light);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
 
     --color-qibla-primary: var(--qibla-primary);
 
