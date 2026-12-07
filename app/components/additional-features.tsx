@@ -1,14 +1,7 @@
-import type { IconType } from 'react-icons'
+import type { LucideIcon } from 'lucide-react'
 
+import { Bell, BookOpen, Calendar, ChartBar, MapPin, Moon } from 'lucide-react'
 import { useTranslations } from 'next-intl'
-import {
-    FaBell,
-    FaBook,
-    FaCalendarAlt,
-    FaChartBar,
-    FaMapMarkerAlt,
-    FaMoon,
-} from 'react-icons/fa'
 
 import IconBadge from './ui/icon-badge'
 import SectionHeader from './ui/section-header'
@@ -16,7 +9,7 @@ import SectionHeader from './ui/section-header'
 interface AdditionalFeature {
     color: string
     description: string
-    icon: IconType
+    icon: LucideIcon
     title: string
 }
 
@@ -27,37 +20,37 @@ export default function AdditionalFeatures() {
         {
             color: 'from-gradient-green-from to-gradient-green-to',
             description: t('items.quran.description'),
-            icon: FaBook,
+            icon: BookOpen,
             title: t('items.quran.title'),
         },
         {
             color: 'from-gradient-yellow-from to-gradient-yellow-to',
             description: t('items.calendar.description'),
-            icon: FaCalendarAlt,
+            icon: Calendar,
             title: t('items.calendar.title'),
         },
         {
             color: 'from-gradient-teal-from to-gradient-teal-to',
             description: t('items.mosques.description'),
-            icon: FaMapMarkerAlt,
+            icon: MapPin,
             title: t('items.mosques.title'),
         },
         {
             color: 'from-gradient-orange-from to-gradient-orange-to',
             description: t('items.notifications.description'),
-            icon: FaBell,
+            icon: Bell,
             title: t('items.notifications.title'),
         },
         {
             color: 'from-gradient-blue-from to-gradient-blue-to',
             description: t('items.tracker.description'),
-            icon: FaChartBar,
+            icon: ChartBar,
             title: t('items.tracker.title'),
         },
         {
             color: 'from-gradient-purple-from to-gradient-purple-to',
             description: t('items.ramadan.description'),
-            icon: FaMoon,
+            icon: Moon,
             title: t('items.ramadan.title'),
         },
     ]

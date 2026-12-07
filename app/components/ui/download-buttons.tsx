@@ -1,10 +1,10 @@
-'use client'
-
+import {
+    SiAppgallery,
+    SiAppstore,
+    SiGoogleplay,
+} from '@icons-pack/react-simple-icons'
+import { cn } from 'cn'
 import { useTranslations } from 'next-intl'
-import * as React from 'react'
-import { SiAppgallery, SiAppstore, SiGoogleplay } from 'react-icons/si'
-
-import { cn } from '@/lib/cn'
 
 interface DownloadButtonsProps {
     className?: string
@@ -37,10 +37,6 @@ export default function DownloadButtons({
 
     const iconSize = size === 'large' ? 'w-7 h-7' : 'w-6 h-6'
 
-    const handleClick = React.useCallback((url: string) => {
-        window.open(url, '_blank', 'noopener,noreferrer')
-    }, [])
-
     const buttons = [
         {
             icon: SiAppstore,
@@ -68,17 +64,17 @@ export default function DownloadButtons({
                 'flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center',
                 className
             )}>
-            {buttons.map((button, index) => (
-                <button
+            {buttons.map(button => (
+                <a
                     className={cn(
                         baseStyles,
                         variantStyles[variant],
                         sizeStyles[size]
                     )}
-                    key={index}
-                    onClick={() => {
-                        handleClick(button.url)
-                    }}>
+                    href={button.url}
+                    key={button.url}
+                    rel="noopener noreferrer"
+                    target="_blank">
                     <button.icon className={iconSize} />
                     {layout === 'detailed' ? (
                         <div className="text-left">
@@ -96,7 +92,7 @@ export default function DownloadButtons({
                     ) : (
                         <span>{button.label}</span>
                     )}
-                </button>
+                </a>
             ))}
         </div>
     )

@@ -1,7 +1,7 @@
+import { ArrowLeft } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { Suspense } from 'react'
-import { FaArrowLeft } from 'react-icons/fa'
 
 import logo from '@/app/assets/logo.webp'
 import HideWhenEmbedded from '@/app/components/hide-when-embedded'
@@ -21,7 +21,7 @@ export default function LegalPageHeader({
         <Link
             className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-6 md:mb-8 group"
             href="/">
-            <FaArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
             <span>{t('backToHome')}</span>
         </Link>
     )

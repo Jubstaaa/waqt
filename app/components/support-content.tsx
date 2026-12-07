@@ -1,5 +1,5 @@
+import { ChevronDown, ChevronUp, Mail } from 'lucide-react'
 import { useTranslations } from 'next-intl'
-import { FaChevronDown, FaChevronUp, FaEnvelope } from 'react-icons/fa'
 
 import { CONTACT_EMAIL } from '@/lib/site'
 import { FAQ_INDEXES } from '@/lib/support'
@@ -28,8 +28,8 @@ export default function SupportContent() {
                                     <span className="font-bold text-foreground text-lg flex-1">
                                         {t(`faq.items.${index}.question`)}
                                     </span>
-                                    <FaChevronDown className="w-5 h-5 text-foreground-secondary shrink-0 group-open:hidden" />
-                                    <FaChevronUp className="hidden w-5 h-5 text-waqt-primary shrink-0 group-open:block" />
+                                    <ChevronDown className="w-5 h-5 text-foreground-secondary shrink-0 group-open:hidden" />
+                                    <ChevronUp className="hidden w-5 h-5 text-waqt-primary shrink-0 group-open:block" />
                                 </summary>
                                 <div className="px-6 pb-5 pt-0">
                                     <p className="text-foreground-secondary leading-relaxed">
@@ -53,7 +53,7 @@ export default function SupportContent() {
                         className="inline-flex items-center gap-4 bg-surface rounded-2xl border border-border p-6 md:p-8 hover:border-waqt-primary transition-colors"
                         href={`mailto:${CONTACT_EMAIL}`}>
                         <span className="w-12 h-12 shrink-0 bg-waqt-primary/15 rounded-xl flex items-center justify-center">
-                            <FaEnvelope className="w-5 h-5 text-waqt-primary" />
+                            <Mail className="w-5 h-5 text-waqt-primary" />
                         </span>
                         <span className="text-lg font-bold text-foreground break-all">
                             {CONTACT_EMAIL}

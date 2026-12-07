@@ -4,5 +4,8 @@
     "ignoreUnresolved": [
         "./worker-configuration.d.ts",
         "../worker/worker-configuration.d.ts"
-    ]
+    ],
+    "ignoreIssues": {
+        "components/ui/**": ["exports"]
+    }
 }

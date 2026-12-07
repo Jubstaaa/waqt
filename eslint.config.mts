@@ -3,5 +3,8 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
     globalIgnores(['worker/worker-configuration.d.ts']),
-    ...next({ tsconfigRootDir: import.meta.dirname }),
+    ...next({
+        generated: ['components/ui/**'],
+        tsconfigRootDir: import.meta.dirname,
+    }),
 ])

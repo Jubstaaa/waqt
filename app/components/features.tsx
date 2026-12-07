@@ -1,14 +1,14 @@
-import type { IconType } from 'react-icons'
+import type { LucideIcon } from 'lucide-react'
 
-import { useLocale, useTranslations } from 'next-intl'
 import {
-    FaBook,
-    FaChartBar,
-    FaCheckCircle,
-    FaClock,
-    FaCompass,
-    FaShareAlt,
-} from 'react-icons/fa'
+    BookOpen,
+    ChartBar,
+    CircleCheck,
+    Clock,
+    Compass,
+    Share2,
+} from 'lucide-react'
+import { useLocale, useTranslations } from 'next-intl'
 
 import { getLocalizedImagePath } from '@/lib/cdn'
 
@@ -20,7 +20,7 @@ interface Feature {
     color: string
     description: string
     highlights: string[]
-    icon: IconType
+    icon: LucideIcon
     id: number
     image: string
     title: string
@@ -45,7 +45,7 @@ export default function Features() {
                 t('items.prayerTimes.highlights.2'),
                 t('items.prayerTimes.highlights.3'),
             ],
-            icon: FaClock,
+            icon: Clock,
             id: 1,
             image: getLocalizedImagePath(locale, 'in-app-image-2.webp'),
             title: t('items.prayerTimes.title'),
@@ -59,7 +59,7 @@ export default function Features() {
                 t('items.qibla.highlights.2'),
                 t('items.qibla.highlights.3'),
             ],
-            icon: FaCompass,
+            icon: Compass,
             id: 2,
             image: getLocalizedImagePath(locale, 'in-app-image-3.webp'),
             title: t('items.qibla.title'),
@@ -73,7 +73,7 @@ export default function Features() {
                 t('items.quran.highlights.2'),
                 t('items.quran.highlights.3'),
             ],
-            icon: FaBook,
+            icon: BookOpen,
             id: 3,
             image: getLocalizedImagePath(locale, 'in-app-image-4.webp'),
             title: t('items.quran.title'),
@@ -87,7 +87,7 @@ export default function Features() {
                 t('items.tracker.highlights.2'),
                 t('items.tracker.highlights.3'),
             ],
-            icon: FaChartBar,
+            icon: ChartBar,
             id: 4,
             image: getLocalizedImagePath(locale, 'in-app-image-5.webp'),
             title: t('items.tracker.title'),
@@ -101,7 +101,7 @@ export default function Features() {
                 t('items.share.highlights.2'),
                 t('items.share.highlights.3'),
             ],
-            icon: FaShareAlt,
+            icon: Share2,
             id: 5,
             image: getLocalizedImagePath(locale, 'in-app-image-6.webp'),
             title: t('items.share.title'),
@@ -153,7 +153,7 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
                         <li
                             className="flex items-center gap-3 text-foreground"
                             key={idx}>
-                            <FaCheckCircle className="w-6 h-6 text-waqt-primary shrink-0" />
+                            <CircleCheck className="w-6 h-6 text-waqt-primary shrink-0" />
                             <span className="font-semibold">{highlight}</span>
                         </li>
                     ))}

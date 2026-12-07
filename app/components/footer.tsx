@@ -1,9 +1,10 @@
 'use client'
 
+import { SiInstagram, SiTiktok } from '@icons-pack/react-simple-icons'
+import { Mail } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
-import { FaEnvelope, FaInstagram, FaTiktok } from 'react-icons/fa'
 
 import logo from '@/app/assets/logo.webp'
 import { Link } from '@/i18n/navigation'
@@ -64,7 +65,7 @@ function FooterBrand() {
                     href="https://www.tiktok.com/@haccoo.dev"
                     rel="noopener noreferrer"
                     target="_blank">
-                    <FaTiktok className="w-5 h-5" />
+                    <SiTiktok className="w-5 h-5" />
                 </a>
                 <a
                     aria-label="Instagram"
@@ -72,14 +73,14 @@ function FooterBrand() {
                     href="https://www.instagram.com/haccoo.dev"
                     rel="noopener noreferrer"
                     target="_blank">
-                    <FaInstagram className="w-5 h-5" />
+                    <SiInstagram className="w-5 h-5" />
                 </a>
 
                 <a
                     aria-label="Email"
                     className={SOCIAL_LINK_CLASS}
                     href={`mailto:${CONTACT_EMAIL}`}>
-                    <FaEnvelope className="w-5 h-5" />
+                    <Mail className="w-5 h-5" />
                 </a>
             </div>
         </div>
