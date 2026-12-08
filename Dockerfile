@@ -11,4 +11,4 @@ RUN ln -s bun /usr/local/bin/bunx \
     && install -d -o node -g node /app/node_modules /app/.next
 USER node
 ENTRYPOINT ["sh", "-c", "bun install --frozen-lockfile && exec \"$@\"", "--"]
-CMD ["bun", "run", "dev", "-H", "0.0.0.0", "-p", "3000"]
+CMD ["bun", "run", "dev"]
