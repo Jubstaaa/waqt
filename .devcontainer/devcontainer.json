@@ -1,0 +1,6 @@
+{
+    "name": "waqt",
+    "dockerComposeFile": "../compose.yaml",
+    "service": "dev",
+    "workspaceFolder": "/app"
+}
