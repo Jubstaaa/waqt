@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
     gate:
-        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@b6f549b2d8c919fbab2c20120e10f535bb47a3c0 # v6.2.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@9aa13499d2d2d49bc3994a87456b7347c8bf4ffc # v7.0.0
         with:
             node-version-file: .node-version
             scripts: |
@@ -21,12 +21,13 @@ jobs:
 
     smoke:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@b6f549b2d8c919fbab2c20120e10f535bb47a3c0 # v6.2.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@9aa13499d2d2d49bc3994a87456b7347c8bf4ffc # v7.0.0
         with:
             node-version-file: .node-version
             build-script: build
-            start-command: bunx serve@14 out -l 3000
-            base-urls: http://localhost:3000
+            start-command: bunx serve@14 out -l 3001
+            start-url: http://localhost:3001
+            base-urls: https://localhost:3000
             paths: |
                 /en/
                 /ar/
@@ -37,7 +38,7 @@ jobs:
 
     lighthouse:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@b6f549b2d8c919fbab2c20120e10f535bb47a3c0 # v6.2.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@9aa13499d2d2d49bc3994a87456b7347c8bf4ffc # v7.0.0
         with:
             node-version-file: .node-version
 
