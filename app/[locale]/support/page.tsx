@@ -4,10 +4,7 @@ import { getTranslations } from 'next-intl/server'
 
 import LegalPageHeader from '@/app/components/legal-page-header'
 import SupportContent from '@/app/components/support-content'
-import {
-    generateCanonicalUrl,
-    generateHreflangAlternates,
-} from '@/lib/hreflang'
+import { pageAlternates } from '@/lib/hreflang'
 import { jsonLdScript } from '@/lib/site'
 import { FAQ_INDEXES } from '@/lib/support'
 
@@ -20,10 +17,7 @@ export async function generateMetadata({
     const t = await getTranslations({ locale, namespace: 'support.metadata' })
 
     return {
-        alternates: {
-            canonical: generateCanonicalUrl(locale, '/support'),
-            languages: generateHreflangAlternates('/support'),
-        },
+        ...pageAlternates(locale, '/support'),
         description: t('description'),
         title: t('title'),
     }

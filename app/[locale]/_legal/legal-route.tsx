@@ -3,10 +3,8 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 
 import LegalPageHeader from '@/app/components/legal-page-header'
-import {
-    generateCanonicalUrl,
-    generateHreflangAlternates,
-} from '@/lib/hreflang'
+import { routing } from '@/i18n/routing'
+import { pageAlternates } from '@/lib/hreflang'
 import { getLegalHtml, type LegalPage } from '@/lib/legal'
 
 interface Props {
@@ -25,10 +23,8 @@ export function createLegalRoute(page: LegalPage) {
             })
 
             return {
-                alternates: {
-                    canonical: generateCanonicalUrl(locale, path),
-                    languages: generateHreflangAlternates(path),
-                },
+                // The legal text exists in English only (lib/legal.ts).
+                ...pageAlternates(locale, path, [routing.defaultLocale]),
                 description: t('description'),
                 title: t('title'),
             }

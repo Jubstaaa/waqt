@@ -2,11 +2,7 @@ import type { Metadata } from 'next'
 
 import { setRequestLocale } from 'next-intl/server'
 
-import { routing } from '@/i18n/routing'
-import {
-    generateCanonicalUrl,
-    generateHreflangAlternates,
-} from '@/lib/hreflang'
+import { pageAlternates } from '@/lib/hreflang'
 
 import AdditionalFeatures from '../components/additional-features'
 import CTA from '../components/cta'
@@ -20,17 +16,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
     const { locale } = await params
 
-    const hreflangAlternates = generateHreflangAlternates('/')
-
-    return {
-        alternates: {
-            canonical: generateCanonicalUrl(locale, '/'),
-            languages: {
-                ...hreflangAlternates,
-                'x-default': generateCanonicalUrl(routing.defaultLocale, '/'),
-            },
-        },
-    }
+    return pageAlternates(locale, '/')
 }
 
 export default async function Home({
