@@ -15,7 +15,7 @@ flowchart LR
     links --> wellknown[.well-known association files]
 ```
 
-A Next.js static export with next-intl, served by Workers static assets. `worker/index.ts` handles only the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; headers come from `public/_headers`. Guides and legal text are markdown in `content/`, rendered at build time with marked and yaml.
+A Next.js static export with next-intl, served by Workers static assets. `worker/index.ts` handles only the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; headers come from `public/_headers`. Guides and legal text are markdown in `content/`, rendered at build time with marked; guide frontmatter is read with vfile-matter and checked with zod.
 
 - `app-links/` is a separate Worker that serves the Universal Links and App Links documents for `com.haccoo.waqt` and answers every other path with a 307 to the site. It is separate because Apple requires the association file with a 200 and no redirect.
 - Guide frontmatter (`title`, `description`) is YAML: quote values that contain a colon.
@@ -32,15 +32,13 @@ This installs the dependencies inside the container and serves the site on http:
 
 No environment variables are needed to build the site.
 
-## Development
+Run the same checks as the CI quality gate (format check, lint, typecheck, test, knip, jscpd, depcruise, build and `verify:export`) with:
 
 ```sh
 docker compose run --rm dev bun run verify
 ```
 
-`verify` runs format check, lint, typecheck, test, knip, jscpd, depcruise, build and `verify:export`, in the order of the CI quality gate. Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse needs a browser and runs in CI on pull requests.
-
-`verify:export` is a script, not workflow shell, because a half-written export replaces the live site as happily as a whole one, and a script also runs locally.
+Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse needs a browser and runs in CI on pull requests.
 
 ## Deployment
 
