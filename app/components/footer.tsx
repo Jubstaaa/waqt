@@ -1,10 +1,7 @@
-'use client'
-
 import { SiInstagram, SiTiktok } from '@icons-pack/react-simple-icons'
 import { Mail } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
-import { useSearchParams } from 'next/navigation'
 
 import logo from '@/app/assets/logo.webp'
 import { Link } from '@/i18n/navigation'
@@ -17,15 +14,8 @@ const QUICK_LINK_CLASS =
     'text-neutral-300 hover:text-waqt-primary transition-colors underline decoration-transparent hover:decoration-current'
 
 export default function Footer() {
-    const searchParams = useSearchParams()
-    const isEmbedded = searchParams.has('embedded')
-
-    if (isEmbedded) {
-        return null
-    }
-
     return (
-        <footer className="relative bg-neutral-900 border-t border-neutral-800">
+        <footer className="relative bg-neutral-900 border-t border-neutral-800 embedded:hidden">
             <div className="container mx-auto px-6 py-16">
                 <div className="grid md:grid-cols-3 gap-12 mb-12">
                     <FooterBrand />

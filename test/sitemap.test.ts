@@ -9,7 +9,9 @@ describe('sitemap', () => {
 
     it('lists home, legal and guide pages with canonical urls', () => {
         const guidePages = GUIDE_LOCALES.length * (1 + GUIDE_SLUGS.length)
-        expect(entries).toHaveLength(routing.locales.length * 4 + guidePages)
+        expect(entries).toHaveLength(
+            routing.locales.length * 2 + 2 + guidePages
+        )
         expect(new Set(entries.map(entry => entry.url)).size).toBe(
             entries.length
         )
@@ -19,6 +21,13 @@ describe('sitemap', () => {
         expect(entries.map(entry => entry.url)).toContain(
             'https://waqt.haccoo.dev/tr/guides/how-to-find-qibla/'
         )
+    })
+
+    it('lists the English-only legal pages once, under the default locale', () => {
+        const urls = entries.map(entry => entry.url)
+        expect(urls).toContain('https://waqt.haccoo.dev/en/privacy/')
+        expect(urls).not.toContain('https://waqt.haccoo.dev/tr/privacy/')
+        expect(urls).toContain('https://waqt.haccoo.dev/tr/support/')
     })
 
     it('keeps the priorities and change frequencies per page type', () => {

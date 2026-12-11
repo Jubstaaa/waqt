@@ -1,15 +1,18 @@
 import { marked } from 'marked'
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { parse } from 'yaml'
+import { VFile } from 'vfile'
+import { matter } from 'vfile-matter'
+import { z } from 'zod'
 
 import { routing } from '@/i18n/routing'
 
 import type { Guide, GuideMeta } from './guides.types'
 
 const CONTENT_DIR = join(process.cwd(), 'content', 'guides')
-const FENCE = '---\n'
 const WORDS_PER_MINUTE = 200
+
+const Frontmatter = z.object({ description: z.string(), title: z.string() })
 
 export const GUIDE_SLUGS = [
     'why-prayer-times-differ',
@@ -56,26 +59,18 @@ export function parseGuideSource(
     source: string,
     { locale, origin, slug }: { locale: string; origin: string; slug: string }
 ): Guide {
-    const end = source.indexOf(`\n${FENCE}`)
-    if (!source.startsWith(FENCE) || end === -1)
-        throw new Error(`${origin} has no frontmatter`)
+    const file = new VFile(source)
+    matter(file, { strip: true })
+    const fields = Frontmatter.safeParse(file.data.matter)
+    if (!fields.success)
+        throw new Error(
+            `${origin} has invalid frontmatter: ${z.prettifyError(fields.error)}`
+        )
 
-    const body = source.slice(end + FENCE.length + 1)
-    const fields: unknown = parse(source.slice(FENCE.length, end))
-
-    const required = (name: string): string => {
-        const value: unknown =
-            typeof fields === 'object' && fields !== null
-                ? Reflect.get(fields, name)
-                : undefined
-        if (typeof value !== 'string')
-            throw new TypeError(`${origin} has no ${name}`)
-
-        return value
-    }
+    const body = String(file)
 
     return {
-        description: required('description'),
+        description: fields.data.description,
         html: marked.parse(body, { async: false }),
         locale,
         readingMinutes: Math.max(
@@ -83,7 +78,7 @@ export function parseGuideSource(
             Math.round(countWords(body, locale) / WORDS_PER_MINUTE)
         ),
         slug,
-        title: required('title'),
+        title: fields.data.title,
     }
 }
 

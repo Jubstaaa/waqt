@@ -4,7 +4,7 @@ import type { GuideArticleProps } from '@/lib/guides/guides.types'
 
 import DownloadButtons from '@/app/components/ui/download-buttons'
 import { getDirection } from '@/i18n/direction'
-import { generateCanonicalUrl } from '@/lib/hreflang'
+import { localeUrl } from '@/lib/hreflang'
 import { HACCOO_URL, jsonLdScript } from '@/lib/site'
 
 import GuidesHeader from './guides-header'
@@ -23,10 +23,7 @@ export default async function GuideArticle({ guide }: GuideArticleProps) {
         'description': guide.description,
         'headline': guide.title,
         'inLanguage': guide.locale,
-        'mainEntityOfPage': generateCanonicalUrl(
-            guide.locale,
-            `/guides/${guide.slug}`
-        ),
+        'mainEntityOfPage': localeUrl(guide.locale, `/guides/${guide.slug}`),
         'publisher': {
             '@type': 'Organization',
             'name': 'Haccoo',

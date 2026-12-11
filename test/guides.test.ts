@@ -37,9 +37,18 @@ describe('parseGuideSource', () => {
         expect(guide.html).toContain('<h2>Heading</h2>')
     })
 
+    it('reads frontmatter with CRLF line endings', () => {
+        const guide = parseGuideSource(
+            '---\r\ntitle: T\r\ndescription: D\r\n---\r\nBody',
+            context
+        )
+        expect(guide.title).toBe('T')
+        expect(guide.html).toBe('<p>Body</p>\n')
+    })
+
     it('rejects a file without frontmatter', () => {
         expect(() => parseGuideSource('Body only', context)).toThrow(
-            'guide.md has no frontmatter'
+            'guide.md has invalid frontmatter'
         )
     })
 
@@ -47,7 +56,7 @@ describe('parseGuideSource', () => {
         const other = field === 'title' ? 'description' : 'title'
         expect(() =>
             parseGuideSource(`---\n${other}: x\n---\nBody`, context)
-        ).toThrow(`guide.md has no ${field}`)
+        ).toThrow(new RegExp(`guide.md has invalid frontmatter[^]*${field}`))
     })
 
     it('counts at least one minute and about 200 words per minute', () => {

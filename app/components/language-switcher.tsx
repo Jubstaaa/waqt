@@ -2,7 +2,6 @@
 
 import { Globe } from 'lucide-react'
 import { useLocale } from 'next-intl'
-import { useSearchParams } from 'next/navigation'
 
 import {
     DropdownMenu,
@@ -25,20 +24,14 @@ export default function LanguageSwitcher({
     const locale = useLocale()
     const router = useRouter()
     const pathname = usePathname()
-    const searchParams = useSearchParams()
-
-    if (searchParams.has('embedded')) {
-        return null
-    }
-
     const currentName = names[locale]
 
     return (
-        <div className="relative">
+        <div className="relative embedded:hidden">
             <DropdownMenu dir={dir}>
                 <DropdownMenuTrigger
                     aria-label={`Change language, current: ${currentName}`}
-                    className="absolute top-6 right-6 z-50 flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all">
+                    className="absolute top-6 end-6 z-50 flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl text-white hover:bg-white/20 transition-all">
                     <Globe aria-hidden="true" className="w-4 h-4" />
                     <span className="hidden sm:inline font-semibold">
                         {currentName}
@@ -60,7 +53,9 @@ export default function LanguageSwitcher({
                                 className="cursor-pointer gap-3 rounded-none py-3 ps-4 text-base text-neutral-800 transition-colors focus:text-neutral-800 focus:**:text-inherit data-[state=unchecked]:focus:bg-neutral-100 data-[state=checked]:bg-waqt-primary data-[state=checked]:text-white"
                                 key={code}
                                 value={code}>
-                                <span className="font-semibold">{name}</span>
+                                <span className="font-semibold" lang={code}>
+                                    {name}
+                                </span>
                             </DropdownMenuRadioItem>
                         ))}
                     </DropdownMenuRadioGroup>

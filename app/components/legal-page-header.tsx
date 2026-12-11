@@ -1,10 +1,8 @@
 import { ArrowLeft } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
-import { Suspense } from 'react'
 
 import logo from '@/app/assets/logo.webp'
-import HideWhenEmbedded from '@/app/components/hide-when-embedded'
 import { Link } from '@/i18n/navigation'
 
 interface LegalPageHeaderProps {
@@ -17,22 +15,17 @@ export default function LegalPageHeader({
     title,
 }: LegalPageHeaderProps) {
     const t = useTranslations(namespace)
-    const backLink = (
-        <Link
-            className="inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-6 md:mb-8 group"
-            href="/">
-            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>{t('backToHome')}</span>
-        </Link>
-    )
 
     return (
         <div className="bg-background py-8 md:py-16">
             <div className="container mx-auto px-4 md:px-6">
                 <div className="max-w-4xl mx-auto">
-                    <Suspense fallback={backLink}>
-                        <HideWhenEmbedded>{backLink}</HideWhenEmbedded>
-                    </Suspense>
+                    <Link
+                        className="embedded:hidden inline-flex items-center gap-2 text-foreground-secondary hover:text-waqt-primary transition-colors mb-6 md:mb-8 group"
+                        href="/">
+                        <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                        <span>{t('backToHome')}</span>
+                    </Link>
                     <div className="flex items-center gap-3 md:gap-4 mb-4">
                         <div className="w-12 h-12 md:w-16 md:h-16 lg:w-20 lg:h-20 bg-surface rounded-2xl md:rounded-3xl flex items-center justify-center p-2 md:p-3 shadow-xl">
                             <Image

@@ -1,9 +1,5 @@
 import { negotiateLocale } from '../i18n/negotiate'
 
-interface Env {
-    ASSETS: Fetcher
-}
-
 const LEGACY_PAGE = /^\/(support|privacy|terms)\/?$/
 
 export default {

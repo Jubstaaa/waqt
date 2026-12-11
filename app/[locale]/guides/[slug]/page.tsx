@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 
 import GuideArticle from '@/app/[locale]/guides/_components/guide-article'
-import { getGuide, GUIDE_SLUGS } from '@/lib/guides/guides'
-import { getGuideAlternates } from '@/lib/guides/guides.metadata'
+import { getGuide, GUIDE_LOCALES, GUIDE_SLUGS } from '@/lib/guides/guides'
+import { pageAlternates } from '@/lib/hreflang'
 
 interface GuidePageParams {
     params: Promise<{ locale: string; slug: string }>
@@ -21,7 +21,7 @@ export async function generateMetadata({
     return {
         description: guide.description,
         title: `${guide.title} | WAQT`,
-        ...getGuideAlternates(locale, `/guides/${slug}`),
+        ...pageAlternates(locale, `/guides/${slug}`, GUIDE_LOCALES),
         openGraph: {
             description: guide.description,
             siteName: 'WAQT',
