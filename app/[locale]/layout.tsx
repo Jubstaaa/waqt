@@ -1,20 +1,16 @@
 import type { Metadata } from 'next'
+import type * as React from 'react'
 
 import { NextIntlClientProvider } from 'next-intl'
 import { hasLocale } from 'next-intl'
-import {
-    getMessages,
-    getTranslations,
-    setRequestLocale,
-} from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Nunito } from 'next/font/google'
 import { notFound } from 'next/navigation'
-import * as React from 'react'
 
 import { getDirection } from '@/i18n/direction'
 import { languageNames } from '@/i18n/language-names'
 import { routing } from '@/i18n/routing'
-import { generateCanonicalUrl } from '@/lib/hreflang'
+import { localeUrl } from '@/lib/hreflang'
 import { HACCOO_URL } from '@/lib/site'
 
 import '../globals.css'
@@ -27,8 +23,12 @@ const nunito = Nunito({
     preload: true,
     subsets: ['latin'],
     variable: '--font-nunito',
-    weight: ['200', '300', '400', '500', '600', '700', '800', '900'],
 })
+
+// Runs before the body is parsed, so pages the app embeds with ?embedded never
+// paint the site chrome; the `embedded:` variant in globals.css hides it.
+const EMBEDDED_SCRIPT =
+    "if (new URLSearchParams(location.search).has('embedded')) document.documentElement.dataset.embedded = ''"
 
 interface Props {
     children: React.ReactNode
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             siteName: 'WAQT',
             title: t('openGraph.title'),
             type: 'website',
-            url: generateCanonicalUrl(locale, '/'),
+            url: localeUrl(locale, '/'),
         },
         robots: {
             follow: true,
@@ -84,21 +84,18 @@ export default async function LocaleLayout({ children, params }: Props) {
     // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
     setRequestLocale(locale)
 
-    const messages = await getMessages()
-
     const dir = getDirection(locale)
 
     return (
-        <html className="dark" dir={dir} lang={locale}>
+        <html className="dark" dir={dir} lang={locale} suppressHydrationWarning>
+            <head>
+                <script dangerouslySetInnerHTML={{ __html: EMBEDDED_SCRIPT }} />
+            </head>
             <body className={`${nunito.variable} antialiased`}>
-                <NextIntlClientProvider messages={messages}>
-                    <React.Suspense fallback={null}>
-                        <LanguageSwitcher dir={dir} names={languageNames} />
-                    </React.Suspense>
+                <NextIntlClientProvider messages={null}>
+                    <LanguageSwitcher dir={dir} names={languageNames} />
                     {children}
-                    <React.Suspense fallback={null}>
-                        <Footer />
-                    </React.Suspense>
+                    <Footer />
                 </NextIntlClientProvider>
             </body>
         </html>

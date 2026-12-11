@@ -3,6 +3,8 @@
 @import 'shadcn/tailwind.css';
 
 @custom-variant dark (&:is(.dark *));
+/* Set on <html> by the inline script in app/[locale]/layout.tsx when the app embeds a page with ?embedded. */
+@custom-variant embedded (&:where([data-embedded] *));
 @plugin "@tailwindcss/typography";
 
 :root {

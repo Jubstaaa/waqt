@@ -126,14 +126,11 @@ export default function Features() {
 }
 
 function FeatureCard({ feature, index }: FeatureCardProps) {
-    const isEven = index % 2 === 1
+    const isMirrored = index % 2 === 1
 
     return (
-        <div
-            className={`grid lg:grid-cols-2 gap-12 items-center mb-32 ${
-                isEven ? 'lg:flex-row-reverse' : ''
-            }`}>
-            <div className={`${isEven ? 'lg:order-2' : ''} space-y-6`}>
+        <div className="grid lg:grid-cols-2 gap-12 items-center mb-32">
+            <div className={`${isMirrored ? 'lg:order-2' : ''} space-y-6`}>
                 <IconBadge
                     gradientColor={feature.color}
                     icon={feature.icon}
@@ -160,7 +157,7 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
                 </ul>
             </div>
 
-            <div className={isEven ? 'lg:order-1' : ''}>
+            <div className={isMirrored ? 'lg:order-1' : ''}>
                 <AppScreenshot
                     alt={feature.title}
                     glowColor={`bg-gradient-to-br ${feature.color} opacity-20`}
