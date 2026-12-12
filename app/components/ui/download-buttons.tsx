@@ -42,7 +42,7 @@ export default function DownloadButtons({
             icon: SiAppstore,
             label: t('appStore.label'),
             subLabel: t('appStore.subLabel'),
-            url: 'https://apps.apple.com/app/id6757314710?action=write-review',
+            url: 'https://apps.apple.com/app/id6757314710',
         },
         {
             icon: SiGoogleplay,
