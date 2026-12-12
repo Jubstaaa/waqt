@@ -2,5 +2,5 @@
     "name": "waqt",
     "dockerComposeFile": "../compose.yaml",
     "service": "dev",
-    "workspaceFolder": "/app"
+    "workspaceFolder": "/workspace"
 }
