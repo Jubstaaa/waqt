@@ -23,7 +23,6 @@ export function createLegalRoute(page: LegalPage) {
             })
 
             return {
-                // The legal text exists in English only (lib/legal.ts).
                 ...pageAlternates(locale, path, [routing.defaultLocale]),
                 description: t('description'),
                 title: t('title'),

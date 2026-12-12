@@ -8,11 +8,6 @@ export function localeUrl(locale: string, path: string) {
     return `${SITE_URL}${localePath(locale, path)}`
 }
 
-/**
- * Canonical and hreflang links of a page that has its own copy only in
- * `locales`. Other locales serve the default-locale copy, so they point their
- * canonical at it and stay out of the index.
- */
 export function pageAlternates(
     locale: string,
     path: string,

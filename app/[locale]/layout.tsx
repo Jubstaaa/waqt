@@ -25,8 +25,6 @@ const nunito = Nunito({
     variable: '--font-nunito',
 })
 
-// Runs before the body is parsed, so pages the app embeds with ?embedded never
-// paint the site chrome; the `embedded:` variant in globals.css hides it.
 const EMBEDDED_SCRIPT =
     "if (new URLSearchParams(location.search).has('embedded')) document.documentElement.dataset.embedded = ''"
 
