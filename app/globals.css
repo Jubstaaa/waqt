@@ -3,16 +3,13 @@
 @import 'shadcn/tailwind.css';
 
 @custom-variant dark (&:is(.dark *));
-/* Set on <html> by the inline script in app/[locale]/layout.tsx when the app embeds a page with ?embedded. */
 @custom-variant embedded (&:where([data-embedded] *));
 @plugin "@tailwindcss/typography";
 
 :root {
-    /* Waqt Brand Colors */
     --waqt-primary: #11d493;
     --waqt-green-accent: #34b234;
 
-    /* Base Colors - Dark Theme */
     --background: #0b110f;
     --surface: #161f1c;
     --foreground: #ecf0ee;
@@ -20,10 +17,8 @@
     --border: #3f4945;
     --border-light: #2a332f;
 
-    /* Feature Accent Colors */
     --qibla-primary: #135bec;
 
-    /* Feature Gradient Colors */
     --gradient-emerald-from: #10b981;
     --gradient-emerald-to: #14b8a6;
     --gradient-blue-from: #3b82f6;
@@ -41,7 +36,6 @@
     --gradient-teal-from: #14b8a6;
     --gradient-teal-to: #06b6d4;
 
-    /* Neutral Colors for Footer */
     --neutral-900: #111827;
     --neutral-800: #1f2937;
     --neutral-700: #374151;
@@ -51,11 +45,9 @@
     --neutral-50: #f9fafb;
     --white: #ffffff;
 
-    /* Prose Colors */
     --prose-text: #d1d5db;
     --prose-heading: #ecf0ee;
 
-    /* shadcn/ui tokens mapped to the Waqt palette */
     --card: var(--surface);
     --card-foreground: var(--foreground);
     --popover: var(--surface);
@@ -74,7 +66,6 @@
 }
 
 @theme inline {
-    /* Color System */
     --color-waqt-primary: var(--waqt-primary);
     --color-waqt-green-accent: var(--waqt-green-accent);
 
@@ -102,7 +93,6 @@
 
     --color-qibla-primary: var(--qibla-primary);
 
-    /* Feature Gradients */
     --color-gradient-emerald-from: var(--gradient-emerald-from);
     --color-gradient-emerald-to: var(--gradient-emerald-to);
     --color-gradient-blue-from: var(--gradient-blue-from);
@@ -120,7 +110,6 @@
     --color-gradient-teal-from: var(--gradient-teal-from);
     --color-gradient-teal-to: var(--gradient-teal-to);
 
-    /* Neutral Colors */
     --color-neutral-900: var(--neutral-900);
     --color-neutral-800: var(--neutral-800);
     --color-neutral-700: var(--neutral-700);
@@ -130,19 +119,16 @@
     --color-neutral-50: var(--neutral-50);
     --color-white: var(--white);
 
-    /* Border Radius - Waqt Design System */
     --radius-page: 30px;
     --radius-dialog: 30px;
     --radius-button: 30px;
     --radius-tile: 20px;
     --radius-field: 10px;
 
-    /* Spacing - Waqt Design System */
     --spacing-page-x: 20px;
     --spacing-page-y: 10px;
     --spacing-section: 60px;
 
-    /* Fonts */
     --font-sans: var(--font-nunito);
 }
 
@@ -154,12 +140,10 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* Smooth Scrolling */
 html {
     scroll-behavior: smooth;
 }
 
-/* Custom Scrollbar */
 ::-webkit-scrollbar {
     width: 10px;
 }
@@ -177,7 +161,6 @@ html {
     background: var(--waqt-primary);
 }
 
-/* Prose Typography Styles - Dark Theme */
 .prose {
     color: var(--prose-text);
 }

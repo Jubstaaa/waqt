@@ -8,7 +8,6 @@ export const dynamic = 'force-static'
 
 type Entry = MetadataRoute.Sitemap[number]
 
-// Privacy and terms are English only (lib/legal.ts); other locales are noindex.
 const LEGAL_PAGES = ['/privacy', '/terms']
 const GUIDE_PAGES = ['/guides', ...GUIDE_SLUGS.map(slug => `/guides/${slug}`)]
 
