@@ -4,11 +4,11 @@ FROM oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3
 FROM node:26@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a AS dev
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
     /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
-WORKDIR /app
+WORKDIR /workspace
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
 RUN ln -s bun /usr/local/bin/bunx \
-    && git config --system safe.directory /app \
-    && install -d -o node -g node /app/node_modules /app/.next
+    && git config --system safe.directory /workspace \
+    && install -d -o node -g node /workspace/node_modules /workspace/.next
 USER node
 ENTRYPOINT ["sh", "-c", "bun install --frozen-lockfile && exec \"$@\"", "--"]
 CMD ["bun", "run", "dev"]
