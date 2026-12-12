@@ -11,7 +11,7 @@ import { getDirection } from '@/i18n/direction'
 import { languageNames } from '@/i18n/language-names'
 import { routing } from '@/i18n/routing'
 import { localeUrl } from '@/lib/hreflang'
-import { HACCOO_URL } from '@/lib/site'
+import { HACCOO_URL, SITE_URL } from '@/lib/site'
 
 import '../globals.css'
 import Footer from '../components/footer'
@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         authors: [{ name: 'Haccoo', url: HACCOO_URL }],
         description: t('description'),
         keywords: t.raw('keywords') as string[],
+        metadataBase: new URL(SITE_URL),
         openGraph: {
             description: t('openGraph.description'),
             locale: t('openGraph.locale'),
