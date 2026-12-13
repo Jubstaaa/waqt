@@ -84,7 +84,7 @@ jobs:
 
     deployed-smoke:
         needs: [check, deploy]
-        if: ${{ needs.check.result == 'success' && needs.deploy.result == 'success' }}
+        if: ${{ !cancelled() && needs.check.result == 'success' && needs.deploy.result == 'success' }}
         uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
         with:
             base-urls: https://waqt.haccoo.dev
