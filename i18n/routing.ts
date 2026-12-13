@@ -1,5 +1,7 @@
 import { defineRouting } from 'next-intl/routing'
 
+import { languageValues } from './waqt-api'
+
 export const routing = defineRouting({
     defaultLocale: 'en',
 
@@ -9,40 +11,5 @@ export const routing = defineRouting({
 
     localePrefix: 'always',
 
-    locales: [
-        'ar',
-        'az',
-        'bn',
-        'bs',
-        'en',
-        'zh',
-        'fr',
-        'de',
-        'es',
-        'fa',
-        'hi',
-        'id',
-        'ckb',
-        'ml',
-        'ms',
-        'nl',
-        'pt',
-        'ru',
-        'sq',
-        'sw',
-        'ta',
-        'tr',
-        'ur',
-        'uz',
-        'it',
-        'am',
-        'ha',
-        'so',
-        'ko',
-        'ja',
-        'nb',
-        'ps',
-        'sv',
-        'th',
-    ],
+    locales: languageValues,
 })

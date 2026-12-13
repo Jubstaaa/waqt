@@ -36,3 +36,4 @@ next-env.d.ts
 .mcp.json
 .claude
 .lighthouseci
+/i18n/waqt-api.ts

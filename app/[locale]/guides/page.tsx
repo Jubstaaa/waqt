@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { getTranslations } from 'next-intl/server'
 
 import GuidesList from '@/app/[locale]/guides/_components/guides-list'
 import { GUIDE_LOCALES } from '@/lib/guides/guides'
@@ -21,15 +21,6 @@ export async function generateMetadata({
     }
 }
 
-export default async function GuidesPage({
-    params,
-}: {
-    params: Promise<{ locale: string }>
-}) {
-    const { locale } = await params
-
-    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
-    setRequestLocale(locale)
-
+export default function GuidesPage() {
     return <GuidesList />
 }
