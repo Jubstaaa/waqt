@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
     },
     output: 'export',
     poweredByHeader: false,
-
+    productionBrowserSourceMaps: true,
     trailingSlash: true,
 }
 
