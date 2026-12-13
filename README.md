@@ -16,7 +16,7 @@ flowchart LR
     browser[Visitor's browser] --> sentry[Sentry EU]
 ```
 
-A Next.js static export with next-intl, served by Workers static assets. `worker/index.ts` handles only the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `waqt`) through `@sentry/nextjs` with the privacy options in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them. Guides and legal text are markdown in `content/`, rendered at build time with marked; guide frontmatter is read with vfile-matter and checked with zod.
+A Next.js static export with next-intl, served by Workers static assets. The locales come from the `Language` schema of the [Waqt API](https://github.com/Jubstaaa/waqt-api) OpenAPI document: `bun run generate` writes them to `i18n/waqt-api.ts` with openapi-typescript, and `dev`, `lint`, `typecheck` and `build` run it first, so they need network access, and every locale needs a `messages/<locale>.json`. `worker/index.ts` handles only the locale redirect at `/` and the legacy `/support`, `/privacy` and `/terms` redirects; headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `waqt`) through `@sentry/nextjs` with the shared privacy options of `@jubstaa/config/sentry`, extended in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them. Guides and legal text are markdown in `content/`, rendered at build time with marked; guide frontmatter is read with vfile-matter and checked with zod.
 
 - `app-links/` is a separate Worker that serves the Universal Links and App Links documents for `com.haccoo.waqt` and answers every other path with a 307 to the site. It is separate because Apple requires the association file with a 200 and no redirect.
 - Guide frontmatter (`title`, `description`) is YAML: quote values that contain a colon.
@@ -29,7 +29,7 @@ Requires Docker only.
 docker compose up --watch
 ```
 
-This installs the dependencies inside the container and serves the site on http://localhost:3000/en/ with hot reload; changing `package.json` or `bun.lock` restarts it. The locale redirect on `/` lives in the Worker, so the dev server starts at a locale path. The first run also installs the lefthook hooks of [configs](https://github.com/Jubstaaa/configs), which run in the container: ESLint and Prettier on the staged files before each commit, and `typecheck` before each push. If the hooks are missing, write them with `docker compose run --rm dev bunx lefthook install`.
+This installs the dependencies inside the container and serves the site on http://localhost:3000/en/ with hot reload; changing `package.json` or `bun.lock` restarts it. The locale redirect on `/` lives in the Worker, so the dev server starts at a locale path. The first run also installs the lefthook hooks of [configs](https://github.com/Jubstaaa/configs), which run in the container: `generate`, ESLint and Prettier on the staged files before each commit, and `verify`, `audit` and alint before each push. If the hooks are missing, write them with `docker compose run --rm dev bunx lefthook install`.
 
 ### Environment
 
@@ -50,7 +50,7 @@ Each step is also its own script, for example `docker compose run --rm dev bun r
 
 ## Deployment
 
-A push to `main` that changes the site runs `deploy.yml`: it runs CI on that commit, then the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys both Workers in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site on five devices (Desktop Chrome, Firefox and Safari, Pixel 7, iPhone 15). Pull requests run the quality gate, a Playwright smoke test of the local build on the same five devices, and Lighthouse CI.
+A push to `main` that changes the site runs `ci.yml`: after `check` passes on that commit, the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys both Workers in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site on Desktop Chrome and iPhone 15. Pull requests run the quality gate, a Playwright smoke test of the local build on the same devices, and Lighthouse CI with the shared score assertions of `@jubstaa/config`.
 
 To roll back the site, run the `rollback.yml` workflow; an empty version goes back one step. As a fallback, put `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in `.env` and deploy by hand: `docker compose run --rm dev bun run deploy` for the site and `docker compose run --rm dev bun run deploy:app-links` for the app-links Worker. Wrangler cannot log in from the container.
 

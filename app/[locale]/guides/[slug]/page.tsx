@@ -1,7 +1,5 @@
 import type { Metadata } from 'next'
 
-import { setRequestLocale } from 'next-intl/server'
-
 import GuideArticle from '@/app/[locale]/guides/_components/guide-article'
 import { getGuide, GUIDE_LOCALES, GUIDE_SLUGS } from '@/lib/guides/guides'
 import { pageAlternates } from '@/lib/hreflang'
@@ -37,9 +35,6 @@ export function generateStaticParams() {
 
 export default async function GuidePage({ params }: GuidePageParams) {
     const { locale, slug } = await params
-
-    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
-    setRequestLocale(locale)
 
     return <GuideArticle guide={getGuide(slug, locale)} />
 }

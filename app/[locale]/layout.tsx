@@ -3,7 +3,7 @@ import type * as React from 'react'
 
 import { NextIntlClientProvider } from 'next-intl'
 import { hasLocale } from 'next-intl'
-import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { getTranslations } from 'next-intl/server'
 import { Nunito } from 'next/font/google'
 import { notFound } from 'next/navigation'
 
@@ -80,9 +80,6 @@ export default async function LocaleLayout({ children, params }: Props) {
     if (!hasLocale(routing.locales, locale)) {
         notFound()
     }
-
-    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
-    setRequestLocale(locale)
 
     const dir = getDirection(locale)
 

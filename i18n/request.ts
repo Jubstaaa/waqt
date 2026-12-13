@@ -1,19 +1,21 @@
 import { hasLocale } from 'next-intl'
 import { getRequestConfig } from 'next-intl/server'
+import { notFound } from 'next/navigation'
+import * as rootParams from 'next/root-params'
 
 import { routing } from './routing'
 
-// eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
-export default getRequestConfig(async ({ requestLocale }) => {
-    const requested = await requestLocale
-    const locale = hasLocale(routing.locales, requested)
-        ? requested
-        : routing.defaultLocale
+export default getRequestConfig(async ({ locale }) => {
+    const resolved = locale ?? (await rootParams.locale())
+
+    if (!hasLocale(routing.locales, resolved)) {
+        notFound()
+    }
 
     return {
-        locale,
+        locale: resolved,
         messages: (
-            (await import(`../messages/${locale}.json`)) as {
+            (await import(`../messages/${resolved}.json`)) as {
                 default: Record<string, unknown>
             }
         ).default,
