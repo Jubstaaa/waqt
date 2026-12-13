@@ -21,6 +21,7 @@ export default function Hero() {
         { label: t('stats.methods.label'), value: t('stats.methods.value') },
         { label: t('stats.free.label'), value: t('stats.free.value') },
     ]
+
     return (
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
             <AnimatedBackground variant="primary" />

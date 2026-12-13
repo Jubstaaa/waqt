@@ -44,14 +44,14 @@ export default function LanguageSwitcher({
                     className="w-auto min-w-[160px] max-h-[400px] rounded-xl border border-neutral-200 bg-white p-0 text-neutral-800 shadow-xl ring-0"
                     sideOffset={8}>
                     <DropdownMenuRadioGroup
+                        value={locale}
                         onValueChange={newLocale => {
                             router.push(pathname, { locale: newLocale })
-                        }}
-                        value={locale}>
+                        }}>
                         {Object.entries(names).map(([code, name]) => (
                             <DropdownMenuRadioItem
-                                className="cursor-pointer gap-3 rounded-none py-3 ps-4 text-base text-neutral-800 transition-colors focus:text-neutral-800 focus:**:text-inherit data-[state=unchecked]:focus:bg-neutral-100 data-[state=checked]:bg-waqt-primary data-[state=checked]:text-white"
                                 key={code}
+                                className="cursor-pointer gap-3 rounded-none py-3 ps-4 text-base text-neutral-800 transition-colors focus:text-neutral-800 focus:**:text-inherit data-[state=unchecked]:focus:bg-neutral-100 data-[state=checked]:bg-waqt-primary data-[state=checked]:text-white"
                                 value={code}>
                                 <span className="font-semibold" lang={code}>
                                     {name}

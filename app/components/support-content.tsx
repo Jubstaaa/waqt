@@ -21,8 +21,8 @@ export default function SupportContent() {
                     <div className="space-y-4">
                         {FAQ_INDEXES.map(index => (
                             <details
-                                className="group bg-surface rounded-2xl border border-border overflow-hidden transition-all hover:shadow-lg"
                                 key={index}
+                                className="group bg-surface rounded-2xl border border-border overflow-hidden transition-all hover:shadow-lg"
                                 name="faq">
                                 <summary className="w-full px-6 py-5 flex cursor-pointer list-none items-center justify-between text-left gap-4 hover:bg-surface-hover transition-colors [&::-webkit-details-marker]:hidden">
                                     <span className="font-bold text-foreground text-lg flex-1">

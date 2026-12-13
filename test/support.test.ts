@@ -22,7 +22,9 @@ describe('FAQ_INDEXES', () => {
             readFileSync(join(MESSAGES_DIR, file), 'utf8')
         ) as Messages
         const { items } = messages.support.faq
+
         expect(Object.keys(items).toSorted()).toEqual(FAQ_INDEXES.map(String))
+
         for (const index of FAQ_INDEXES) {
             expect(items[index]?.question).toBeTruthy()
             expect(items[index]?.answer).toBeTruthy()

@@ -2,7 +2,10 @@ import { routing } from './routing'
 
 function nativeName(code: string) {
     const name = new Intl.DisplayNames([code], { type: 'language' }).of(code)
-    if (!name) return code
+
+    if (!name) {
+        return code
+    }
 
     return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)
 }

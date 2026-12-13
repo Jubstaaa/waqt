@@ -66,13 +66,13 @@ export default function DownloadButtons({
             )}>
             {buttons.map(button => (
                 <a
+                    key={button.url}
                     className={cn(
                         baseStyles,
                         variantStyles[variant],
                         sizeStyles[size]
                     )}
                     href={button.url}
-                    key={button.url}
                     rel="noopener noreferrer"
                     target="_blank">
                     <button.icon className={iconSize} />
