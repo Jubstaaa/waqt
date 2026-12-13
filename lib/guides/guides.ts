@@ -29,6 +29,7 @@ export const GUIDE_LOCALES: string[] = routing.locales.filter(locale =>
 
 export function getGuide(slug: string, locale: string) {
     const guideLocale = getGuideLocale(locale)
+
     return parseGuideSource(
         readFileSync(join(CONTENT_DIR, slug, `${guideLocale}.md`), 'utf8'),
         {
@@ -51,6 +52,7 @@ export function getGuides(locale: string): GuideMeta[] {
             readingMinutes,
             title,
         } = getGuide(slug, locale)
+
         return { description, locale: guideLocale, readingMinutes, slug, title }
     })
 }
@@ -60,12 +62,15 @@ export function parseGuideSource(
     { locale, origin, slug }: { locale: string; origin: string; slug: string }
 ): Guide {
     const file = new VFile(source)
+
     matter(file, { strip: true })
     const fields = Frontmatter.safeParse(file.data.matter)
-    if (!fields.success)
+
+    if (!fields.success) {
         throw new Error(
             `${origin} has invalid frontmatter: ${z.prettifyError(fields.error)}`
         )
+    }
 
     const body = String(file)
 
@@ -84,10 +89,14 @@ export function parseGuideSource(
 
 function countWords(text: string, locale: string) {
     let count = 0
+
     for (const { isWordLike } of new Intl.Segmenter(locale, {
         granularity: 'word',
-    }).segment(text))
-        if (isWordLike) count++
+    }).segment(text)) {
+        if (isWordLike) {
+            count++
+        }
+    }
 
     return count
 }

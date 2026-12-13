@@ -27,6 +27,7 @@ export default async function GuidesPage({
     params: Promise<{ locale: string }>
 }) {
     const { locale } = await params
+
     // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
     setRequestLocale(locale)
 

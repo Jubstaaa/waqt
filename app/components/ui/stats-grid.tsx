@@ -38,7 +38,7 @@ export default function StatsGrid({
                 className
             )}>
             {stats.map((stat, idx) => (
-                <div className="text-center" key={idx}>
+                <div key={idx} className="text-center">
                     <div
                         className={cn(
                             'text-3xl md:text-4xl font-black mb-2',

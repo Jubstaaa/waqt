@@ -18,11 +18,13 @@ export default {
         }
 
         const legacy = LEGACY_PAGE.exec(url.pathname)
-        if (legacy)
+
+        if (legacy) {
             return Response.redirect(
                 new URL(`/en/${legacy[1]}/`, url).href,
                 301
             )
+        }
 
         return env.ASSETS.fetch(request)
     },

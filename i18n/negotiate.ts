@@ -11,7 +11,11 @@ export function negotiateLocale(
     acceptLanguage: null | string
 ): string {
     const cookie = parseCookie(cookieHeader ?? '').NEXT_LOCALE
-    if (cookie && LOCALES.has(cookie)) return cookie
+
+    if (cookie && LOCALES.has(cookie)) {
+        return cookie
+    }
+
     return preferredLocale(acceptLanguage)
 }
 
@@ -21,6 +25,7 @@ export function preferredLocale(acceptLanguage: null | string): string {
     })
         .languages()
         .filter(tag => tag !== '*')
+
     try {
         return match(languages, routing.locales, routing.defaultLocale)
     } catch {

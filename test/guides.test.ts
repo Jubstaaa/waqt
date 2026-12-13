@@ -17,6 +17,7 @@ describe('parseGuideSource', () => {
             '---\ntitle: "Qibla: a guide"\ndescription: \'Find it: fast\'\n---\nBody',
             context
         )
+
         expect(guide.title).toBe('Qibla: a guide')
         expect(guide.description).toBe('Find it: fast')
     })
@@ -26,6 +27,7 @@ describe('parseGuideSource', () => {
             '---\ntitle: T\ndescription: >-\n  first line\n  second line\n---\nBody',
             context
         )
+
         expect(guide.description).toBe('first line second line')
     })
 
@@ -34,6 +36,7 @@ describe('parseGuideSource', () => {
             '---\ntitle: T\ndescription: D\n---\n## Heading\n\ntext',
             context
         )
+
         expect(guide.html).toContain('<h2>Heading</h2>')
     })
 
@@ -42,6 +45,7 @@ describe('parseGuideSource', () => {
             '---\r\ntitle: T\r\ndescription: D\r\n---\r\nBody',
             context
         )
+
         expect(guide.title).toBe('T')
         expect(guide.html).toBe('<p>Body</p>\n')
     })
@@ -54,6 +58,7 @@ describe('parseGuideSource', () => {
 
     it.each(['title', 'description'])('rejects a missing %s', field => {
         const other = field === 'title' ? 'description' : 'title'
+
         expect(() =>
             parseGuideSource(`---\n${other}: x\n---\nBody`, context)
         ).toThrow(new RegExp(`guide.md has invalid frontmatter[^]*${field}`))
@@ -65,6 +70,7 @@ describe('parseGuideSource', () => {
                 `---\ntitle: T\ndescription: D\n---\n${'word '.repeat(count)}`,
                 context
             ).readingMinutes
+
         expect(minutes(3)).toBe(1)
         expect(minutes(1000)).toBe(5)
     })
@@ -83,6 +89,7 @@ describe('guides on disk', () => {
     it.each(GUIDE_SLUGS)('loads %s in every guide locale', slug => {
         for (const locale of GUIDE_LOCALES) {
             const guide = getGuide(slug, locale)
+
             expect(guide.locale).toBe(locale)
             expect(guide.title).not.toBe('')
             expect(guide.html).toContain('<h2')

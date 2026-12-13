@@ -9,6 +9,7 @@ describe('sitemap', () => {
 
     it('lists home, legal and guide pages with canonical urls', () => {
         const guidePages = GUIDE_LOCALES.length * (1 + GUIDE_SLUGS.length)
+
         expect(entries).toHaveLength(
             routing.locales.length * 2 + 2 + guidePages
         )
@@ -25,6 +26,7 @@ describe('sitemap', () => {
 
     it('lists the English-only legal pages once, under the default locale', () => {
         const urls = entries.map(entry => entry.url)
+
         expect(urls).toContain('https://waqt.haccoo.dev/en/privacy/')
         expect(urls).not.toContain('https://waqt.haccoo.dev/tr/privacy/')
         expect(urls).toContain('https://waqt.haccoo.dev/tr/support/')
@@ -37,6 +39,7 @@ describe('sitemap', () => {
         const privacy = entries.find(
             entry => entry.url === 'https://waqt.haccoo.dev/en/privacy/'
         )
+
         expect(home).toMatchObject({ changeFrequency: 'daily', priority: 1 })
         expect(privacy).toMatchObject({
             changeFrequency: 'monthly',
@@ -46,6 +49,7 @@ describe('sitemap', () => {
 
     it('stamps entries with the build date instead of a fixed one', () => {
         const stamped = entries[0]?.lastModified
+
         expect(stamped).toBeInstanceOf(Date)
         expect(Date.now() - (stamped as Date).getTime()).toBeLessThan(60_000)
     })

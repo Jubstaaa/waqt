@@ -15,6 +15,7 @@ describe('worker', () => {
         const res = await run('https://waqt.haccoo.dev/', {
             'Accept-Language': 'tr',
         })
+
         expect(res.status).toBe(302)
         expect(res.headers.get('Location')).toBe('/tr/')
         expect(res.headers.get('Cache-Control')).toBe('no-store')
@@ -26,6 +27,7 @@ describe('worker', () => {
             'Accept-Language': 'tr',
             'Cookie': 'NEXT_LOCALE=de',
         })
+
         expect(res.headers.get('Location')).toBe('/de/')
     })
 
@@ -33,6 +35,7 @@ describe('worker', () => {
         'redirects legacy /%s permanently to /en/%s/',
         async page => {
             const res = await run(`https://waqt.haccoo.dev/${page}`)
+
             expect(res.status).toBe(301)
             expect(res.headers.get('Location')).toBe(
                 `https://waqt.haccoo.dev/en/${page}/`
@@ -42,6 +45,7 @@ describe('worker', () => {
 
     it('passes everything else to the assets', async () => {
         const res = await run('https://waqt.haccoo.dev/en/')
+
         expect(await res.text()).toBe('asset')
     })
 })

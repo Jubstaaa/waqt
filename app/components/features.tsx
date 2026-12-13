@@ -115,9 +115,9 @@ export default function Features() {
             <div className="container mx-auto px-6">
                 {features.map((feature, index) => (
                     <FeatureCard
+                        key={feature.id}
                         feature={feature}
                         index={index}
-                        key={feature.id}
                     />
                 ))}
             </div>
@@ -148,8 +148,8 @@ function FeatureCard({ feature, index }: FeatureCardProps) {
                 <ul className="grid sm:grid-cols-2 gap-4">
                     {feature.highlights.map((highlight, idx) => (
                         <li
-                            className="flex items-center gap-3 text-foreground"
-                            key={idx}>
+                            key={idx}
+                            className="flex items-center gap-3 text-foreground">
                             <CircleCheck className="w-6 h-6 text-waqt-primary shrink-0" />
                             <span className="font-semibold">{highlight}</span>
                         </li>

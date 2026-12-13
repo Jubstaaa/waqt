@@ -73,8 +73,8 @@ export default function AdditionalFeatures() {
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {additionalFeatures.map((feature, index) => (
                         <div
-                            className="relative bg-surface rounded-3xl p-8 border border-border overflow-hidden"
-                            key={index}>
+                            key={index}
+                            className="relative bg-surface rounded-3xl p-8 border border-border overflow-hidden">
                             <div
                                 className={`absolute inset-0 bg-gradient-to-br ${feature.color} opacity-0`}
                             />

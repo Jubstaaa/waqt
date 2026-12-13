@@ -18,8 +18,10 @@ describe('getDirection', () => {
 describe('languageNames', () => {
     it('has a name for every routing locale', () => {
         expect(Object.keys(languageNames)).toEqual([...routing.locales])
-        for (const name of Object.values(languageNames))
+
+        for (const name of Object.values(languageNames)) {
             expect(name.length).toBeGreaterThan(1)
+        }
     })
 
     it.each([
