@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
     gate:
-        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@aa0ab520c9ea1c228921a6b1c41ef158a1f8f044 # v8.6.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@a45ec983421971cba000a62cf962ff59fa11caf2 # v8.6.1
         with:
             node-version-file: .node-version
             scripts: |
@@ -30,7 +30,7 @@ jobs:
 
     smoke:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@aa0ab520c9ea1c228921a6b1c41ef158a1f8f044 # v8.6.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@a45ec983421971cba000a62cf962ff59fa11caf2 # v8.6.1
         with:
             node-version-file: .node-version
             build-script: build
@@ -47,7 +47,7 @@ jobs:
 
     lighthouse:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@aa0ab520c9ea1c228921a6b1c41ef158a1f8f044 # v8.6.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@a45ec983421971cba000a62cf962ff59fa11caf2 # v8.6.1
         with:
             node-version-file: .node-version
 
@@ -65,7 +65,7 @@ jobs:
     deploy:
         needs: check
         if: ${{ !cancelled() && github.event_name != 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@aa0ab520c9ea1c228921a6b1c41ef158a1f8f044 # v8.6.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@a45ec983421971cba000a62cf962ff59fa11caf2 # v8.6.1
         permissions:
             contents: read
             issues: write
@@ -85,7 +85,7 @@ jobs:
     deployed-smoke:
         needs: [check, deploy]
         if: ${{ !cancelled() && needs.check.result == 'success' && needs.deploy.result == 'success' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@aa0ab520c9ea1c228921a6b1c41ef158a1f8f044 # v8.6.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@a45ec983421971cba000a62cf962ff59fa11caf2 # v8.6.1
         with:
             base-urls: https://waqt.haccoo.dev
             wait-for-url: 60
