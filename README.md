@@ -35,10 +35,10 @@ This installs the dependencies inside the container and serves the site on http:
 
 The site builds without any variable; the deploy sets them.
 
-| Name                     | Purpose                                                                                                                      | Example                                  |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| `NEXT_PUBLIC_SENTRY_DSN` | Sentry DSN for browser errors; empty turns reporting off. The deploy reads it from the repository variable of the same name. | `https://<key>@o0.ingest.de.sentry.io/0` |
-| `NEXT_PUBLIC_RELEASE_ID` | Release the errors are tagged with; the deploy passes the commit SHA.                                                        | `c33825b`                                |
+| Name                     | Purpose                                                                                                                                      | Example                                  |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| `NEXT_PUBLIC_SENTRY_DSN` | Sentry DSN for browser errors; empty turns reporting off. The deploy reads it from the folder `/waqt` of the Infisical project `public-env`. | `https://<key>@o0.ingest.de.sentry.io/0` |
+| `NEXT_PUBLIC_RELEASE_ID` | Release the errors are tagged with; the deploy passes the commit SHA.                                                                        | `c33825b`                                |
 
 Run the same checks as the CI quality gate (format check, lint, typecheck, test, knip, jscpd, depcruise, build and `verify:export`) with:
 
