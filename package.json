@@ -37,7 +37,7 @@
         "not dead"
     ],
     "dependencies": {
-        "@formatjs/intl-localematcher": "^0.9.0",
+        "@formatjs/intl-localematcher": "^0.10.0",
         "@icons-pack/react-simple-icons": "^13.16.0",
         "@sentry/nextjs": "^11.23.0",
         "cn": "^0.5.2",
