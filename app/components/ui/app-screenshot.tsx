@@ -36,7 +36,7 @@ export default function AppScreenshot({
                         className="object-cover"
                         fetchPriority={priority ? 'high' : 'auto'}
                         fill
-                        priority={priority}
+                        preload={priority}
                         src={src}
                     />
                 </div>
