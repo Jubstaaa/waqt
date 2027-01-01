@@ -3,14 +3,13 @@
         "extends": "./node_modules/@jubstaa/config/lighthouse.json",
         "assert": {},
         "collect": {
-            "staticDistDir": "out",
             "url": [
-                "http://localhost/en/",
-                "http://localhost/ar/",
-                "http://localhost/en/guides/",
-                "http://localhost/en/guides/how-to-find-qibla/",
-                "http://localhost/en/support/",
-                "http://localhost/en/privacy/"
+                "https://waqt.haccoo.dev/en/",
+                "https://waqt.haccoo.dev/ar/",
+                "https://waqt.haccoo.dev/en/guides/",
+                "https://waqt.haccoo.dev/en/guides/how-to-find-qibla/",
+                "https://waqt.haccoo.dev/en/support/",
+                "https://waqt.haccoo.dev/en/privacy/"
             ]
         }
     }
