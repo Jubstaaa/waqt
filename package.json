@@ -36,6 +36,10 @@
         "iOS >= 14",
         "not dead"
     ],
+    "overrides": {
+        "js-yaml": "~4.3.3",
+        "ws": "^8.23.4"
+    },
     "dependencies": {
         "@formatjs/intl-localematcher": "^0.10.0",
         "@icons-pack/react-simple-icons": "^13.16.0",

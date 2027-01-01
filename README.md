@@ -46,11 +46,11 @@ Run the same checks as the CI quality gate (format check, lint, typecheck, test,
 docker compose run --rm dev bun run verify
 ```
 
-Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse needs a browser and runs in CI on pull requests.
+Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse audits the live site every Monday with the shared score assertions and opens an issue when it fails (`lighthouse.yml`).
 
 ## Deployment
 
-A push to `main` that changes the site runs `ci.yml`: after `check` passes on that commit, the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys both Workers in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site on Desktop Chrome and iPhone 15. Pull requests run the quality gate, a Playwright smoke test of the local build on the same devices, and Lighthouse CI with the shared score assertions of `@jubstaa/config`.
+A push to `main` that changes the site runs `ci.yml`: after `check` passes on that commit, the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys both Workers in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site on Desktop Chrome and iPhone 15. Pull requests run the quality gate and a Playwright smoke test of the local build on the same devices.
 
 To roll back the site, run the `rollback.yml` workflow; an empty version goes back one step. As a fallback, put `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in `.env` and deploy by hand: `docker compose run --rm dev bun run deploy` for the site and `docker compose run --rm dev bun run deploy:app-links` for the app-links Worker. Wrangler cannot log in from the container.
 

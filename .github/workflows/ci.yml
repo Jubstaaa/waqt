@@ -45,21 +45,15 @@ jobs:
                 /en/support/
                 /en/privacy/
 
-    lighthouse:
-        if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@96e3adcc233c1e3e32a3dbefd11603b5eeecb255 # v8.10.1
-        with:
-            node-version-file: .node-version
-
     check:
         if: always()
-        needs: [gate, smoke, lighthouse]
+        needs: [gate, smoke]
         runs-on: ubuntu-latest
         timeout-minutes: 5
         steps:
             - uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
               with:
-                  allowed-skips: ${{ github.event_name != 'pull_request' && 'smoke, lighthouse' || '' }}
+                  allowed-skips: ${{ github.event_name != 'pull_request' && 'smoke' || '' }}
                   jobs: ${{ toJSON(needs) }}
 
     deploy:
