@@ -10,7 +10,10 @@
                 "https://waqt.haccoo.dev/en/guides/how-to-find-qibla/",
                 "https://waqt.haccoo.dev/en/support/",
                 "https://waqt.haccoo.dev/en/privacy/"
-            ]
+            ],
+            "settings": {
+                "blockedUrlPatterns": ["*/cdn-cgi/challenge-platform/*"]
+            }
         }
     }
 }
